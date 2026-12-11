@@ -53,3 +53,5 @@ Use the [numbered subsection locator](subsection-locator.md) for physical and pr
 | CEC §7.1 items 4–6 | 43–45 | 38–40 | `equipment/gps-offsets.md` | Published draft, four source diagrams pending technical approval |
 
 The UAS accuracy reporting page clarifies the metadata selection criteria using §7.12, notes 4–5, of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=9) (PDF page 9, printed page A9). The metadata requirements remain unverified under [REV-025](review-register.md#rev-025), even when the project confirms that the 2014 edition applies.
+
+The UAS control page distinguishes independent checkpoints from aerial triangulation control using §§7.8–7.9 of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=8). The static network page distinguishes the baseline observation minimum from static-only submission requirements in the [NGS OPUS Projects user guide, §2](https://geodesy.noaa.gov/OPUS-Projects/user_guide/section2.html).

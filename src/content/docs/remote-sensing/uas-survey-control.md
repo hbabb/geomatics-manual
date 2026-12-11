@@ -9,12 +9,12 @@ sidebar:
 
 The source procedure covers ground control for UAS operations producing georeferenced terrain surfaces, planimetric data or imagery for engineering design, material quantities or land surveying. The source describes RTK corrections from a VRS connection or a GPS base.
 
-| Flight setup                                       | Source ground-control criterion                          | Example for a product with 0.50 ft elevation accuracy |
+| Flight setup                                       | Historical accuracy criterion                            | Example for a product with 0.50 ft elevation accuracy |
 | -------------------------------------------------- | -------------------------------------------------------- | ----------------------------------------------------- |
 | UAS with usable RTK corrections                    | No greater than one-third of the expected product RMSE   | 0.17 ft at 95% confidence                             |
 | UAS without RTK or without an available RTK signal | No greater than one-quarter of the expected product RMSE | 0.125 ft at 95% confidence                            |
 
-The RTK case cites checkpoint accuracy and placement requirements in §7.9 of the November 2014 edition of the ASPRS standards. The other case cites aerial triangulation ground control requirements in §7.8. The cited edition and the relationship between the RMSE criteria and the 95% examples remain open.
+In the November 2014 standard, §7.9 applies the one-third criterion to independent checkpoints. The historical RTK procedure describes it as a control-target criterion. For ground control used in aerial triangulation, confirm the separate §7.8 requirements for the deliverable before selecting control. Confirm the applicable edition and the relationship between the RMSE criteria and the 95% examples before using the values above.
 
 ## Establish site control
 
