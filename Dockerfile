@@ -5,6 +5,7 @@ RUN npm install --global pnpm@12.29.0 \
     && pnpm install --frozen-lockfile
 COPY astro.config.mjs tsconfig.json ./
 COPY src ./src
+COPY docs/review-register.md ./docs/review-register.md
 COPY public ./public
 RUN pnpm build
 

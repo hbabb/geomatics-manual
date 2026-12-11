@@ -5,6 +5,8 @@
 !astro.config.mjs
 !tsconfig.json
 !Caddyfile
+!docs/
+!docs/review-register.md
 !src/
 !src/**
 !public/

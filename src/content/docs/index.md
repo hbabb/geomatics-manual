@@ -15,3 +15,4 @@ The manual is intended for survey and geomatics professionals supporting infrast
 - [Illustrated feature library](/field-collection/features/)
 - [Technical feature indexes](/reference/feature-indexes/)
 - [Linework control command reference](/reference/linework-commands/)
+- [Team Review](/team-review/)

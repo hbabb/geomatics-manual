@@ -24,6 +24,16 @@ export default defineConfig({
           ],
         },
         {
+          label: "Team Review",
+          items: [
+            { slug: "team-review" },
+            {
+              label: "Technical review register",
+              link: "/team-review/review-register/",
+            },
+          ],
+        },
+        {
           label: "Technical Reference",
           items: [
             { label: "Feature indexes", link: "/reference/feature-indexes/" },
