@@ -42,7 +42,11 @@ export default defineConfig({
           label: "Field Data Collection",
           items: [
             {
-              label: "Illustrated feature library",
+              label: "Field code index",
+              link: "/reference/feature-indexes/codes/",
+            },
+            {
+              label: "Feature library",
               link: "/field-collection/features/",
             },
             ...(hasPages("field-collection")

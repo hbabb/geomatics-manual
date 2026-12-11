@@ -1,4 +1,4947 @@
 name: Baseline Field Coding Standard
 version: 0.1.0
 role: baseline
-features: {}
+conventions:
+  point:
+    codeLength: 3
+  line:
+    codeLength: 2
+    requiresIdentifier: true
+    identifierRange:
+      min: 1
+      max: 9
+  multipleCoding:
+    enabled: true
+    symbolFirst: true
+  sources:
+    - document: cec
+      section: Field coding memorandum
+      pdfPages: 126–128
+commands:
+  begin-line:
+    code: B
+    title: Begin line
+    syntax: <figure> B
+    behavior: Start the numbered figure at this observation. Process line observations in increasing point-number order.
+    examples:
+      - EG1 B
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "129"
+  end-line:
+    code: E
+    title: End line
+    syntax: <figure> E
+    behavior: End the figure at the current observation.
+    examples:
+      - |-
+        EG1 B
+        EG1
+        EG1 E
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: 129, 131
+  begin-curve:
+    code: C
+    title: Begin curve
+    syntax: <figure> C
+    behavior: Begin a curve at the coded observation. Collect at least one observation on the curve before ending it. A figure may begin with both B and C.
+    examples:
+      - |-
+        BC1 B
+        BC1 C
+        BC1
+        BC1 T
+        BC1 E
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: 129, 131
+  end-curve:
+    code: T
+    title: End curve
+    syntax: <figure> T
+    behavior: End the curve at the coded observation. Combine T with E when the curve also ends the figure, or with L when closing back to the start.
+    examples:
+      - |-
+        BC1 B C
+        BC1
+        BC1 T E
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: 129, 131
+  close-figure:
+    code: L
+    title: Close figure
+    syntax: <figure> L
+    behavior: Connect the last observed point to the first point of the figure without taking a duplicate observation at the start.
+    examples:
+      - |-
+        BC1 B
+        BC1
+        BC1
+        BC1 L
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "133"
+  rectangle:
+    code: R
+    title: Rectangle
+    syntax: <figure> R or <figure> R<width>
+    behavior: Use R on the third corner to compute the fourth. Its elevation is computed from the plane of the observed corners. Alternatively observe the endpoints of one side and append the width directly after R on the second observation.
+    examples:
+      - |-
+        BC1 B
+        BC1
+        BC1 R
+      - |-
+        EC1 B
+        EC1 R4
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "133"
+  circle:
+    code: O
+    title: Circle
+    syntax: <figure> O<radius> or <figure> O
+    behavior: For one point, observe the center and append the radius to O. For two points, observe the center with O and the circumference with E on consecutive observations. For three points, use O at the first circumference point and use the same figure at the other two. The three observations need not be consecutive.
+    examples:
+      - EC1 O5
+      - |-
+        EC1 O
+        EC1 E
+      - |-
+        EC1 O
+        EC1
+        EC1
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "132"
+  extend-line:
+    code: X
+    title: Extend line
+    syntax: <figure> X<distance>
+    behavior: Append the distance directly to X. Extend past the coded point in the direction of the last two figure points. Compute the added elevation from their slope.
+    examples:
+      - |-
+        BD1 B
+        BD1 X6.5
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "135"
+  turn-by-distance:
+    code: D
+    title: Turn by distance
+    syntax: <figure> D <signed distance> [<signed distance> …]
+    behavior: Use the last two figure points to establish the initial direction. Separate each signed distance with a space. Positive turns right and negative turns left, at right angles to the preceding course. X may precede D in the same description.
+    examples:
+      - |-
+        BD1 B
+        BD1 D 5 -3 2 10 -4 -10
+      - |-
+        BD1 B
+        BD1 X6.5 D 5 -3 2 10 -4 -10
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "135"
+  horizontal-offset:
+    code: H
+    title: Horizontal offset
+    syntax: <figure> H<signed distance>
+    behavior: Create a parallel figure to the right for positive distance or to the left for negative distance. Apply at the specified observation. H and V can be used together.
+    examples:
+      - |-
+        GU1 B H1
+        GU1 E
+      - |-
+        GU2 B H-1
+        GU2 E
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "137"
+  vertical-offset:
+    code: V
+    title: Vertical offset
+    syntax: <figure> V<signed distance>
+    behavior: Create a vertically offset figure. Positive distance moves it up and negative distance moves it down. V may be used together with H.
+    examples:
+      - GU1 B C H.5 V.5
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "137"
+  stop-offset:
+    code: S
+    title: Stop offset
+    syntax: <figure> S
+    behavior: End the offset figure at this observation while continuing the active survey figure.
+    examples:
+      - |-
+        GU1 B H1
+        GU1 S
+        GU1 E
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "137"
+  feature-code-escape:
+    code: "*"
+    title: Feature code escape
+    syntax: <code> *<description>
+    behavior: Place the asterisk immediately before a note when note text would otherwise produce unwanted linework in processing. This is a description separator rather than a figure command.
+    examples:
+      - FRB *5/8" W/CAP
+    sources:
+      - document: cec
+        section: Field coding memorandum
+        pdfPages: 126–128
+      - document: cec
+        section: Linework exhibit
+        pdfPages: "136"
+features:
+  aerial-control-point:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ACP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Aerial Control Point
+    legacyCodes:
+      - "112"
+    code: ACP
+  air-conditioning-unit:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ACU
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: AC Unit
+    legacyCodes:
+      - "215"
+    code: ACU
+  anchor-bolt:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ANC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Anchor Bolt
+    legacyCodes:
+      - "232"
+    code: ANC
+  angle-iron:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FAI
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Angle Iron
+    legacyCodes:
+      - "121"
+    code: FAI
+  antenna:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ANT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Antenna
+    legacyCodes:
+      - "239"
+    code: ANT
+  asphalt:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ASP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Asphalt
+    legacyCodes:
+      - "317"
+    code: ASP
+  asphalt-wedge-curb-gutter:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: AG
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Asphalt Wedge Curb @ Gutter
+    legacyCodes:
+      - "315"
+    code: AG
+  asphalt-wedge-curb-top:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: AT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Asphalt Wedge Curb @ Top
+    legacyCodes:
+      - "316"
+    code: AT
+  axle:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FAX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Axle
+    legacyCodes:
+      - "122"
+    code: FAX
+  beam:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Beam
+    legacyCodes:
+      - "231"
+    code: BE
+  beehive-inlet-square:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: IBH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Beehive Inlet Square
+    legacyCodes:
+      - "416"
+    code: IBH
+  benchmark:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Benchmark
+      - code: BM
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Bench Mark
+    legacyCodes:
+      - "114"
+    code: BM
+    exception:
+      reason: BM is listed as a point feature in the field code table and uses a nonstandard length.
+      sources:
+        - document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+    review:
+      issue: REV-038
+      note: Confirm handling of the documented code exception in the project coding configuration.
+  bollard:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BOL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bollard
+    legacyCodes:
+      - "221"
+    code: BOL
+  bot-face-conc-curb-height:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bot. Face Conc. Curb (height)
+    legacyCodes:
+      - "313"
+    code: FC
+  bottom-of-bank:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bottom of Bank
+      - code: BB
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Bottom Bank
+    legacyCodes:
+      - "361"
+    code: BB
+  bottom-of-wall-height:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bottom of Wall (height)
+      - code: BW
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Bottom Wall
+    legacyCodes:
+      - "229"
+    code: BW
+  brick:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BRK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Brick
+    legacyCodes: []
+    code: BRK
+  bridge-abutment:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BAB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bridge Abutment
+    legacyCodes:
+      - "406"
+    code: BAB
+  bridge-deck:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bridge Deck
+    legacyCodes:
+      - "408"
+    code: BR
+  building-corner:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BDC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Building Corner
+      - code: BLDG
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Building Corner
+      - code: BDC
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Building Corner
+    legacyCodes:
+      - "204"
+    code: BDC
+  building-corner-without-elevation:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BDCDR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Building Corner (No Elev.)
+    legacyCodes: []
+    code: BDCDR
+    exception:
+      reason: BDCDR is listed as a point feature in the field code table and uses a nonstandard length.
+      sources:
+        - document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+    review:
+      issue: REV-038
+      note: Confirm handling of the documented code exception in the project coding configuration.
+  building-height:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BDH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Building Height
+    legacyCodes:
+      - "246"
+    code: BDH
+  building-outline:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Building
+    legacyCodes:
+      - "220"
+    code: BD
+  building-overhang:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BO
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Building Overhang
+    legacyCodes:
+      - "227"
+    code: BO
+  bush-shrub-size:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BSH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bush/Shrub (size)
+    legacyCodes:
+      - "804"
+    code: BSH
+  cable-line-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Cable Line (paint/flagging)
+    legacyCodes:
+      - "921"
+    code: UC
+  cable-pedestal:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CPD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Cable Pedestal
+    legacyCodes:
+      - "917"
+    code: CPD
+  catch-basin:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CBN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Catch Basin (Type)
+    legacyCodes:
+      - "401"
+    code: CBN
+  catch-basin-pennsylvania:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PCB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Catch Basin (Pennsylvania)
+    legacyCodes: []
+    code: PCB
+  cemetery-boundary:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Cemetery Boundary
+    legacyCodes:
+      - "240"
+    code: CM
+  chain-link-fence:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Chain Link Fence
+    legacyCodes:
+      - "234"
+    code: CF
+  clean-out:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SCO
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Clean Out
+    legacyCodes:
+      - "501"
+    code: SCO
+  column-point:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: COP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Column (point)
+    legacyCodes:
+      - "244"
+    code: COP
+  comb-sewer-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Comb. Sewer (paint/flagging)
+    legacyCodes:
+      - "509"
+    code: CS
+  combination-manhole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Combination Manhole
+    legacyCodes:
+      - "502"
+    code: CMH
+  concrete:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CNC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Concrete
+    legacyCodes:
+      - "318"
+    code: CNC
+  concrete-joint:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CJ
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Concrete Joint
+      - code: CJ
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Concrete Joint
+    legacyCodes:
+      - "319"
+    code: CJ
+  control-point:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CPT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Control Point
+    legacyCodes:
+      - "975"
+    code: CPT
+  core-log:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CLG
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Core Log
+    legacyCodes:
+      - "371"
+    code: CLG
+  core-mat:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CMT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Core Mat
+    legacyCodes:
+      - "370"
+    code: CMT
+  corner-pavement-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PVC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Corner Pavement (Type)
+    legacyCodes:
+      - "308"
+    code: PVC
+  culvert-pipe-ex-cu1-b-12-cmp:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CU
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Culvert Pipe (Ex. CU1 B 12 CMP)
+    legacyCodes:
+      - "410"
+    code: CU
+  curb-face-or-gutter:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GU
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Curb Face/Gutter (Type)
+    legacyCodes:
+      - "304"
+    code: GU
+  curb-inlet-city-inlet:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CIN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Curb Inlet (City Inlet)
+    legacyCodes:
+      - "402"
+    code: CIN
+  dashed-paint-stripe-skip-track:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Dashed Paint Stripe (skip track)
+    legacyCodes: []
+    code: DP
+  deck-porch-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Deck/Porch (Type)
+    legacyCodes:
+      - "205"
+    code: DK
+  delineator:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DEL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Delineator
+    legacyCodes:
+      - "323"
+    code: DEL
+  detectible-warning-surface:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Detectible Warning Surface
+    legacyCodes: []
+    code: DW
+  did-not-find:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DNF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Did Not Find
+    legacyCodes: []
+    code: DNF
+  ditch-or-creek-flowline:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: C/L Ditch, Creek
+    legacyCodes:
+      - "353"
+    code: FL
+  doorsill:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DSL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Doorsill
+    legacyCodes:
+      - "230"
+    code: DSL
+  drip-line-edge:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Drip Line Edge
+    legacyCodes:
+      - "805"
+    code: DL
+  edge-landscaping:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Landscaping
+    legacyCodes:
+      - "806"
+    code: EL
+  edge-of-asphalt:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EA
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Asphalt
+      - code: EOA
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Edge of Asphalt
+      - code: EA
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Edge of Asphalt
+    legacyCodes:
+      - "321"
+    code: EA
+  edge-of-berm-shoulder:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ES
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Berm/Shoulder
+    legacyCodes:
+      - "306"
+    code: ES
+  edge-of-brick:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Brick
+    legacyCodes:
+      - "322"
+    code: EB
+  edge-of-concrete:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Concrete
+      - code: EOC
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Edge of Concrete
+      - code: EC
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Edge of Concrete
+    legacyCodes:
+      - "320"
+    code: EC
+  edge-of-concrete-pad:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Concrete Pad
+    legacyCodes:
+      - "201"
+    code: CP
+  edge-of-driveway:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ED
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Driveway (Type)
+    legacyCodes:
+      - "309"
+    code: ED
+  edge-of-field:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Field
+    legacyCodes: []
+    code: EF
+  edge-of-gravel:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EG
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Gravel
+      - code: EOG
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Edge of Gravel
+      - code: EG
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Edge of Gravel
+    legacyCodes:
+      - "312"
+    code: EG
+    examples:
+      - |-
+        EG1 B
+        EG1
+        EG1 E
+  edge-of-hedge:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Hedge
+    legacyCodes:
+      - "803"
+    code: HE
+  edge-of-pavement:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Pavement (Type)
+    legacyCodes:
+      - "303"
+    code: EP
+  edge-of-sidewalk:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Sidewalk (Type)
+    legacyCodes:
+      - "202"
+    code: EW
+  edge-of-water:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WA
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Water
+      - code: WA
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Edge of Water
+    legacyCodes:
+      - "355"
+    code: WA
+  edge-of-woods:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge of Woods
+      - code: TL
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Treeline/Edge of Woods
+      - code: WD
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Treeline/Edge of Woods
+    legacyCodes:
+      - "802"
+    code: WD
+  edge-paved-ditch:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Paved Ditch
+    legacyCodes:
+      - "354"
+    code: PD
+  edge-wall-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Wall (Type)
+    legacyCodes:
+      - "206"
+    code: WL
+  edge-wetland:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Edge Wetland
+    legacyCodes:
+      - "252"
+    code: WT
+  elec-trans-perimeter:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ET
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Elec Trans. Perimeter
+    legacyCodes:
+      - "908"
+    code: ET
+  electric-car-parking-charging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ECP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Car Parking / Charging
+    legacyCodes: []
+    code: ECP
+  electric-control-box-on-building:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EBX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Control Box (on building)
+    legacyCodes:
+      - "911"
+    code: EBX
+  electric-control-cabinet-above-grade:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ECB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Control Cabinet (above grade)
+    legacyCodes:
+      - "945"
+    code: ECB
+  electric-handhole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EHH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Handhole
+    legacyCodes:
+      - "934"
+    code: EHH
+  electric-line-marker:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EMK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Line Marker
+    legacyCodes:
+      - "909"
+    code: EMK
+  electric-manhole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Manhole
+    legacyCodes:
+      - "907"
+    code: EMH
+  electric-meter:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EMT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Meter
+    legacyCodes:
+      - "913"
+    code: EMT
+  electric-pedestal-above-grade:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EPD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Pedestal (above grade)
+    legacyCodes: []
+    code: EPD
+  electric-pull-box:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: EPB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Pull Box
+    legacyCodes:
+      - "910"
+    code: EPB
+    examples:
+      - EPB UE1 B
+  farm-field-fence:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Farm Field Fence
+    legacyCodes:
+      - "235"
+    code: FF
+  farm-spigot:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FMS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Farm Spigot
+    legacyCodes:
+      - "619"
+    code: FMS
+  fence:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fence
+    legacyCodes:
+      - "225"
+    code: FE
+  fence-line-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fence Line (Type)
+    legacyCodes:
+      - "110"
+    code: FN
+  fence-post-boundary:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FFP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fence Post (Boundary)
+    legacyCodes:
+      - "109"
+    code: FFP
+  fiber-optic-box-cabinet-above-grade:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FCB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fiber Optic Box/Cabinet (above grade)
+    legacyCodes:
+      - "947"
+    code: FCB
+  fiber-optic-line-markings:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fiber Optic Line (paint/flagging)
+    legacyCodes:
+      - "922"
+    code: UF
+  fiber-optic-manhole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fiber Optic Manhole
+    legacyCodes:
+      - "948"
+    code: FMH
+  fiber-optic-marker:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FMK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fiber Optic Marker
+    legacyCodes:
+      - "914"
+    code: FMK
+  fiber-optic-pedestal:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FPD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fiber Optic Pedestal
+    legacyCodes: []
+    code: FPD
+  fiber-optic-pull-box-flush:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FPB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fiber Optic Pull Box (flush)
+    legacyCodes:
+      - "942"
+    code: FPB
+  finish-floor:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FFE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Finish Floor
+    legacyCodes:
+      - "203"
+    code: FFE
+  fire-department-connection:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FDC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fire Department Connection
+    legacyCodes:
+      - "617"
+    code: FDC
+  fire-dept-conn-on-bldg:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FDB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fire Dept. Conn. On Bldg.
+    legacyCodes:
+      - "618"
+    code: FDB
+  fire-hydrant:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HYD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Fire Hydrant
+    legacyCodes:
+      - "604"
+    code: HYD
+    examples:
+      - HYD
+  flag-pole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FGP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Flag Pole
+    legacyCodes:
+      - "210"
+    code: FGP
+  flared-end-section:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FES
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Flared End Section
+    legacyCodes: []
+    code: FES
+  force-main:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Force Main
+    legacyCodes:
+      - "511"
+    code: FM
+  found-chiseled-mark:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FCH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Chiseled Mark
+    legacyCodes:
+      - "105"
+    code: FCH
+  found-concrete-monument:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FCM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Concrete Monument
+    legacyCodes:
+      - "106"
+    code: FCM
+  found-drill-hole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FDH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Drill Hole
+    legacyCodes:
+      - "111"
+    code: FDH
+  found-iron-pin-size:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FIR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Iron Pin (size)
+    legacyCodes:
+      - "102"
+    code: FIR
+  found-iron-pipe-size:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FIP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Iron Pipe (size)
+    legacyCodes:
+      - "116"
+    code: FIP
+  found-mag-nail:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FMN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found MAG Nail
+    legacyCodes: []
+    code: FMN
+  found-nail:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FNL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Nail
+    legacyCodes:
+      - "119"
+    code: FNL
+  found-pk-nail:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FPK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found PK Nail
+    legacyCodes:
+      - "104"
+    code: FPK
+  found-railroad-spike:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FRS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Railroad Spike
+    legacyCodes:
+      - "103"
+    code: FRS
+  found-rebar:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FRB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Rebar (size)
+    legacyCodes:
+      - "118"
+    code: FRB
+    examples:
+      - FRB *5/8" W/CAP
+  found-right-of-way-monument:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FRW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found R/W Monument
+    legacyCodes:
+      - "107"
+    code: FRW
+  found-state-monument:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FSM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found State Monument
+    legacyCodes:
+      - "117"
+    code: FSM
+  found-stone:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FST
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Found Stone
+    legacyCodes:
+      - "108"
+    code: FST
+  gabion-wall:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GA
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gabion Wall
+    legacyCodes:
+      - "420"
+    code: GA
+  gas-box-gas-valve:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GBX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gas Box (Gas Valve)
+    legacyCodes:
+      - "702"
+    code: GBX
+  gas-line-marker:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GMK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gas Line Marker
+    legacyCodes:
+      - "701"
+    code: GMK
+  gas-line-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UG
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gas Line (paint/flagging)
+    legacyCodes:
+      - "706"
+    code: UG
+  gas-manhole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gas Manhole
+    legacyCodes:
+      - "700"
+    code: GMH
+  gas-meter:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GMT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gas Meter
+    legacyCodes:
+      - "703"
+    code: GMT
+  gas-tap:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GTP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gas Tap
+    legacyCodes:
+      - "704"
+    code: GTP
+  gas-well:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GWL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gas Well
+    legacyCodes:
+      - "707"
+    code: GWL
+  gps-station:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GPS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: GPS Station
+    legacyCodes:
+      - "113"
+    code: GPS
+  gps-station-check:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GCK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: GPS Station Check
+    legacyCodes:
+      - "124"
+    code: GCK
+  grade-break:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Grade Break
+    legacyCodes:
+      - "356"
+    code: GB
+  grave:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GRV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Grave
+    legacyCodes:
+      - "241"
+    code: GRV
+  gravel:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GVL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gravel
+    legacyCodes:
+      - "311"
+    code: GVL
+  ground-light:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GLT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Ground Light
+    legacyCodes:
+      - "211"
+    code: GLT
+  ground-shot:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GND
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Ground Shot (slope)
+    legacyCodes:
+      - "350"
+    code: GND
+  guard-rail:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Guide Rail
+    legacyCodes:
+      - "208"
+    code: GR
+  guy-pole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GUP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Guy Pole
+    legacyCodes:
+      - "902"
+    code: GUP
+  guy-wire:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GUY
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Guy Wire
+    legacyCodes:
+      - "901"
+    code: GUY
+  handicap-symbol:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HCP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Handicap Symbol
+    legacyCodes:
+      - "245"
+    code: HCP
+  handrail-railing:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Handrail (Railing)
+      - code: RAL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Handrail (Railing)
+    legacyCodes:
+      - "224"
+    code: HR
+    review:
+      issue: REV-038
+      note: HR and RAL have the same table description. Confirm whether RAL is accepted input before adding an alias.
+  headwall-endwall-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Headwall/Endwall (Type)
+    legacyCodes:
+      - "405"
+    code: HW
+  high-point:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HPT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: High Point
+    legacyCodes:
+      - "357"
+    code: HPT
+  high-tension-tower:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HTT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: High Tension Tower
+    legacyCodes:
+      - "912"
+    code: HTT
+  hose-bib:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HBB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Hose Bib
+    legacyCodes:
+      - "612"
+    code: HBB
+  inlet-circular:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: INR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Inlet (circular)
+    legacyCodes:
+      - "413"
+    code: INR
+  inlet-square:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: INS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Inlet Square
+    legacyCodes:
+      - "417"
+    code: INS
+  irrigation-control-box:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ICB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Irrigation Control Box
+    legacyCodes:
+      - "616"
+    code: ICB
+  irrigation-valve:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: IVL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Irrigation Valve
+    legacyCodes:
+      - "615"
+    code: IVL
+  lead-plug:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: FLP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Lead Plug
+    legacyCodes:
+      - "123"
+    code: FLP
+  lift-station-structure:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LFS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Lift Station Structure
+    legacyCodes: []
+    code: LFS
+  light-standard:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LIT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Light Standard
+    legacyCodes:
+      - "214"
+    code: LIT
+  liner-fabric:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Liner/Fabric
+    legacyCodes:
+      - "972"
+    code: LN
+  low-point:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LPT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Low Point
+    legacyCodes:
+      - "358"
+    code: LPT
+  mailbox:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: MBX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Mailbox
+    legacyCodes:
+      - "207"
+    code: MBX
+  manhole-utility-unknown:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Manhole (Utility Unknown)
+    legacyCodes:
+      - "923"
+    code: UMH
+  misc-line-note-req:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: MI
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Misc. Line (note req.)
+    legacyCodes:
+      - "238"
+    code: MI
+  misc-point-note-req:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: MIP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Misc. Point (note req.)
+    legacyCodes:
+      - "243"
+    code: MIP
+  monitor-well-ground:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: MWG
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Monitor Well @ Ground
+    legacyCodes:
+      - "253"
+    code: MWG
+  monitor-well-top-of-cover:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: MWC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Monitor Well @ Top of Cover
+    legacyCodes:
+      - "251"
+    code: MWC
+  monitor-well-top-pvc:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: MWP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Monitor Well @ Top PVC
+    legacyCodes:
+      - "255"
+    code: MWP
+  oil-well:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: OIL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Oil Well
+    legacyCodes:
+      - "924"
+    code: OIL
+  overhead-electric:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: OE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Overhead Electric
+    legacyCodes:
+      - "932"
+    code: OE
+  overhead-telephone:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: OT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Overhead Telephone
+    legacyCodes:
+      - "933"
+    code: OT
+  overhead-traffic:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: OR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Overhead Traffic
+    legacyCodes: []
+    code: OR
+  overhead-wire:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: OH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Overhead Wire
+    legacyCodes:
+      - "931"
+    code: OH
+  paint-arrow:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ARW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Paint Arrow
+    legacyCodes:
+      - "310"
+    code: ARW
+  parking-marker-post-flag-id:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PMK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Parking Marker (Post / Flag ID)
+    legacyCodes: []
+    code: PMK
+  parking-meter:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PMT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Parking Meter
+    legacyCodes:
+      - "223"
+    code: PMT
+  parking-pay-station:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PST
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Parking Pay Station
+    legacyCodes: []
+    code: PST
+  pavement-centerline:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: C/L Pavement (Type)
+    legacyCodes:
+      - "305"
+    code: CL
+  perc-hole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PRC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Perc Hole
+    legacyCodes:
+      - "951"
+    code: PRC
+  pipe-invert:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: INV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Pipe Invert (Type/size)
+    legacyCodes:
+      - "403"
+    code: INV
+  pipe-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PPE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Pipe (Type)
+    legacyCodes:
+      - "929"
+    code: PPE
+  piv-post-indicator-valve:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PIV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: PIV - Post Indicator Valve
+    legacyCodes:
+      - "613"
+    code: PIV
+  point-of-compound-curve:
+    status: draft
+    reconciliation: provisionally-adopted
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "134"
+    code: PCC
+    geometry: point
+  point-on-curve:
+    status: draft
+    reconciliation: provisionally-adopted
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "135"
+    code: POC
+    geometry: point
+  point-on-tangent:
+    status: draft
+    reconciliation: provisionally-adopted
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "135"
+    code: POT
+    geometry: point
+  power-pole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PWP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Power Pole
+    legacyCodes:
+      - "900"
+    code: PWP
+  pressure-reducer-box-above-grade:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PRB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Pressure Reducer Box (above grade)
+    legacyCodes: []
+    code: PRB
+  propane-tank:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PTK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Propane Tank
+    legacyCodes:
+      - "705"
+    code: PTK
+  railroad-ballast:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Railroad Ballast
+    legacyCodes:
+      - "219"
+    code: RB
+  railroad-c-l-rail:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Railroad @ C/L Rail
+    legacyCodes:
+      - "217"
+    code: RR
+  railroad-c-l-tracks:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Railroad @ C/L Tracks
+    legacyCodes:
+      - "218"
+    code: RC
+  railroad-crossing-arm:
+    status: draft
+    reconciliation: provisionally-adopted
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "138"
+    code: RRX
+    geometry: point
+  railroad-mile-post:
+    status: draft
+    reconciliation: provisionally-adopted
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "137"
+    code: RRM
+    geometry: point
+  railroad-signal:
+    status: draft
+    reconciliation: provisionally-adopted
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "137"
+    code: RRS
+    geometry: point
+  railroad-signal-box:
+    status: draft
+    reconciliation: provisionally-adopted
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "138"
+    code: RSB
+    geometry: point
+  recessed-curb-inlet:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RCI
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Recessed Curb Inlet
+    legacyCodes:
+      - "418"
+    code: RCI
+  riprap:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Riprap
+    legacyCodes:
+      - "404"
+    code: RP
+  riser-pipe:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RIP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Riser Pipe
+    legacyCodes:
+      - "412"
+    code: RIP
+  roof-drain-downspout:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Roof Drain (Downspout)
+    legacyCodes:
+      - "421"
+    code: DS
+  sanitary-force-main-marker:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SMK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sanitary Force Main Marker
+    legacyCodes: []
+    code: SMK
+  sanitary-line-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sanitary Line (paint/flagging)
+    legacyCodes:
+      - "506"
+    code: SN
+  sanitary-manhole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sanitary Manhole
+    legacyCodes:
+      - "500"
+    code: SMH
+  sanitary-wye:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SWY
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sanitary Wye
+    legacyCodes:
+      - "504"
+    code: SWY
+  satellite-dish:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SAT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Satellite Dish
+    legacyCodes:
+      - "213"
+    code: SAT
+  seam:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Seam
+    legacyCodes:
+      - "970"
+    code: SM
+  seam-destruct:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Seam Destruct
+    legacyCodes:
+      - "971"
+    code: SX
+  section-corner-monument:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SCM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Section Corner Mon.
+    legacyCodes:
+      - "125"
+    code: SCM
+  seep:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SEP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Seep
+    legacyCodes:
+      - "952"
+    code: SEP
+  septic-tank:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: STN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Septic Tank
+    legacyCodes:
+      - "503"
+    code: STN
+  set-chisel-mark-cut:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SCH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Set Chisel Mark (Cut +)
+    legacyCodes: []
+    code: SCH
+  set-iron-pipe:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SIP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Set Iron Pipe
+    legacyCodes: []
+    code: SIP
+  set-mag-nail:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SMN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Set Mag Nail
+    legacyCodes:
+      - "126"
+    code: SMN
+  set-rebar-cap:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SRB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Set Rebar/Cap
+    legacyCodes: []
+    code: SRB
+  sewer-box-valve:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SBX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sewer box / valve
+    legacyCodes: []
+    code: SBX
+  sign:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SGN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sign
+    legacyCodes:
+      - "212"
+    code: SGN
+  sign-wood-or-billboard:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SI
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sign (Wood or Billboard)
+    legacyCodes:
+      - "233"
+    code: SI
+  silt-fence:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Silt Fence
+    legacyCodes:
+      - "257"
+    code: SF
+  soil-sample:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SSM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Soil Sample
+    legacyCodes:
+      - "254"
+    code: SSM
+  spigot:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SPG
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Spigot
+    legacyCodes:
+      - "606"
+    code: SPG
+  sprinkler-head:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SPH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Sprinkler Head
+    legacyCodes:
+      - "614"
+    code: SPH
+  sprinkler-valve:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SPV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Spinkler Valve
+    legacyCodes:
+      - "607"
+    code: SPV
+  stand-pipe:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SPP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Stand Pipe
+    legacyCodes:
+      - "508"
+    code: SPP
+  stand-pipe-utility:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: MSP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Stand Pipe (Utility)
+    legacyCodes:
+      - "939"
+    code: MSP
+  steam-line-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: ST
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Steam Line (paint/flagging)
+    legacyCodes:
+      - "935"
+    code: ST
+  steam-manhole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: STM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Steam Manhole
+    legacyCodes:
+      - "936"
+    code: STM
+  steps-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Steps (Type)
+    legacyCodes:
+      - "216"
+    code: SP
+  storm-manhole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Storm Manhole
+    legacyCodes:
+      - "400"
+    code: DMH
+  storm-manhole-pennsylvania:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Storm Manhole (Pennsylvania)
+    legacyCodes: []
+    code: PMH
+  storm-sewer-line-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Storm Sewer Line (paint/flagging)
+    legacyCodes:
+      - "415"
+    code: SD
+  stump:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: STU
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Stump
+    legacyCodes:
+      - "807"
+    code: STU
+  swale:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Swale
+    legacyCodes:
+      - "362"
+    code: SW
+  telephone-box-cabinet-above-grade:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TCB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Telephone Box/Cabinet (above grade)
+    legacyCodes:
+      - "946"
+    code: TCB
+  telephone-line-marker:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TMK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Telephone Line Marker
+    legacyCodes:
+      - "905"
+    code: TMK
+  telephone-line-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Telephone Line (paint/flagging)
+    legacyCodes:
+      - "919"
+    code: UT
+  telephone-manhole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Telephone Manhole
+    legacyCodes:
+      - "906"
+    code: TMH
+  telephone-pedestal:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TPD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Telephone Pedestal
+    legacyCodes:
+      - "904"
+    code: TPD
+  telephone-pole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TEP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Telephone Pole
+    legacyCodes:
+      - "903"
+    code: TEP
+  telephone-pull-box-flush:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TPB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Telephone Pull Box (flush)
+    legacyCodes:
+      - "926"
+    code: TPB
+  test-boring:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BRN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Test Boring
+    legacyCodes:
+      - "950"
+    code: BRN
+  test-pit:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TPT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Test Pit
+    legacyCodes:
+      - "250"
+    code: TPT
+  test-site:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TST
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Test Site
+    legacyCodes:
+      - "256"
+    code: TST
+  toe-of-slope:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Toe of Slope
+      - code: BS
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Bottom Slope
+    legacyCodes:
+      - "352"
+    code: BS
+  top-face-conc-curb-height:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top Face Conc. Curb (height)
+    legacyCodes:
+      - "314"
+    code: TC
+  top-of-bank:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top of Bank
+      - code: TB
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Top Bank
+    legacyCodes:
+      - "359"
+    code: TB
+  top-of-pavement-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PVT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top of Pavement (Type)
+    legacyCodes:
+      - "307"
+    code: PVT
+  top-of-pipe:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TPP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top of Pipe
+    legacyCodes:
+      - "411"
+    code: TPP
+  top-of-slope:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top of Slope
+      - code: TS
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Top Slope
+    legacyCodes:
+      - "351"
+    code: TS
+  top-of-wall-height:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top of Wall (height)
+      - code: TW
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Top of Wall
+    legacyCodes:
+      - "228"
+    code: TW
+  top-of-waste:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TWS
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top of Waste
+    legacyCodes:
+      - "974"
+    code: TWS
+  top-or-back-of-curb:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top/Back Curb (Type)
+    legacyCodes:
+      - "302"
+    code: BC
+  top-utility-pipe-type:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TUP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Top Utility Pipe (Type)
+    legacyCodes:
+      - "930"
+    code: TUP
+  traffic-detector-housing:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RDH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traffic Detector Housing
+    legacyCodes:
+      - "941"
+    code: RDH
+  traffic-line-paint-flagging:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UR
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traffic Line (paint/flagging)
+    legacyCodes:
+      - "937"
+    code: UR
+  traffic-manhole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traffic Manhole
+    legacyCodes:
+      - "916"
+    code: RMH
+  traffic-pole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RPL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traffic Pole
+    legacyCodes:
+      - "915"
+    code: RPL
+  traffic-pull-box-flush:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RPB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traffic Pull Box (flush)
+    legacyCodes:
+      - "940"
+    code: RPB
+  traffic-signal-cabinet-above-grade:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RCB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traffic Signal Cabinet (above grade)
+    legacyCodes:
+      - "918"
+    code: RCB
+  transformer:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TFM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Transformer
+    legacyCodes:
+      - "938"
+    code: TFM
+  traverse-point:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TRV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traverse Point
+      - code: TRV
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Traverse (Control) Point
+      - code: trv
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Traverse (Control) Point
+    legacyCodes:
+      - "101"
+    code: TRV
+  traverse-station-check:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CHK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traverse Station Check
+    legacyCodes:
+      - "115"
+    code: CHK
+  tree-conifer-type-size:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TRC
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Tree, Conifer (Type/size)
+    legacyCodes:
+      - "801"
+    code: TRC
+  tree-deciduous-type-size:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TRD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Tree, Deciduous (Type/size)
+    legacyCodes:
+      - "800"
+    code: TRD
+  trench-drain:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Trench Drain
+    legacyCodes:
+      - "409"
+    code: TD
+  tunnel:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TUN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Tunnel
+    legacyCodes:
+      - "226"
+    code: TUN
+  underground-electric-line-markings:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Electric Line (paint/flagging)
+    legacyCodes:
+      - "920"
+    code: UE
+  unknown-utility-pull-box-flush:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UPB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Unknown Utility Pull Box (flush)
+    legacyCodes:
+      - "949"
+    code: UPB
+  utility-cabinet-unknown-above-grade:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UCB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Utility Cabinet (unknown, above grade)
+    legacyCodes:
+      - "927"
+    code: UCB
+  utility-pole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UPL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Utility Pole
+    legacyCodes:
+      - "944"
+    code: UPL
+  utility-pothole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UPH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Utility Pothole
+    legacyCodes: []
+    code: UPH
+  valve-box-unknown-flush:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: VBX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Valve Box (unknown, flush)
+    legacyCodes:
+      - "925"
+    code: VBX
+  vent:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: VNT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Vent
+    legacyCodes:
+      - "507"
+    code: VNT
+  waste-water-manhole:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WWM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Waste Water Manhole
+    legacyCodes: []
+    code: WWM
+  water-bottom:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WBT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Bottom
+    legacyCodes:
+      - "363"
+    code: WBT
+  water-box-water-valve:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WBX
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Box (Water Valve)
+    legacyCodes:
+      - "602"
+    code: WBX
+  water-level:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WLV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Level
+    legacyCodes:
+      - "364"
+    code: WLV
+  water-manhole:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WMH
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Manhole
+    legacyCodes:
+      - "600"
+    code: WMH
+  water-meter:
+    status: draft
+    reconciliation: equivalent
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WMT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Meter
+    legacyCodes:
+      - "610"
+    code: WMT
+  water-pump:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WPM
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Pump
+    legacyCodes:
+      - "611"
+    code: WPM
+  water-tap:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WTP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Tap
+    legacyCodes:
+      - "603"
+    code: WTP
+  water-well:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WWL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Water Well
+    legacyCodes:
+      - "605"
+    code: WWL
+  waterline-marker:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WMK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Waterline Marker
+    legacyCodes:
+      - "608"
+    code: WMK
+  waterline-markings:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: UW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Waterline (paint/flagging)
+    legacyCodes:
+      - "609"
+    code: UW
+  white-paint-stripe:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: White Paint Stripe
+    legacyCodes:
+      - "301"
+    code: WP
+  wood-fence:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Wood Fence
+    legacyCodes:
+      - "236"
+    code: WF
+  wood-stake-hub:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: HUB
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Wood Stake/Hub
+    legacyCodes:
+      - "120"
+    code: HUB
+  wrought-iron-fence:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: IF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Wrought Iron Fence
+    legacyCodes:
+      - "237"
+    code: IF
+  yellow-paint-stripe:
+    status: draft
+    reconciliation: cec-only
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: YP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Yellow Paint Stripe
+    legacyCodes:
+      - "300"
+    code: YP

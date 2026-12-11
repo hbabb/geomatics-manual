@@ -8,24 +8,19 @@ const { rows } = await loadFeatureLibrary();
 
 <StarlightPage
   frontmatter={{
-    title: "Illustrated feature library",
+    title: "Feature library",
     description:
-      "Browse physical features by name and view source-supported field collection guidance.",
+      "Browse field features by name and look up current, historical and unresolved codes.",
   }}
 >
+  <p>Open a feature to see its description, geometry and codes.</p>
   <p>
-    Open a feature to see its physical definition, available illustrations and
-    coding references.
-  </p>
-  <p>
-    <a href="/reference/feature-indexes/">Browse the feature indexes</a>
+    <a href="/reference/feature-indexes/codes/">Look up a field code</a>
+    or <a href="/reference/feature-indexes/">browse all feature indexes</a>.
   </p>
   {rows.length ? (
     <FeatureTable rows={rows} />
   ) : (
-    <p>
-      Feature definitions are pending source verification and reuse
-      authorization.
-    </p>
+    <p>No feature records are available.</p>
   )}
 </StarlightPage>

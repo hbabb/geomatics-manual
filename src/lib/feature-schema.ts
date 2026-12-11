@@ -3,6 +3,7 @@ import { z } from "astro/zod";
 export const featureId = z.string().regex(/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/);
 const text = z.string().trim().min(1);
 const code = z.string().regex(/^[A-Z0-9][A-Z0-9._+-]*$/);
+const recordedCode = z.string().regex(/^[A-Za-z0-9][A-Za-z0-9._+-]*$/);
 
 export const categories = {
   "control-and-monumentation": "Control and monumentation",
@@ -83,7 +84,13 @@ const mapping = z.strictObject({
   legacyCodes: z.array(z.string().regex(/^\d+$/)).default([]),
   aliases: z.array(code).default([]),
   sourceCodes: z
-    .array(z.strictObject({ code, source: sourceReference }))
+    .array(
+      z.strictObject({
+        code: recordedCode,
+        source: sourceReference,
+        label: text.optional(),
+      }),
+    )
     .default([]),
   status,
   reconciliation: z.enum([
@@ -109,7 +116,7 @@ const mapping = z.strictObject({
 });
 
 const command = z.strictObject({
-  code,
+  code: z.union([code, z.literal("*")]),
   title: text,
   syntax: text,
   behavior: text,

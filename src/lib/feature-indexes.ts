@@ -1,10 +1,10 @@
-import type { LibraryRow } from "./feature-library";
+import { codesForFeature, type LibraryRow } from "./feature-library";
 import { categories } from "./feature-schema";
 
 export const indexRoot = "/reference/feature-indexes/";
 
 const indexes = {
-  codes: "Alphabetical baseline codes",
+  codes: "Alphabetical field codes",
   "legacy-codes": "Legacy numeric codes",
   descriptions: "Alphabetical feature descriptions",
   categories: "Features by category",
@@ -35,13 +35,6 @@ export function groupsForIndex(id: keyof typeof indexes, rows: LibraryRow[]) {
           rows: rows.filter((row) => row.feature.data.category === slug),
         }))
         .filter((group) => group.rows.length);
-    case "codes":
-      rows = rows
-        .filter((row) => row.baseline?.code)
-        .sort((a, b) =>
-          numeric.compare(a.baseline?.code ?? "", b.baseline?.code ?? ""),
-        );
-      break;
     case "legacy-codes":
       rows = rows
         .filter(firstLegacy)
@@ -74,4 +67,25 @@ export function groupsForIndex(id: keyof typeof indexes, rows: LibraryRow[]) {
     }
   }
   return [{ slug: "", title: "", rows }];
+}
+
+export function groupFieldCodes(rows: LibraryRow[]) {
+  const entries = rows
+    .flatMap((row) =>
+      codesForFeature(row).map((record) => ({
+        ...record,
+        feature: row.feature,
+      })),
+    )
+    .sort(
+      (a, b) =>
+        numeric.compare(a.code, b.code) ||
+        a.feature.data.title.localeCompare(b.feature.data.title),
+    );
+  const groups = Map.groupBy(entries, ({ code }) => code[0].toUpperCase());
+  return [...groups].map(([letter, entries]) => ({
+    heading: letter,
+    slug: `code-${letter.toLowerCase()}`,
+    entries,
+  }));
 }

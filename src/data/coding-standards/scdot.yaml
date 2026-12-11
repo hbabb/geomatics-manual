@@ -1,4 +1,1074 @@
 name: SCDOT Reference Coding Standard
 version: 0.1.0
 role: reference
-features: {}
+features:
+  air-conditioning-unit:
+    code: AC
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: AC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Air Conditioner Unit
+      - code: AC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "108"
+        label: Air Conditioner Unit
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "108"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  benchmark:
+    code: BM
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: BM
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Bench Mark
+      - code: BM
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "110"
+        label: Bench Mark
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "110"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  building-outline:
+    code: B
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: B
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Building
+      - code: B
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "108"
+        label: Building
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "108"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  catch-basin:
+    code: CBN
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: CBN
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Catch Basin
+      - code: CBN
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "112"
+        label: Catch Basin
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "112"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  edge-of-pavement:
+    code: EP
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: EP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Edge Of Pavement
+      - code: EP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "119"
+        label: Edge Of Pavement
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "119"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  electric-manhole:
+    code: MHE
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: MHE
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Man Hole Electric
+      - code: MHE
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "128"
+        label: Man Hole Electric
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "128"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  fiber-optic-line-markings:
+    code: FOL
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: FOL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Fiber Optic Cable
+      - code: FOL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "122"
+        label: Fiber Optic Cable
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "122"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  fire-hydrant:
+    code: FH
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: FH
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Fire Hydrant
+      - code: FH
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "121"
+        label: Fire Hydrant
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "121"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  flag-pole:
+    code: FLAG
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: FLAG
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Flag Pole
+      - code: FLAG
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "121"
+        label: Flag Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "121"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  gas-manhole:
+    code: MHG
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: MHG
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Man Hole Gas
+      - code: MHG
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "128"
+        label: Man Hole Gas
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "128"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  gas-meter:
+    code: GM
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: GM
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Gas Meter
+      - code: GM
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "123"
+        label: Gas Meter
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "123"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  grave:
+    code: GRV
+    status: requires-review
+    reconciliation: geometry-conflict
+    sourceCodes:
+      - code: GRV
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Grave
+      - code: GRV
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "124"
+        label: Grave
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "124"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm observation geometry for this physical match. Retain the baseline and reference geometries separately.
+  ground-light:
+    code: FLT
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: FLT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Flood - Ground Light
+      - code: FLT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "121"
+        label: Flood / Ground Light
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "121"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  guard-rail:
+    code: GR
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: GR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Guard Rail
+      - code: GR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "124"
+        label: Guard Rail
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "124"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  guy-pole:
+    code: GP
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: GP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Guy Pole
+      - code: GP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "123"
+        label: Guy Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "123"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  irrigation-valve:
+    code: IRV
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: IRV
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Irrigation Valve
+      - code: IRV
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "126"
+        label: Irrigation Valve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "126"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  manhole-utility-unknown:
+    code: MHU
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: MHU
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Man Hole Utility
+      - code: MHU
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "129"
+        label: Man Hole Utility
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "129"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  misc-line-note-req:
+    code: MSL
+    status: requires-review
+    reconciliation: dtm-conflict
+    sourceCodes:
+      - code: MSL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Miscellaneous Line
+      - code: MSL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "130"
+        label: Miscellaneous Line
+    geometry: line
+    dtm:
+      classification: requires-review
+      note: "DTM discrepancy: detail No; summary DTM."
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "130"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+      - document: scdot
+        section: §5.07 suggested DTM
+        pdfPages: "154"
+    review:
+      issue: REV-020
+      note: "DTM discrepancy: detail No; summary DTM."
+  misc-point-note-req:
+    code: MSP
+    status: requires-review
+    reconciliation: dtm-conflict
+    sourceCodes:
+      - code: MSP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Miscellaneous Point
+      - code: MSP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "130"
+        label: Miscellaneous Point
+    geometry: point
+    dtm:
+      classification: requires-review
+      note: "DTM discrepancy: detail No; summary DTM."
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "130"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+      - document: scdot
+        section: §5.07 suggested DTM
+        pdfPages: "154"
+    review:
+      issue: REV-020
+      note: "DTM discrepancy: detail No; summary DTM."
+  overhead-electric:
+    code: OH
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: OH
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Overhead Electric
+      - code: OH
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "131"
+        label: Overhead Electric
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "131"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  overhead-telephone:
+    code: OHT
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: OHT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Overhead Telephone
+      - code: OHT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "132"
+        label: Overhead Telephone
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "132"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  point-of-compound-curve:
+    code: PCC
+    status: draft
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PCC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point of Compound Curve
+      - code: PCC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "134"
+        label: Point of Compound Curve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "134"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  point-on-curve:
+    code: POC
+    status: draft
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: POC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point on Curve
+      - code: POC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "135"
+        label: Point On Curve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "135"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  point-on-tangent:
+    code: POT
+    status: draft
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: POT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point on Tangent
+      - code: POT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "135"
+        label: Point On Tangent
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "135"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  power-pole:
+    code: PP
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: PP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Power Pole
+      - code: PP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "135"
+        label: Power Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "135"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  railroad-crossing-arm:
+    code: RRX
+    status: draft
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RRX
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Railroad Crossing Arm
+      - code: RRX
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "138"
+        label: Railroad Crossing Arm
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "138"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  railroad-mile-post:
+    code: RRM
+    status: draft
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RRM
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Railroad Mile Post
+      - code: RRM
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "137"
+        label: Railroad Mile Post
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "137"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  railroad-signal:
+    code: RRS
+    status: draft
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RRS
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Railroad Signal
+      - code: RRS
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "137"
+        label: Railroad Signal
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "137"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  railroad-signal-box:
+    code: RSB
+    status: draft
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RSB
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Railroad Signal Box
+      - code: RSB
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "138"
+        label: Railroad Signal Box
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "138"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  sanitary-manhole:
+    code: MHS
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: MHS
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Man Hole Sewer
+      - code: MHS
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "129"
+        label: Man Hole Sewer
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "129"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  satellite-dish:
+    code: SAT
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: SAT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Satellite Dish
+      - code: SAT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "139"
+        label: Satellite Dish
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "139"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  spigot:
+    code: SPG
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: SPG
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Spigot - Water
+      - code: SPG
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "140"
+        label: Water Spigot
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "140"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  sprinkler-head:
+    code: SPK
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: SPK
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sprinkler - Water
+      - code: SPK
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "140"
+        label: Water Sprinkler
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "140"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  storm-manhole:
+    code: MHD
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: MHD
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Man Hole Drainage
+      - code: MHD
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "128"
+        label: Man Hole Drainage
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "128"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  telephone-manhole:
+    code: MHT
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: MHT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Man Hole Telephone
+      - code: MHT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "129"
+        label: Man Hole Telephone
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "129"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  telephone-pole:
+    code: TP
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: TP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Telephone Pole
+      - code: TP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "145"
+        label: Telephone Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "145"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+  toe-of-slope:
+    code: BS
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: BS
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Bottom of Slope
+      - code: BS
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "111"
+        label: Bottom of Slope
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "111"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  water-manhole:
+    code: MHW
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: MHW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Man Hole Water
+      - code: MHW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "129"
+        label: Man Hole Water
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "129"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+  water-meter:
+    code: WM
+    status: draft
+    reconciliation: equivalent
+    sourceCodes:
+      - code: WM
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Water Meter
+      - code: WM
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "151"
+        label: Water Meter
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "151"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
