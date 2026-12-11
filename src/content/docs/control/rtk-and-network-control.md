@@ -29,8 +29,3 @@ The source uses simultaneous static occupations to establish primary control. It
 2. Establish at least three site control points. Identify one as primary and the other two as secondary.
 3. Observe the control points using the RTK observation guidelines above.
 4. If practical or specified for the project, collect raw data on a VRS control point for post-processing. This point becomes the primary point according to the source procedure.
-
-## Sources
-
-- CEC Survey Manual, §4.5, PDF page 17 (printed page 12).
-- CEC Survey Manual, §§4.6–4.7, PDF pages 17–19 (printed pages 12–14).

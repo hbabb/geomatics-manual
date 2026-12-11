@@ -9,7 +9,7 @@ Build an organization-neutral baseline for survey and geomatics work on infrastr
 - Preserve source values, units, sequence, examples, technical terms and references. Flag ambiguities, historical practices and organization-specific dependencies. Keep editorial edits distinguishable from technical revisions.
 - Keep stable physical feature IDs independent of field codes. Use separate YAML coding standards with references to the canonical physical feature collection. Preserve CEC point and numbered line conventions, verified exceptions, command behavior and point-first multiple coding. Review collisions and DTM guidance by source.
 - Use accurate authored SVGs for technical line drawings. Verify dimensions and observations against the original. Record provenance and permissions for all assets. Keep source-derived material off the public remote unless the applicable reuse and publication permissions are documented.
-- Put verified and authorized migrated content and review summaries in the published Astro app through ordinary PRs. Follow the [migration workflow](docs/migration-plan.md).
+- Publish verified and authorized manual content through ordinary PRs. Keep source citations, discrepancy comparisons and the technical review register in repository documentation. State unresolved applicability or units directly in the affected manual procedure. Follow the [migration workflow](docs/migration-plan.md).
 - Reuse existing components, schemas and data. Add dependencies only when native behavior or existing tools cannot meet a concrete requirement.
 
 ## Validation and review checkpoints

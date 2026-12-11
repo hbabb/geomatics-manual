@@ -55,17 +55,6 @@ export default defineConfig({
         ...subjectGroup("Quality Assurance and Quality Control", "quality"),
         ...subjectGroup("Software Workflows", "software"),
         {
-          label: "Team Review",
-          items: [
-            { slug: "team-review" },
-            { slug: "team-review/feature-code-discrepancies" },
-            {
-              label: "Technical review register",
-              link: "/team-review/review-register/",
-            },
-          ],
-        },
-        {
           label: "Technical Reference",
           items: [
             { label: "Feature indexes", link: "/reference/feature-indexes/" },

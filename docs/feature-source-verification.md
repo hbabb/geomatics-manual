@@ -29,7 +29,7 @@ Keep both the individual and summary evidence. A DTM mark describes the applicab
 
 Of the 280 main CEC code strings and the 170 SCDOT summary strings, 36 are identical. The first-pass comparison yielded 19 different meanings, eight likely equivalents and nine cases requiring focused review of scope, geometry, measurement location or a repeated code. The likely equivalents remain candidates. A separate local shortlist records 32 candidate pairs with different code strings, including cases that should remain distinct. This shortlist does not cover all possible equivalents.
 
-Team reviewers can see the [published discrepancy and candidate comparison tables](../src/content/docs/team-review/feature-code-discrepancies.md). The underlying extraction worksheets remain working material. Use the cited physical PDF pages to verify any proposed disposition.
+The [discrepancy and candidate comparison tables](feature-code-discrepancies.md) record this analysis. The underlying extraction worksheets remain working material. Use the cited physical PDF pages to verify any proposed disposition.
 
 ## Reconciliation order
 

@@ -11,7 +11,7 @@ Use stable, recognizable objects. Examples in the source include permanent concr
 
 1. Set at least three benchmarks at each site. Where possible, place them outside work limits facing the project and mark their approximate locations on a reference map.
 2. Describe each benchmark unambiguously. Include its point number and coordinates in the field book once located with a total station.
-3. Use at least two published or established benchmark sources. Tie circuits to NAVD 88 unless otherwise requested under the source procedure. For preliminary work, the source permits an assumed starting elevation, such as 100.00, until published datum control is established. See [REV-006](/team-review/review-register/#rev-006) for datum review.
+3. Use at least two published or established benchmark sources. Tie circuits to NAVD 88 unless otherwise requested under the source procedure. For preliminary work, the source permits an assumed starting elevation, such as 100.00, until published datum control is established.
 
 ## Leveling circuits
 
@@ -26,7 +26,7 @@ Keep the rod vertical using its bubble when available. The source describes slow
 
 ## Source elevation closure table
 
-Here M is the circuit length in miles. The table does not identify the unit of the closure values. See [REV-031](/team-review/review-register/#rev-031) before using the table to evaluate a circuit.
+Here M is the circuit length in miles. The table does not identify the unit of the closure values. Confirm the closure unit before using the table to evaluate a circuit.
 
 | Classification         | Closure value |
 | ---------------------- | ------------- |
@@ -36,9 +36,3 @@ Here M is the circuit length in miles. The table does not identify the unit of t
 | Second Order, Class II | 0.035 × √M    |
 | Third Order            | 0.050 × √M    |
 | Construction layout    | 0.100 × √M    |
-
-The scanned leveling notes on PDF pages 29–31 remain pending individual image review.
-
-## Source
-
-CEC Survey Manual, §4.11, PDF pages 27–31 (printed pages 22–26).

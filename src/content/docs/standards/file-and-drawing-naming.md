@@ -39,7 +39,7 @@ On development projects, calculated and staked-as points can need project-specif
 | 10,000–19,999 | Calculated staking points                                                          |
 | 20,000–29,999 | As-staked points                                                                   |
 
-The coding attachment gives a separate set of ranges. Applicability remains open under REV-003 in the [technical review register](/team-review/review-register/).
+The coding attachment gives a separate set of ranges. Applicability remains open.
 
 ## Drawing folders and names
 
@@ -67,7 +67,3 @@ Keep drawings and associated files in `DWG`. Use `DWG/XRef` as the default locat
 | `Well`                              | Well plat                                  |
 | `LE`                                | Lease exhibit                              |
 | `Route`                             | Route survey                               |
-
-## Source
-
-CEC Survey Manual, §§2.1–2.7, PDF pages 9–10 (printed pages 4–5).

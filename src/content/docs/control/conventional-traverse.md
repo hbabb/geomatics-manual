@@ -7,8 +7,6 @@ sidebar:
 
 ## Field records
 
-For horizontal control or boundary traverse work without a collector, record mean angles, distances, side ties and sketches in hard notes. For every traverse, prepare a sketch showing traverse points, parcel lines, recovered monuments or boundary evidence, and point numbers. File a collector report in the field data directory when applicable. The scanned field notes and mean-angle report examples on PDF pages 21–24 remain pending verification for reuse.
-
 ## Set up the traverse
 
 1. Locate points outside the influence of proposed construction, using the permanent materials in the [general control requirements](/control/general-control-requirements/).
@@ -24,8 +22,6 @@ For horizontal control or boundary traverse work without a collector, record mea
 5. Record distances to both backsight and foresight at each setup to the nearest thousandth of a foot. Use both readings for checks and averaging.
 6. Give side ties a different number series from traverse points. Show numbers in notes and sketches. When extending an existing traverse, retain the identifiers of reused points and label them as existing. Keep new identifiers distinct.
 
-The source prohibits 360° or multifaceted prisms for traverse and side-tie measurements. A later standalone reference to 360-degree prisms in the same list is ambiguous. See [REV-023](/team-review/review-register/#rev-023).
+For horizontal control or boundary traverse work without a collector, record mean angles, distances, side ties and sketches in hard notes. For every traverse, prepare a sketch showing traverse points, parcel lines, recovered monuments or boundary evidence, and point numbers. File a collector report in the field data directory when applicable.
 
-## Source
-
-CEC Survey Manual, §4.8, PDF pages 19–24 (printed pages 14–19). See the [traverse calculations](/control/traverse-calculations/) for §§4.9–4.10.
+The source prohibits 360° or multifaceted prisms for traverse and side-tie measurements. A later standalone reference to 360-degree prisms in the same list is ambiguous.

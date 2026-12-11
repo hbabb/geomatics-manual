@@ -25,7 +25,6 @@ const { index, groups, previous, next } = Astro.props;
 const mode = {
   "legacy-codes": "legacy",
   descriptions: "description",
-  crosswalk: "crosswalk",
 } as const;
 const tableMode =
   index.id in mode ? mode[index.id as keyof typeof mode] : "standard";
@@ -46,7 +45,7 @@ const tableMode =
     .map(({ title, slug }) => ({ depth: 2, slug, text: title }))}
 >
   {["dtm", "non-dtm", "conditional-dtm"].includes(index.id) && (
-    <p>DTM classification applies within the named coding standard.</p>
+    <p>DTM classification applies within the baseline coding standard.</p>
   )}
   {groups.length ? (
     groups.map(({ title, slug, rows }) => (

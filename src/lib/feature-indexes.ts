@@ -1,4 +1,4 @@
-import { type LibraryRow, needsReview } from "./feature-library";
+import type { LibraryRow } from "./feature-library";
 import { categories } from "./feature-schema";
 
 export const indexRoot = "/reference/feature-indexes/";
@@ -13,8 +13,6 @@ const indexes = {
   dtm: "Included DTM features",
   "non-dtm": "Excluded DTM features",
   "conditional-dtm": "Conditional DTM features",
-  "technical-review": "Features requiring technical review",
-  crosswalk: "CEC-to-SCDOT code cross-reference",
 } as const;
 
 export const indexLinks = Object.entries(indexes).map(([id, title]) => ({
@@ -69,17 +67,11 @@ export function groupsForIndex(id: keyof typeof indexes, rows: LibraryRow[]) {
         "non-dtm": "excluded",
         "conditional-dtm": "conditional",
       }[id];
-      return (["baseline", "scdot"] as const).map((standard) => ({
-        slug: standard,
-        title: standard === "baseline" ? "Baseline" : "SCDOT reference",
-        rows: rows.filter(
-          (row) => row[standard]?.dtm?.classification === classification,
-        ),
-      }));
-    }
-    case "technical-review":
-      rows = rows.filter(needsReview);
+      rows = rows.filter(
+        (row) => row.baseline?.dtm?.classification === classification,
+      );
       break;
+    }
   }
   return [{ slug: "", title: "", rows }];
 }

@@ -16,9 +16,3 @@ With the same approval, locate a secondary corner using either a single in-line 
 ## Other points near an obstruction
 
 Use a total station or GPS offset observations for a point near an obstruction such as tree canopy. Choose positions far enough away to reduce obstruction effects. Measure at least three offsets. Use two for the distance-distance calculation and the third to check the result.
-
-The source offset diagrams on PDF pages 43–45 are pending [illustration review](/team-review/review-register/#rev-032).
-
-## Source
-
-CEC Survey Manual, §7.1 items 4–6, PDF pages 43–45 (printed pages 38–40).

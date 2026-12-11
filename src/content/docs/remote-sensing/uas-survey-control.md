@@ -14,7 +14,7 @@ The source procedure covers ground control for UAS operations producing georefer
 | UAS with usable RTK corrections                    | No greater than one-third of the expected product RMSE   | 0.17 ft at 95% confidence                             |
 | UAS without RTK or without an available RTK signal | No greater than one-quarter of the expected product RMSE | 0.125 ft at 95% confidence                            |
 
-The RTK case cites checkpoint accuracy and placement requirements in §7.9 of the November 2014 edition of the ASPRS standards. The other case cites aerial triangulation ground control requirements in §7.8. The cited edition and the relationship between the RMSE criteria and the 95% examples remain open under [REV-025](/team-review/review-register/#rev-025).
+The RTK case cites checkpoint accuracy and placement requirements in §7.9 of the November 2014 edition of the ASPRS standards. The other case cites aerial triangulation ground control requirements in §7.8. The cited edition and the relationship between the RMSE criteria and the 95% examples remain open.
 
 ## Establish site control
 
@@ -25,7 +25,3 @@ The RTK case cites checkpoint accuracy and placement requirements in §7.9 of th
 5. Add control targets identified in the flight plan. Record independent checkpoints and prepare the [UAS accuracy report](/remote-sensing/uas-accuracy-reporting/).
 
 See [GPS control planning and documentation](/control/gps-control-planning/) for the general datum and occupation context.
-
-## Source
-
-CEC Survey Manual, §§5.1–5.3, PDF pages 33–35 (printed pages 28–30).

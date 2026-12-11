@@ -1,6 +1,6 @@
 # Migration plan
 
-Use staged PRs and pause after each PR for reviewer direction. PRs track infrastructure, source assessment and authorized manual content. The project owner confirmed publication authorization for migrated content. Use the same site for the manual and Team Review.
+Use staged PRs and pause after each PR for reviewer direction. PRs track infrastructure, source assessment and authorized manual content. The project owner confirmed publication authorization for migrated content. Use one site for the manual. Maintain source traceability and the review register in repository documentation.
 
 1. Verify subsection boundaries and individually inventory tables, photographs, diagrams, examples, forms and checklists against the source pages. Review all nine CEC exhibits and SCDOT Section 5 in detail. Record missing attachments.
 2. Prepare authorized source-derived drafts in the manual app and include them in the normal production build. Keep source PDFs, intermediate extraction files and restricted assets out of public branches and PRs.
@@ -13,7 +13,7 @@ The [inventory](source-inventory.md), [comparison](source-comparison.md), [mappi
 
 ## Review the manual in the app
 
-Create draft pages under `src/content/docs/` and put approved technical images under `src/assets/`. Include both in the normal documentation PR. Add source citations and link unresolved decisions to the Technical review register. Put reviewer-facing discrepancy summaries in Team Review so that the team can compare source evidence in the browser.
+Create draft pages under `src/content/docs/` and put approved technical images under `src/assets/`. Include both in the normal documentation PR. Record source citations in the source mapping and unresolved decisions in the technical review register. State technical limitations in the affected procedure.
 
 Run `pnpm dev` from the project root to view the current draft. Restart the dev server after adding pages to a previously unused subject group so the navigation can discover the new directory.
 

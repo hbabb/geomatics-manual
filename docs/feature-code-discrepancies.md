@@ -1,15 +1,10 @@
----
-title: Feature code discrepancies
-description: Candidate CEC and SCDOT matches, conflicting codes and source-specific geometry and DTM differences.
-sidebar:
-  order: 2
----
+# Feature-code discrepancies
 
 Use the tables to review the source evidence before adopting a baseline code, geometry or DTM classification. The dispositions below are draft screening results. Use the cited physical PDF pages to check the definitions, illustrations and applicability.
 
 ## SCDOT geometry and DTM discrepancies
 
-Compare the individual entry in §5.06 with the code summary or suggested DTM table. A mark in the summary table is agency guidance scoped to that source. See [REV-019](/team-review/review-register/#rev-019) and [REV-020](/team-review/review-register/#rev-020).
+Compare the individual entry in §5.06 with the code summary or suggested DTM table. A mark in the summary table is agency guidance scoped to that source. See [REV-019](review-register.md#rev-019) and [REV-020](review-register.md#rev-020).
 
 | Code  | Issue                   | Individual entry                                        | Summary table    |
 | ----- | ----------------------- | ------------------------------------------------------- | ---------------- |
@@ -31,7 +26,7 @@ For MCL and MCR, the collection descriptions support interpreting both entries a
 
 ## Codes shared by both sources
 
-Identical code strings can refer to different features. The CEC main coding table is on PDF page 114. See [REV-010](/team-review/review-register/#rev-010) for the reconciliation action.
+Identical code strings can refer to different features. The CEC main coding table is on PDF page 114. See [REV-010](review-register.md#rev-010) for the reconciliation action.
 
 | Code  | CEC feature                                      | SCDOT feature and PDF page               | Draft disposition              |
 | ----- | ------------------------------------------------ | ---------------------------------------- | ------------------------------ |
