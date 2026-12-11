@@ -197,6 +197,9 @@ importers:
       astro:
         specifier: 7.5.0
         version: 7.5.0(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1)
+      starlight-theme-nord:
+        specifier: 0.1.4
+        version: 0.1.4(@astrojs/starlight@0.43.3(@astrojs/markdown-remark@7.4.0)(astro@7.5.0(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1))(typescript@6.0.3))
     devDependencies:
       '@astrojs/check':
         specifier: 0.9.12
@@ -2345,6 +2348,12 @@ packages:
   srcset@5.0.3:
     resolution: {integrity: sha512-AZswtOXIsu0LeHdo6YY7d0r2pCH2Rl1D8ae1utvXUX4GxG3RggsVUAOFX1r8RI4YHFMYb4g89+UBPBv3mNUU2g==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
+
+  starlight-theme-nord@0.1.4:
+    resolution: {integrity: sha512-oU3I3ZyTM6byNFTBihKwD1bbv3EUGNPM7YBSPTNjIt7le+DuFKAF6AEje0pMkFHkgn5hLjXZP739eKrqsHsJOA==}
+    engines: {node: ^18.17.1 || ^20.3.0 || >=21.0.0}
+    peerDependencies:
+      '@astrojs/starlight': '>=0.38'
 
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
@@ -5464,6 +5473,10 @@ snapshots:
   space-separated-tokens@2.0.2: {}
 
   srcset@5.0.3: {}
+
+  starlight-theme-nord@0.1.4(@astrojs/starlight@0.43.3(@astrojs/markdown-remark@7.4.0)(astro@7.5.0(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1))(typescript@6.0.3)):
+    dependencies:
+      '@astrojs/starlight': 0.43.3(@astrojs/markdown-remark@7.4.0)(astro@7.5.0(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1))(typescript@6.0.3)
 
   std-env@4.3.0: {}
 
