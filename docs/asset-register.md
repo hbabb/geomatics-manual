@@ -1,6 +1,6 @@
 # Asset register
 
-These group records locate material for individual asset review. Filenames, attribution notices, edits and technical approvals must be recorded on individual entries before an image is added. Reuse authorization is pending for every group.
+These group records locate material for individual asset review. Filenames, attribution notices, edits and technical approvals must be recorded on individual entries before an image is added. The individual entries below record extracted candidates and their review status.
 
 | Group | Source and PDF pages | Material | Candidate destination |
 | --- | --- | --- | --- |
@@ -51,3 +51,19 @@ Each row identifies a page or group of related pages with material to verify at 
 | CEC-A18 | 138–139 | Civil 3D user settings screenshots | Authorized rasters with internal paths and settings reviewed |
 
 The [SCDOT numbered figure locator](scdot-figure-locator.md) identifies an additional 115 numbered captions by physical page. SCDOT diagrams and annotated photographs in §5.06 also appear without figure numbers. They must be accounted for by page and feature before migration.
+
+## Extracted illustration candidates
+
+All seven candidates are held outside the app and production image pending individual technical approval. No illustration was redrawn or altered.
+
+| ID | Filename | Destination | Source | Printed page | Review and attribution |
+| --- | --- | --- | --- | --- | --- |
+| CEC-A04-01 | `traverse-closure-source.jpg` | Traverse calculations | CEC §4.9, PDF 25, object 213 | 20 | Original embedded JPEG. Source credit is the CEC Survey Manual. Technical approval pending. |
+| CEC-A06-01 | `peg-test-source.jpg` | Peg testing | CEC §4.13, PDF 32, object 250 | 27 | Original embedded JPEG. Source credit is the CEC Survey Manual. Technical approval pending. |
+| CEC-A08-01 | `uas-prefabricated-target-source.jpg` | Ground targets and checkpoints | CEC §5.5, PDF 36, object 268 | 31 | Original embedded JPEG. The source page shows no individual credit for this photograph. The reviewed asset records do not identify the photographer or establish image-specific reuse rights. The owner's general publication authorization is recorded in REV-001. Confirm whether it covers this photograph and obtain any required attribution. Technical approval pending. |
+| CEC-A09-01 | `gps-primary-building-corner-source.png` | GPS offsets and building corners | CEC §7.1, PDF 43, object 296 | 38 | Original embedded diagram extracted as PNG. Source credit is the CEC Survey Manual. Technical approval pending. |
+| CEC-A09-02 | `gps-secondary-building-corner-two-offsets-source.png` | GPS offsets and building corners | CEC §7.1, PDF 44, object 300 | 39 | Original embedded diagram extracted as PNG. Source credit is the CEC Survey Manual. Technical approval pending. |
+| CEC-A09-03 | `gps-secondary-building-corner-inline-source.png` | GPS offsets and building corners | CEC §7.1, PDF 44, object 301 | 39 | Original embedded diagram extracted as PNG. Source credit is the CEC Survey Manual. Technical approval pending. |
+| CEC-A09-04 | `gps-offset-around-canopy-source.png` | GPS offsets and building corners | CEC §7.1, PDF 45, object 305 | 40 | Original embedded diagram extracted as PNG. Source credit is the CEC Survey Manual. Technical approval pending. |
+
+See REV-032 in the [review register](review-register.md) for the approvals and target-photograph attribution. The remaining Chapter 5 site imagery and accuracy report excerpt require identification and third-party attribution review. The Chapter 6 equipment procedures have no embedded technical illustrations apart from the manual header.

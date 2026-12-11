@@ -1,9 +1,4 @@
----
-title: Source acknowledgments
-description: Primary and supplementary sources for the planned technical baseline.
-sidebar:
-  order: 3
----
+# Source acknowledgments
 
 ## CEC Survey Manual
 

@@ -29,11 +29,11 @@ Keep both the individual and summary evidence. A DTM mark describes the applicab
 
 Of the 280 main CEC code strings and the 170 SCDOT summary strings, 36 are identical. The first-pass comparison yielded 19 different meanings, eight likely equivalents and nine cases requiring focused review of scope, geometry, measurement location or a repeated code. The likely equivalents remain candidates. A separate local shortlist records 32 candidate pairs with different code strings, including cases that should remain distinct. This shortlist does not cover all possible equivalents.
 
-The detailed occurrence tables, candidate pairs, shared-code dispositions and SCDOT discrepancy rows are local working files under `docs/local/feature-source-inventory/`. They are excluded from Git and site builds. Anyone with access to the originating checkout can read them there. Other reviewers can request a copy from the inventory maintainer through the team's approved private workspace. If the worksheets are unavailable, recreate the comparison from the cited physical PDF pages and record the resulting dispositions for peer review.
+The [discrepancy and candidate comparison tables](feature-code-discrepancies.md) record this analysis. The underlying extraction worksheets remain working material. Use the cited physical PDF pages to verify any proposed disposition.
 
 ## Reconciliation order
 
 1. Resolve duplicate CEC meanings and reconcile the main, section-work and ecosystem restoration contexts. Confirm any historical aliases and exceptions.
 2. Resolve or retain review issues for the SCDOT geometry and DTM differences. Keep both source locations with an unresolved mapping.
 3. Compare descriptions, measurements and illustration evidence for differently coded features. Assign stable physical identifiers only after the comparison.
-4. Migrate verified, authorized code and illustration data into the [feature library](feature-code-crosswalk.md). The generated cross-reference reflects the adopted records.
+4. Migrate verified, authorized code and illustration data into the [feature library](feature-code-crosswalk.md). Verify adopted assignments and source-specific classifications against the feature and mapping records, and track unresolved decisions in the [technical review register](review-register.md).

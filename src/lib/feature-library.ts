@@ -182,15 +182,3 @@ export async function loadFeatureLibrary() {
 export type LibraryRow = Awaited<
   ReturnType<typeof loadFeatureLibrary>
 >["rows"][number];
-
-export function needsReview(row: LibraryRow) {
-  return (
-    !row.baseline?.code ||
-    row.baseline.reconciliation === "provisionally-adopted" ||
-    row.feature.data.status === "requires-review" ||
-    row.feature.data.review.length > 0 ||
-    [row.baseline, row.scdot].some(
-      (mapping) => mapping?.review || mapping?.exception,
-    )
-  );
-}

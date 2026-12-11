@@ -7,11 +7,7 @@ import {
   featureUrl,
   loadFeatureLibrary,
 } from "../../../lib/feature-library";
-import {
-  categories,
-  dtmLabels,
-  formatSource,
-} from "../../../lib/feature-schema";
+import { categories, dtmLabels } from "../../../lib/feature-schema";
 
 export async function getStaticPaths() {
   const { rows } = await loadFeatureLibrary();
@@ -22,7 +18,7 @@ export async function getStaticPaths() {
 }
 
 const { row, previous, next } = Astro.props;
-const { feature, baseline, scdot } = row;
+const { feature, baseline } = row;
 const { Content, headings } = await render(feature);
 const { data } = feature;
 const usedSlugs = new Set(headings.map(({ slug }) => slug));
@@ -41,11 +37,9 @@ const illustrationsSlug = data.illustrations.length
   : undefined;
 const standardSections = [
   { heading: "Baseline", base: "baseline-coding", mapping: baseline },
-  { heading: "SCDOT reference", base: "scdot-coding", mapping: scdot },
 ].flatMap(({ heading, base, mapping }) =>
   mapping ? [{ heading, slug: allocateSlug(base), mapping }] : [],
 );
-const sourceReferencesSlug = allocateSlug("source-references");
 const pageHeadings = [
   ...(illustrationsSlug
     ? [{ depth: 2, slug: illustrationsSlug, text: "Illustrations" }]
@@ -56,7 +50,6 @@ const pageHeadings = [
     slug,
     text: heading,
   })),
-  { depth: 2, slug: sourceReferencesSlug, text: "Source references" },
 ];
 ---
 
@@ -86,18 +79,14 @@ const pageHeadings = [
     <dd>{categories[data.category]}</dd>
     <dt>Geometry</dt>
     <dd>{data.geometry}</dd>
-    <dt>Review status</dt>
-    <dd>{data.status.replaceAll("-", " ")}</dd>
   </dl>
   {illustrationsSlug && (
     <>
       <h2 id={illustrationsSlug}>Illustrations</h2>
-      {data.illustrations.map(({ image, alt, caption, source }) => (
+      {data.illustrations.map(({ image, alt, caption }) => (
         <figure>
           <Image src={image} alt={alt} />
-          <figcaption>
-            {caption} <small>{formatSource(source)}</small>
-          </figcaption>
+          <figcaption>{caption}</figcaption>
         </figure>
       ))}
     </>
@@ -137,10 +126,6 @@ const pageHeadings = [
             <dd>{mapping.dtm.note}</dd>
           </>
         )}
-        <dt>Reconciliation</dt>
-        <dd>{mapping.reconciliation.replaceAll("-", " ")}</dd>
-        <dt>Review status</dt>
-        <dd>{mapping.status.replaceAll("-", " ")}</dd>
       </dl>
       {mapping.attributes.length > 0 && (
         <ul>
@@ -149,43 +134,12 @@ const pageHeadings = [
           ))}
         </ul>
       )}
-      {mapping.sourceCodes.length > 0 && (
-        <ul>
-          {mapping.sourceCodes.map(({ code, source }) => (
-            <li>
-              <code>{code}</code> · {formatSource(source)}
-            </li>
-          ))}
-        </ul>
-      )}
       {mapping.examples.map((example) => <pre><code>{example}</code></pre>)}
       {mapping.exception && (
         <p>
-          <strong>Documented exception</strong> {mapping.exception.reason} ·{" "}
-          {mapping.exception.sources.map(formatSource).join("; ")}
+          <strong>Coding exception</strong> {mapping.exception.reason}
         </p>
       )}
-      {mapping.review && (
-        <p>
-          <strong>{mapping.review.issue}</strong> {mapping.review.note}
-        </p>
-      )}
-      <ul>
-        {mapping.sources.map((source) => (
-          <li>{formatSource(source)}</li>
-        ))}
-      </ul>
     </section>
-  ))}
-  <h2 id={sourceReferencesSlug}>Source references</h2>
-  <ul>
-    {data.sources.map((source) => (
-      <li>{formatSource(source)}</li>
-    ))}
-  </ul>
-  {data.review.map(({ issue, note }) => (
-    <p>
-      <strong>{issue}</strong> {note}
-    </p>
   ))}
 </StarlightPage>

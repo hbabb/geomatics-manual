@@ -1,7 +1,6 @@
 ---
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
 import { loadFeatureLibrary } from "../../lib/feature-library";
-import { formatSource } from "../../lib/feature-schema";
 
 const { baseline } = await loadFeatureLibrary();
 const { conventions, commands } = baseline.data;
@@ -11,7 +10,7 @@ const entries = Object.entries(commands);
 <StarlightPage
   frontmatter={{
     title: "Linework control commands",
-    description: "Baseline linework syntax, behavior and source references.",
+    description: "Baseline linework syntax and behavior.",
   }}
   headings={entries.map(([slug, command]) => ({
     depth: 2,
@@ -48,11 +47,6 @@ const entries = Object.entries(commands);
           </>
         )}
       </dl>
-      <ul>
-        {conventions.sources.map((source) => (
-          <li>{formatSource(source)}</li>
-        ))}
-      </ul>
     </>
   )}
   {entries.length ? (
@@ -64,16 +58,9 @@ const entries = Object.entries(commands);
         <p>{command.behavior}</p>
         <pre><code>{command.syntax}</code></pre>
         {command.examples.map((example) => <pre><code>{example}</code></pre>)}
-        <ul>
-          {command.sources.map((source) => (
-            <li>{formatSource(source)}</li>
-          ))}
-        </ul>
       </section>
     ))
   ) : (
-    <p>
-      Command records are pending source verification and reuse authorization.
-    </p>
+    <p>No command records are available.</p>
   )}
 </StarlightPage>

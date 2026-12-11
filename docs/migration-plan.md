@@ -1,9 +1,9 @@
 # Migration plan
 
-Use staged PRs and pause after each PR for reviewer direction. Public PRs track infrastructure, source assessment and review metadata. The project owner confirmed publication authorization. The initial team release still needs an approved private destination and confirmation of any asset-specific terms.
+Use staged PRs and pause after each PR for reviewer direction. PRs track infrastructure, source assessment and authorized manual content. The project owner confirmed publication authorization for migrated content. Use one site for the manual. Maintain source traceability and the review register in repository documentation.
 
 1. Verify subsection boundaries and individually inventory tables, photographs, diagrams, examples, forms and checklists against the source pages. Review all nine CEC exhibits and SCDOT Section 5 in detail. Record missing attachments.
-2. Prepare source-derived drafts in the existing manual app while the private team destination is pending. Keep source files, extraction output, adapted procedures and restricted assets out of public branches and PRs.
+2. Prepare authorized source-derived drafts in the manual app and include them in the normal production build. Keep source PDFs, intermediate extraction files and restricted assets out of public branches and PRs.
 3. Establish the Astro and Starlight foundation with source-independent build, validation and deployment configuration. Use only approved material in distributable builds.
 4. Migrate verified CEC content and reconcile codes under the authorized workflow. Preserve source precedence, stable physical feature IDs and independent coding standards. Hold conflicting requirements for technical review.
 5. Add verified and authorized illustrations, forms, checklists and supplemental SCDOT guidance. Review every rendered asset against its source.
@@ -11,17 +11,15 @@ Use staged PRs and pause after each PR for reviewer direction. Public PRs track 
 
 The [inventory](source-inventory.md), [comparison](source-comparison.md), [mapping](source-mapping.md), [asset register](asset-register.md) and [review register](review-register.md) track the assessment.
 
-## Local migration
+## Review the manual in the app
 
-Keep one Astro app. Add draft pages to the root app’s `src/content/docs/` subject directories and put their illustrations under `src/assets/`. For source-derived files that must stay local, list their exact paths in the checkout’s Git exclude file and verify those paths with `git check-ignore` before staging public changes.
+Create draft pages under `src/content/docs/` and put approved technical images under `src/assets/`. Include both in the normal documentation PR. Record source citations in the source mapping and unresolved decisions in the technical review register. State technical limitations in the affected procedure.
 
-Run `pnpm dev` from the project root to view the draft pages. Run `pnpm build` and `pnpm check:links` from the same directory to verify navigation and references. Restart the dev server after first adding pages to a previously unused subject group.
+Run `pnpm dev` from the project root to view the current draft. Restart the dev server after adding pages to a previously unused subject group so the navigation can discover the new directory.
 
-Review the public PR from tracked changes using `pnpm review:local`. Keep the locally built site private while it includes source-derived drafts.
+### Validate an exact pull request snapshot
 
-### Public PR checks
-
-`.git/info/exclude` controls Git's handling of untracked drafts. Prettier can still read those files, and Astro will build them when they are in the app's content directories. Run public checks in a temporary export of the Git index. This includes the committed and staged files selected for the PR, with local drafts and unstaged edits outside the export. Stage the intended public changes first.
+Use an index export to verify the exact tracked snapshot when there are unstaged changes or local inputs. `.git/info/exclude` affects Git's handling of untracked files. Prettier can still read excluded files, and Astro can build them if they are under its content paths. Stage the intended PR changes before exporting.
 
 ```sh
 (
@@ -40,4 +38,4 @@ Review the public PR from tracked changes using `pnpm review:local`. Keep the lo
 )
 ```
 
-The export is for validation. Continue developing and running the manual from the project root. Run `pnpm review:local` from the Git checkout so CodeRabbit can compare the public changes against `origin/main`.
+Run `pnpm review:local` from the Git checkout so CodeRabbit can compare the tracked changes against `origin/main`.

@@ -145,15 +145,3 @@ export const codingStandardSchema = z.strictObject({
   commands: z.record(featureId, command).default({}),
   features: z.record(featureId, mapping),
 });
-
-export const sourceLabels = {
-  cec: "CEC Survey Manual",
-  scdot: "SCDOT Preconstruction Survey Manual",
-};
-
-export function formatSource(reference: z.infer<typeof sourceReference>) {
-  const printed = reference.printedPages
-    ? ` (printed ${reference.printedPages})`
-    : "";
-  return `${sourceLabels[reference.document]}, ${reference.section}, PDF ${reference.pdfPages}${printed}`;
-}
