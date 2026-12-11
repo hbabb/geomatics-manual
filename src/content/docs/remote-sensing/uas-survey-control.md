@@ -7,7 +7,7 @@ sidebar:
 
 ## Application
 
-CEC applies this procedure to UAS products intended for engineering design, material quantities or land surveying. Covered products include georeferenced terrain surfaces, planimetric data and imagery. The source describes RTK corrections from a VRS connection or a GPS base.
+The source procedure covers ground control for UAS operations producing georeferenced terrain surfaces, planimetric data or imagery for engineering design, material quantities or land surveying. The source describes RTK corrections from a VRS connection or a GPS base.
 
 | Flight setup                                       | Source ground-control criterion                          | Example for a product with 0.50 ft elevation accuracy |
 | -------------------------------------------------- | -------------------------------------------------------- | ----------------------------------------------------- |
