@@ -1,0 +1,36 @@
+@media print {
+  header.header,
+  nav.sidebar,
+  .right-sidebar-container,
+  .pagination-links,
+  .sl-mobile-toc,
+  .sl-banner {
+    display: none !important;
+  }
+
+  .page,
+  .main-frame,
+  .main-pane {
+    width: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .sl-container {
+    max-width: none;
+  }
+
+  .sl-markdown-content table {
+    display: table;
+    width: 100%;
+  }
+
+  .sl-markdown-content tr,
+  .sl-markdown-content figure {
+    break-inside: avoid;
+  }
+
+  .sl-markdown-content img {
+    max-width: 100%;
+  }
+}
