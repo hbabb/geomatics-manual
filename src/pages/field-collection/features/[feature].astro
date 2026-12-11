@@ -25,15 +25,30 @@ const { row, previous, next } = Astro.props;
 const { feature, baseline, scdot } = row;
 const { Content, headings } = await render(feature);
 const { data } = feature;
+const usedSlugs = new Set(headings.map(({ slug }) => slug));
+
+function allocateSlug(base: string) {
+  let slug = base;
+  for (let suffix = 2; usedSlugs.has(slug); suffix++) {
+    slug = `${base}-${suffix}`;
+  }
+  usedSlugs.add(slug);
+  return slug;
+}
+
+const illustrationsSlug = data.illustrations.length
+  ? allocateSlug("illustrations")
+  : undefined;
 const standardSections = [
-  { heading: "Baseline", slug: "baseline-coding", mapping: baseline },
-  { heading: "SCDOT reference", slug: "scdot-coding", mapping: scdot },
-].flatMap(({ mapping, ...section }) =>
-  mapping ? [{ ...section, mapping }] : [],
+  { heading: "Baseline", base: "baseline-coding", mapping: baseline },
+  { heading: "SCDOT reference", base: "scdot-coding", mapping: scdot },
+].flatMap(({ heading, base, mapping }) =>
+  mapping ? [{ heading, slug: allocateSlug(base), mapping }] : [],
 );
+const sourceReferencesSlug = allocateSlug("source-references");
 const pageHeadings = [
-  ...(data.illustrations.length
-    ? [{ depth: 2, slug: "illustrations", text: "Illustrations" }]
+  ...(illustrationsSlug
+    ? [{ depth: 2, slug: illustrationsSlug, text: "Illustrations" }]
     : []),
   ...headings,
   ...standardSections.map(({ slug, heading }) => ({
@@ -41,7 +56,7 @@ const pageHeadings = [
     slug,
     text: heading,
   })),
-  { depth: 2, slug: "source-references", text: "Source references" },
+  { depth: 2, slug: sourceReferencesSlug, text: "Source references" },
 ];
 ---
 
@@ -74,9 +89,9 @@ const pageHeadings = [
     <dt>Review status</dt>
     <dd>{data.status.replaceAll("-", " ")}</dd>
   </dl>
-  {data.illustrations.length > 0 && (
+  {illustrationsSlug && (
     <>
-      <h2 id="illustrations">Illustrations</h2>
+      <h2 id={illustrationsSlug}>Illustrations</h2>
       {data.illustrations.map(({ image, alt, caption, source }) => (
         <figure>
           <Image src={image} alt={alt} />
@@ -162,7 +177,7 @@ const pageHeadings = [
       </ul>
     </section>
   ))}
-  <h2 id="source-references">Source references</h2>
+  <h2 id={sourceReferencesSlug}>Source references</h2>
   <ul>
     {data.sources.map((source) => (
       <li>{formatSource(source)}</li>

@@ -62,12 +62,6 @@ const { rows, mode = "standard" } = Astro.props;
             <>
               <td>{categories[feature.data.category]}</td>
               <td>
-                {baseline?.sources.some(({ document }) => document === "cec") &&
-                  baseline.code && (
-                    <div>
-                      CEC <code>{baseline.code}</code>
-                    </div>
-                  )}
                 {[baseline, scdot]
                   .flatMap((mapping) => mapping?.sourceCodes ?? [])
                   .map(({ code, source }) => (
