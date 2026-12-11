@@ -25,3 +25,5 @@ Paths are proposed Starlight documentation groups. All content destinations are 
 | SCDOT | Back matter, 192–210 | `reference/` and citation verification |
 
 Expand each range into subsection, table, illustration and form records as page-level verification proceeds. Record shared-page boundaries where a page contains the end of one section and the start of another.
+
+Use the [numbered subsection locator](subsection-locator.md) for physical and printed heading starts within these ranges. Use the [asset register](asset-register.md) and [SCDOT figure locator](scdot-figure-locator.md) when attaching individual source references to migrated content.

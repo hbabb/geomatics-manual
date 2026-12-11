@@ -77,3 +77,9 @@ The [SCDOT survey office](https://www.scdot.org/business/survey-manual.html) lin
 | Back matter | 192–210 | References, notation, definitions and index |
 
 Supporting local references include a one-page SCDOT control data sheet example, a 21-page version 22.2 instructions PDF and a macro-enabled survey project report workbook. Track these separately from manual appendices. Workbook contents and reuse terms are pending.
+
+## Verification pass
+
+The review included a thumbnail screening of all 351 manual pages alongside extracted text. It identified full-page notes, tables, drawings and screenshots that could not be inventoried reliably from extraction alone. The [numbered subsection locator](subsection-locator.md) records 79 CEC body headings and 89 SCDOT body headings. The [SCDOT figure locator](scdot-figure-locator.md) records 115 numbered captions, and the [asset register](asset-register.md) records visible CEC asset groups and each of the nine coding exhibits.
+
+Full-resolution transcription, verification of formulas and measurements, exact illustration counts including unnumbered assets, form field verification and code reconciliation remain open.
