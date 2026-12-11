@@ -1,0 +1,14 @@
+*
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!astro.config.mjs
+!tsconfig.json
+!Caddyfile
+!src/
+!src/**
+!public/
+!public/**
+**/*.pdf
+**/*.xlsm
+**/.env*
