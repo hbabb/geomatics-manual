@@ -1,0 +1,79 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import { loadFeatureLibrary } from "../../lib/feature-library";
+import { formatSource } from "../../lib/feature-schema";
+
+const { baseline } = await loadFeatureLibrary();
+const { conventions, commands } = baseline.data;
+const entries = Object.entries(commands);
+---
+
+<StarlightPage
+  frontmatter={{
+    title: "Linework control commands",
+    description: "Baseline linework syntax, behavior and source references.",
+  }}
+  headings={entries.map(([slug, command]) => ({
+    depth: 2,
+    slug,
+    text: `${command.code} · ${command.title}`,
+  }))}
+>
+  {conventions && (
+    <>
+      <dl>
+        <dt>Point code length</dt>
+        <dd>{conventions.point.codeLength}</dd>
+        <dt>Line base code length</dt>
+        <dd>{conventions.line.codeLength}</dd>
+        <dt>Line identifier</dt>
+        <dd>{conventions.line.requiresIdentifier ? "Required" : "Optional"}</dd>
+        {conventions.line.identifierRange && (
+          <>
+            <dt>Line identifier range</dt>
+            <dd>
+              {conventions.line.identifierRange.min}–
+              {conventions.line.identifierRange.max}
+            </dd>
+          </>
+        )}
+        <dt>Multiple coding</dt>
+        <dd>{conventions.multipleCoding.enabled ? "Supported" : "Disabled"}</dd>
+        {conventions.multipleCoding.enabled && (
+          <>
+            <dt>Symbol first</dt>
+            <dd>
+              {conventions.multipleCoding.symbolFirst ? "Required" : "Optional"}
+            </dd>
+          </>
+        )}
+      </dl>
+      <ul>
+        {conventions.sources.map((source) => (
+          <li>{formatSource(source)}</li>
+        ))}
+      </ul>
+    </>
+  )}
+  {entries.length ? (
+    entries.map(([id, command]) => (
+      <section aria-labelledby={id}>
+        <h2 id={id}>
+          <code>{command.code}</code> {command.title}
+        </h2>
+        <p>{command.behavior}</p>
+        <pre><code>{command.syntax}</code></pre>
+        {command.examples.map((example) => <pre><code>{example}</code></pre>)}
+        <ul>
+          {command.sources.map((source) => (
+            <li>{formatSource(source)}</li>
+          ))}
+        </ul>
+      </section>
+    ))
+  ) : (
+    <p>
+      Command records are pending source verification and reuse authorization.
+    </p>
+  )}
+</StarlightPage>

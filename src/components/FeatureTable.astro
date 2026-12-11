@@ -1,0 +1,113 @@
+---
+import type { LibraryRow } from "../lib/feature-library";
+import { featureUrl } from "../lib/feature-library";
+import { categories, formatSource, sourceLabels } from "../lib/feature-schema";
+
+interface Props {
+  rows: LibraryRow[];
+  mode?: "standard" | "legacy" | "description" | "crosswalk";
+}
+
+const { rows, mode = "standard" } = Astro.props;
+---
+
+{rows.length ? (
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Physical feature</th>
+        <th scope="col">Baseline code</th>
+        {(mode === "crosswalk" || mode === "legacy") && (
+          <th scope="col">Legacy numeric codes</th>
+        )}
+        {mode === "description" ? (
+          <th scope="col">Description</th>
+        ) : (
+          <th scope="col">Geometry</th>
+        )}
+        {mode === "crosswalk" && (
+          <>
+            <th scope="col">Category</th>
+            <th scope="col">Source codes</th>
+            <th scope="col">Reconciliation</th>
+            <th scope="col">Source and review</th>
+          </>
+        )}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(({ feature, baseline, scdot }) => (
+        <tr>
+          <th scope="row">
+            <a href={featureUrl(feature.id)}>{feature.data.title}</a>
+            {mode === "crosswalk" && (
+              <>
+                <br />
+                <code>{feature.id}</code>
+              </>
+            )}
+          </th>
+          <td>
+            {baseline?.code ? <code>{baseline.code}</code> : "Unassigned"}
+          </td>
+          {(mode === "crosswalk" || mode === "legacy") && (
+            <td>{baseline?.legacyCodes.join(", ") || "—"}</td>
+          )}
+          <td>
+            {mode === "description"
+              ? feature.data.description
+              : feature.data.geometry}
+          </td>
+          {mode === "crosswalk" && (
+            <>
+              <td>{categories[feature.data.category]}</td>
+              <td>
+                {[baseline, scdot]
+                  .flatMap((mapping) => mapping?.sourceCodes ?? [])
+                  .map(({ code, source }) => (
+                    <div>
+                      {sourceLabels[source.document]} <code>{code}</code> ·{" "}
+                      {formatSource(source)}
+                    </div>
+                  ))}
+                {scdot?.code && (
+                  <div>
+                    SCDOT <code>{scdot.code}</code>
+                  </div>
+                )}
+              </td>
+              <td>
+                {[
+                  ...new Set(
+                    [baseline?.reconciliation, scdot?.reconciliation].filter(
+                      Boolean,
+                    ),
+                  ),
+                ].map((status) => (
+                  <div>{status?.replaceAll("-", " ")}</div>
+                ))}
+              </td>
+              <td>
+                {[baseline, scdot]
+                  .flatMap((mapping) => mapping?.sources ?? [])
+                  .map((source) => (
+                    <div>{formatSource(source)}</div>
+                  ))}
+                {[baseline, scdot].map(
+                  (mapping) =>
+                    mapping?.review && (
+                      <div>
+                        {mapping.review.issue} · {mapping.review.note}
+                      </div>
+                    ),
+                )}
+              </td>
+            </>
+          )}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+) : (
+  <p>No records are available for this index.</p>
+)}

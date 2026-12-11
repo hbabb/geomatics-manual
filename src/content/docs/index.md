@@ -12,3 +12,6 @@ The manual is intended for survey and geomatics professionals supporting infrast
 - [Purpose and scope](/introduction/purpose-and-scope/)
 - [Document status](/introduction/document-status/)
 - [Source acknowledgments](/introduction/source-acknowledgments/)
+- [Illustrated feature library](/field-collection/features/)
+- [Technical feature indexes](/reference/feature-indexes/)
+- [Linework control command reference](/reference/linework-commands/)

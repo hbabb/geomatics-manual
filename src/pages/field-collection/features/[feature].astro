@@ -1,0 +1,191 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import { render } from "astro:content";
+import { Image } from "astro:assets";
+import {
+  featureRoot,
+  featureUrl,
+  loadFeatureLibrary,
+} from "../../../lib/feature-library";
+import {
+  categories,
+  dtmLabels,
+  formatSource,
+} from "../../../lib/feature-schema";
+
+export async function getStaticPaths() {
+  const { rows } = await loadFeatureLibrary();
+  return rows.map((row, index) => ({
+    params: { feature: row.feature.id },
+    props: { row, previous: rows[index - 1], next: rows[index + 1] },
+  }));
+}
+
+const { row, previous, next } = Astro.props;
+const { feature, baseline, scdot } = row;
+const { Content, headings } = await render(feature);
+const { data } = feature;
+const usedSlugs = new Set(headings.map(({ slug }) => slug));
+
+function allocateSlug(base: string) {
+  let slug = base;
+  for (let suffix = 2; usedSlugs.has(slug); suffix++) {
+    slug = `${base}-${suffix}`;
+  }
+  usedSlugs.add(slug);
+  return slug;
+}
+
+const illustrationsSlug = data.illustrations.length
+  ? allocateSlug("illustrations")
+  : undefined;
+const standardSections = [
+  { heading: "Baseline", base: "baseline-coding", mapping: baseline },
+  { heading: "SCDOT reference", base: "scdot-coding", mapping: scdot },
+].flatMap(({ heading, base, mapping }) =>
+  mapping ? [{ heading, slug: allocateSlug(base), mapping }] : [],
+);
+const sourceReferencesSlug = allocateSlug("source-references");
+const pageHeadings = [
+  ...(illustrationsSlug
+    ? [{ depth: 2, slug: illustrationsSlug, text: "Illustrations" }]
+    : []),
+  ...headings,
+  ...standardSections.map(({ slug, heading }) => ({
+    depth: 2,
+    slug,
+    text: heading,
+  })),
+  { depth: 2, slug: sourceReferencesSlug, text: "Source references" },
+];
+---
+
+<StarlightPage
+  frontmatter={{
+    title: data.title,
+    description: data.description,
+    prev: previous
+      ? {
+          link: featureUrl(previous.feature.id),
+          label: previous.feature.data.title,
+        }
+      : { link: featureRoot, label: "Illustrated feature library" },
+    next: next
+      ? { link: featureUrl(next.feature.id), label: next.feature.data.title }
+      : false,
+  }}
+  headings={pageHeadings}
+>
+  <p>
+    <strong>Baseline code</strong>{" "}
+    {baseline?.code ? <code>{baseline.code}</code> : "Unassigned"}
+  </p>
+  <p>{data.description}</p>
+  <dl>
+    <dt>Category</dt>
+    <dd>{categories[data.category]}</dd>
+    <dt>Geometry</dt>
+    <dd>{data.geometry}</dd>
+    <dt>Review status</dt>
+    <dd>{data.status.replaceAll("-", " ")}</dd>
+  </dl>
+  {illustrationsSlug && (
+    <>
+      <h2 id={illustrationsSlug}>Illustrations</h2>
+      {data.illustrations.map(({ image, alt, caption, source }) => (
+        <figure>
+          <Image src={image} alt={alt} />
+          <figcaption>
+            {caption} <small>{formatSource(source)}</small>
+          </figcaption>
+        </figure>
+      ))}
+    </>
+  )}
+  <Content />
+  {standardSections.map(({ heading, slug, mapping }) => (
+    <section aria-labelledby={slug}>
+      <h2 id={slug}>{heading}</h2>
+      <dl>
+        <dt>Code</dt>
+        <dd>{mapping.code ? <code>{mapping.code}</code> : "Unassigned"}</dd>
+        {mapping.legacyCodes.length > 0 && (
+          <>
+            <dt>Legacy numeric codes</dt>
+            <dd>{mapping.legacyCodes.join(", ")}</dd>
+          </>
+        )}
+        {mapping.aliases.length > 0 && (
+          <>
+            <dt>Recorded aliases</dt>
+            <dd>{mapping.aliases.join(", ")}</dd>
+          </>
+        )}
+        {mapping.geometry && (
+          <>
+            <dt>Standard geometry</dt>
+            <dd>{mapping.geometry}</dd>
+          </>
+        )}
+        <dt>DTM inclusion</dt>
+        <dd>
+          {mapping.dtm ? dtmLabels[mapping.dtm.classification] : "Unknown"}
+        </dd>
+        {mapping.dtm?.note && (
+          <>
+            <dt>DTM scope</dt>
+            <dd>{mapping.dtm.note}</dd>
+          </>
+        )}
+        <dt>Reconciliation</dt>
+        <dd>{mapping.reconciliation.replaceAll("-", " ")}</dd>
+        <dt>Review status</dt>
+        <dd>{mapping.status.replaceAll("-", " ")}</dd>
+      </dl>
+      {mapping.attributes.length > 0 && (
+        <ul>
+          {mapping.attributes.map((attribute) => (
+            <li>{attribute}</li>
+          ))}
+        </ul>
+      )}
+      {mapping.sourceCodes.length > 0 && (
+        <ul>
+          {mapping.sourceCodes.map(({ code, source }) => (
+            <li>
+              <code>{code}</code> · {formatSource(source)}
+            </li>
+          ))}
+        </ul>
+      )}
+      {mapping.examples.map((example) => <pre><code>{example}</code></pre>)}
+      {mapping.exception && (
+        <p>
+          <strong>Documented exception</strong> {mapping.exception.reason} ·{" "}
+          {mapping.exception.sources.map(formatSource).join("; ")}
+        </p>
+      )}
+      {mapping.review && (
+        <p>
+          <strong>{mapping.review.issue}</strong> {mapping.review.note}
+        </p>
+      )}
+      <ul>
+        {mapping.sources.map((source) => (
+          <li>{formatSource(source)}</li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <h2 id={sourceReferencesSlug}>Source references</h2>
+  <ul>
+    {data.sources.map((source) => (
+      <li>{formatSource(source)}</li>
+    ))}
+  </ul>
+  {data.review.map(({ issue, note }) => (
+    <p>
+      <strong>{issue}</strong> {note}
+    </p>
+  ))}
+</StarlightPage>

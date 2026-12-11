@@ -9,6 +9,7 @@
 ### Website
 
 - Established an Astro and Starlight introduction, Pagefind search and print styles.
+- Added independent feature and coding collections with validated mappings, generated indexes and illustrated feature routes.
 
 ### Deployment and validation
 

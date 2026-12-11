@@ -1,0 +1,26 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import { indexLinks } from "../../../lib/feature-indexes";
+---
+
+<StarlightPage
+  frontmatter={{
+    title: "Feature indexes",
+    description:
+      "Technical indexes for physical features, coding, DTM guidance and review status.",
+  }}
+>
+  <ul>
+    <li>
+      <a href="/field-collection/features/">Complete feature index</a>
+    </li>
+    {indexLinks.map(({ href, title }) => (
+      <li>
+        <a href={href}>{title}</a>
+      </li>
+    ))}
+    <li>
+      <a href="/reference/linework-commands/">Linework control commands</a>
+    </li>
+  </ul>
+</StarlightPage>

@@ -1,6 +1,6 @@
 # Survey & Geomatics Technical Manual
 
-This technical documentation project serves field crews, office staff and reviewers supporting civil infrastructure, utility-scale solar and wind, substations and transmission projects. Version 0.1.0 is a **baseline draft pending technical review**. The public repository contains site infrastructure, repository documentation and source assessment records. The website currently contains the introduction.
+This technical documentation project serves field crews, office staff and reviewers supporting civil infrastructure, utility-scale solar and wind, substations and transmission projects. Version 0.1.0 is a **baseline draft pending technical review**. The public repository contains site infrastructure, repository documentation and source assessment records. The website currently contains the introduction and the generated feature library and index structure.
 
 The [CEC Survey Manual and SCDOT source inventory](docs/source-inventory.md) records source editions, page locations and missing items. Obtain the applicable permissions before adapting or distributing source material, including in a restricted review environment. Preserve attributions and applicable copyright notices. Store source PDFs, project examples, workbooks and extraction output locally outside published content.
 
@@ -8,6 +8,7 @@ The [CEC Survey Manual and SCDOT source inventory](docs/source-inventory.md) rec
 
 - `src/content/docs/` holds published Markdown pages.
 - `src/content.config.ts` registers Astro content collections.
+- `src/content/features/` and `src/data/coding-standards/` hold independent feature definitions and mappings. [Feature crosswalk guidance](docs/feature-code-crosswalk.md) describes the data and generated routes.
 - `src/styles/` holds print styles.
 - `docs/` holds assessment records, authoring guidance and the roadmap.
 - `Dockerfile`, `Caddyfile` and `compose.yaml` package the static site.
