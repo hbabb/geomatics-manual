@@ -83,3 +83,5 @@ Supporting local references include a one-page SCDOT control data sheet example,
 The review included a thumbnail screening of all 351 manual pages alongside extracted text. It identified full-page notes, tables, drawings and screenshots that could not be inventoried reliably from extraction alone. The [numbered subsection locator](subsection-locator.md) records 79 CEC body headings and 89 SCDOT body headings. The [SCDOT figure locator](scdot-figure-locator.md) records 115 numbered captions, and the [asset register](asset-register.md) records visible CEC asset groups and each of the nine coding exhibits.
 
 Full-resolution transcription, verification of formulas and measurements, exact illustration counts including unnumbered assets, form field verification and code reconciliation remain open.
+
+[Feature source verification](feature-source-verification.md) compares the CEC code table views and the SCDOT summary, detail and DTM records. It gives counts by table and records the scope of the preliminary shared-code screening.

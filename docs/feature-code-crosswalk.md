@@ -19,3 +19,5 @@ Before assigning the first baseline code, define `conventions.point.codeLength`,
 ## Validate
 
 Run `pnpm check`, `pnpm build` and `pnpm check:links`. Build validation checks relationships and coding rules. The generated review index includes unassigned baseline codes, provisional assignments, documented exceptions and explicit review items. The DTM indexes list each source standard independently. When the published feature collection is empty, Astro emits an empty-collection warning and the feature indexes display their empty states.
+
+See [feature source verification](feature-source-verification.md) for the source table counts and the unresolved geometry, DTM and code issues identified before reconciliation.
