@@ -20,7 +20,7 @@ Set stable, recoverable control points for each survey project. The source descr
 | Under 20 acres or shorter than two weeks, with the source qualifying the duration criterion when vertical control is unnecessary | One primary and one secondary control point.                                                                                                             |
 | One to two days, such as a small ALTA or boundary survey                                                                         | At the survey project manager's discretion, VRS procedures may be used for both primary and secondary control.                                           |
 
-The source's acreage and duration criteria can overlap and leave exact thresholds unclear.
+If the acreage and duration criteria overlap, or the project falls exactly at 20 acres or two weeks, ask the survey project manager to confirm the minimum number of control points before planning the network.
 
 ## Monument materials
 

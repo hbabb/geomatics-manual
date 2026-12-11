@@ -8,7 +8,7 @@ The [CEC Survey Manual and SCDOT source inventory](docs/source-inventory.md) rec
 
 - `src/content/docs/` holds published Markdown pages.
 - `src/content.config.ts` registers Astro content collections.
-- `src/content/features/` and `src/data/coding-standards/` hold independent feature definitions and mappings. [Feature crosswalk guidance](docs/feature-code-crosswalk.md) describes the data and generated routes.
+- `src/content/features/` and `src/data/coding-standards/` hold independent feature definitions and mappings. [Feature crosswalk guidance](docs/feature-code-crosswalk.md) describes repository-based reconciliation and the published baseline indexes.
 - `src/styles/` holds print styles.
 - `docs/` holds assessment records, authoring guidance and the roadmap.
 - `Dockerfile`, `Caddyfile` and `compose.yaml` package the static site.

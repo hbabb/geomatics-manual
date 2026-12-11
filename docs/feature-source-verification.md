@@ -36,4 +36,4 @@ The [discrepancy and candidate comparison tables](feature-code-discrepancies.md)
 1. Resolve duplicate CEC meanings and reconcile the main, section-work and ecosystem restoration contexts. Confirm any historical aliases and exceptions.
 2. Resolve or retain review issues for the SCDOT geometry and DTM differences. Keep both source locations with an unresolved mapping.
 3. Compare descriptions, measurements and illustration evidence for differently coded features. Assign stable physical identifiers only after the comparison.
-4. Migrate verified, authorized code and illustration data into the [feature library](feature-code-crosswalk.md). The generated cross-reference reflects the adopted records.
+4. Migrate verified, authorized code and illustration data into the [feature library](feature-code-crosswalk.md). Verify adopted assignments and source-specific classifications against the feature and mapping records, and track unresolved decisions in the [technical review register](review-register.md).

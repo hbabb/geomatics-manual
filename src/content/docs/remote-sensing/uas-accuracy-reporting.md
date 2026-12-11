@@ -25,4 +25,4 @@ Apply the source metadata fields to digital orthophotography, planimetric data a
 | Tested to meet the stated accuracy class   | Identify the cited 2014 standard and RMSEz class in cm. Record actual nonvegetated vertical accuracy as RMSEz in cm and the associated value at 95% confidence. Record actual vegetated vertical accuracy in cm at the 95th percentile. |
 | Produced to meet the stated accuracy class | Identify the cited 2014 standard and RMSEz class in cm. Record the associated nonvegetated accuracy at 95% confidence and vegetated accuracy at the 95th percentile.                                                                    |
 
-Confirm the reporting standard and edition applicable to the project.
+Confirm the reporting standard and edition applicable to the project. The metadata requirements above remain under review and are unverified even if the 2014 edition applies.

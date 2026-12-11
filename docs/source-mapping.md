@@ -52,4 +52,4 @@ Use the [numbered subsection locator](subsection-locator.md) for physical and pr
 | CEC §§7.1–7.2 | 42–46 | 37–41 | `equipment/gps-field-observations.md` | Published draft, confidence and equipment review open |
 | CEC §7.1 items 4–6 | 43–45 | 38–40 | `equipment/gps-offsets.md` | Published draft, four source diagrams pending technical approval |
 
-The UAS accuracy reporting page clarifies the metadata selection criteria using §7.12, notes 4–5, of the [2014 positional accuracy standard](https://www.asprs.org/wp-content/uploads/2015/01/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=9).
+The UAS accuracy reporting page clarifies the metadata selection criteria using §7.12, notes 4–5, of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=9) (PDF page 9, printed page A9). The metadata requirements remain unverified under [REV-025](review-register.md#rev-025), even when the project confirms that the 2014 edition applies.

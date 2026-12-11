@@ -1,6 +1,6 @@
 # Feature code crosswalk
 
-The generated CEC-to-SCDOT cross-reference at `/reference/feature-indexes/crosswalk/` is available on the built manual. It reads the canonical Markdown feature collection and the baseline and SCDOT YAML mappings. This repository document describes how to maintain that crosswalk.
+Maintain the CEC-to-SCDOT crosswalk in the canonical Markdown feature records and the baseline and SCDOT YAML mappings. Use the [recorded comparisons](feature-code-discrepancies.md) and the [technical review register](review-register.md) when reconciling assignments. The built manual presents baseline feature indexes.
 
 ## Record a physical feature
 
@@ -18,6 +18,6 @@ Before assigning the first baseline code, define `conventions.point.codeLength`,
 
 ## Validate
 
-Run `pnpm check`, `pnpm build` and `pnpm check:links`. Build validation checks relationships and coding rules. The generated review index includes unassigned baseline codes, provisional assignments, documented exceptions and explicit review items. The DTM indexes list each source standard independently. When the published feature collection is empty, Astro emits an empty-collection warning and the feature indexes display their empty states.
+Run `pnpm check`, `pnpm build` and `pnpm check:links`. Build validation checks relationships and coding rules. The published included, excluded and conditional DTM indexes use baseline classifications. During peer review, check canonical feature records and both mappings for unresolved assignments, provisional codes, exceptions and source-specific DTM classifications. Confirm that open decisions have matching records in the [technical review register](review-register.md). When the published feature collection is empty, Astro emits an empty-collection warning and the feature indexes display their empty states.
 
 See [feature source verification](feature-source-verification.md) for the source table counts and the unresolved geometry, DTM and code issues identified before reconciliation.
