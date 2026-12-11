@@ -18,3 +18,23 @@ Keep one Astro app. Add draft pages to the root app’s `src/content/docs/` subj
 Run `pnpm dev` from the project root to view the draft pages. Run `pnpm build` and `pnpm check:links` from the same directory to verify navigation and references. Restart the dev server after first adding pages to a previously unused subject group.
 
 Review the public PR from tracked changes using `pnpm review:local`. Keep the locally built site private while it includes source-derived drafts.
+
+### Public PR checks
+
+`.git/info/exclude` controls Git's handling of untracked drafts. Prettier can still read those files, and Astro will build them when they are in the app's content directories. Run public checks in a temporary export of the Git index. This includes the committed and staged files selected for the PR, with local drafts and unstaged edits outside the export. Stage the intended public changes first.
+
+```sh
+check_dir=$(mktemp -d)
+git checkout-index --all --prefix="$check_dir/"
+(
+  cd "$check_dir" &&
+    pnpm install --frozen-lockfile &&
+    pnpm check &&
+    pnpm lint &&
+    pnpm format:check &&
+    pnpm build &&
+    pnpm check:links
+)
+```
+
+The export is for validation. Continue developing and running the manual from the project root. Run `pnpm review:local` from the Git checkout so CodeRabbit can compare the public changes against `origin/main`.
