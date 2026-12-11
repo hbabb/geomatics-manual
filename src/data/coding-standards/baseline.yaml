@@ -397,6 +397,23 @@ features:
     legacyCodes:
       - "122"
     code: FAX
+  bankfull:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BFK
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Bankfull
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   beam:
     status: draft
     reconciliation: cec-only
@@ -466,6 +483,42 @@ features:
     review:
       issue: REV-038
       note: Confirm handling of the documented code exception in the project coding configuration.
+  bleacher-stairs:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: BLS
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Bleacher Stairs
+  blend:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BLE
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Blend
+    legacyCodes:
+      - "360"
+    review:
+      issue: REV-038
+      note: The table description for BLE is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   bollard:
     status: draft
     reconciliation: cec-only
@@ -500,6 +553,23 @@ features:
     legacyCodes:
       - "313"
     code: FC
+  bottom-inner-berm:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BIB
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Bottom inner berm
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   bottom-of-bank:
     status: draft
     reconciliation: cec-only
@@ -526,6 +596,29 @@ features:
     legacyCodes:
       - "361"
     code: BB
+  bottom-of-curb:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: BC
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Bottom Curb
+      - code: GT
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Bottom Curb
   bottom-of-wall-height:
     status: draft
     reconciliation: cec-only
@@ -602,6 +695,44 @@ features:
     legacyCodes:
       - "408"
     code: BR
+  bridge-pier:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bridge Pier
+    legacyCodes:
+      - "407"
+    review:
+      issue: REV-038
+      note: The table description for BP is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
+  bridge-wingwall-optional:
+    status: requires-review
+    reconciliation: code-collision
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Bridge Wingwall (optional)
+    legacyCodes:
+      - "419"
+    review:
+      issue: REV-037
+      note: Two different features use WW in the same baseline table. No canonical code is assigned.
   building-corner:
     status: draft
     reconciliation: cec-only
@@ -828,6 +959,25 @@ features:
     legacyCodes:
       - "234"
     code: CF
+  cl-rock-vein:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CLV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: CL Rock Vein
+    legacyCodes:
+      - "372"
+    review:
+      issue: REV-038
+      note: The table description for CLV is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   clean-out:
     status: draft
     reconciliation: cec-only
@@ -862,6 +1012,24 @@ features:
     legacyCodes:
       - "244"
     code: COP
+  column-type-size:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CO
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Column (Type/size)
+    legacyCodes: []
+    review:
+      issue: REV-038
+      note: The table description for CO is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   comb-sewer-paint-flagging:
     status: draft
     reconciliation: cec-only
@@ -990,6 +1158,25 @@ features:
     legacyCodes:
       - "370"
     code: CMT
+  corner-meter-pit:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WMP
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Corner Meter Pit
+    legacyCodes:
+      - "601"
+    review:
+      issue: REV-038
+      note: The table description for WMP is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   corner-pavement-type:
     status: draft
     reconciliation: cec-only
@@ -1007,6 +1194,93 @@ features:
     legacyCodes:
       - "308"
     code: PVC
+  corner-vault:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CVL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Corner Vault
+    legacyCodes:
+      - "505"
+    review:
+      issue: REV-038
+      note: The table description for CVL is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
+  cross-section-alignment-centerline:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: CL
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Centerline
+  cross-section-pool-number:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: XSP
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Cross Section Pool (number)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  cross-section-ripple-number:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: XSR
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Cross Section Ripple (number)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  cross-section-slope:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: SLP
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Slope
   culvert-pipe-ex-cu1-b-12-cmp:
     status: draft
     reconciliation: cec-only
@@ -1174,6 +1448,25 @@ features:
     legacyCodes:
       - "230"
     code: DSL
+  drain:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: DRN
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Drain
+    legacyCodes:
+      - "414"
+    review:
+      issue: REV-038
+      note: The table description for DRN is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   drip-line-edge:
     status: draft
     reconciliation: cec-only
@@ -1470,6 +1763,23 @@ features:
     legacyCodes:
       - "355"
     code: WA
+  edge-of-wetland:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WET
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Edge of Wetland
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   edge-of-woods:
     status: draft
     reconciliation: cec-only
@@ -2387,6 +2697,25 @@ features:
     legacyCodes:
       - "707"
     code: GWL
+  gate:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GAT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Gate
+    legacyCodes:
+      - "209"
+    review:
+      issue: REV-038
+      note: The table description for GAT is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   gps-station:
     status: draft
     reconciliation: cec-only
@@ -2472,6 +2801,25 @@ features:
     legacyCodes:
       - "311"
     code: GVL
+  grid-point:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GRD
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Grid Point
+    legacyCodes:
+      - "973"
+    review:
+      issue: REV-038
+      note: The table description for GRD is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   ground-light:
     status: draft
     reconciliation: equivalent
@@ -2506,6 +2854,23 @@ features:
     legacyCodes:
       - "350"
     code: GND
+  ground-shot-natural:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: GSN
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Ground Shot Natural
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   guard-rail:
     status: draft
     reconciliation: equivalent
@@ -2523,6 +2888,29 @@ features:
     legacyCodes:
       - "208"
     code: GR
+  gutter:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: GUT
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Gutter
+      - code: GT
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Gutter
   guy-pole:
     status: draft
     reconciliation: equivalent
@@ -2702,6 +3090,23 @@ features:
     legacyCodes:
       - "417"
     code: INS
+  inner-berm:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: IB
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Inner Berm
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   irrigation-control-box:
     status: draft
     reconciliation: cec-only
@@ -2753,6 +3158,133 @@ features:
     legacyCodes:
       - "123"
     code: FLP
+  left-bottom-of-bank-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BBL
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Left Bottom of Bank (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  left-channel-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LCH
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Left Channel (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  left-edge-of-pin-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LPN
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Left Edge of Pin (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  left-edge-of-water-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LEW
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Left Edge of Water (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  left-top-of-bank-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LTB
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Left Top of Bank (descending)
+      - code: TBL
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Left Top of Bank (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  left-top-of-terrace-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LTR
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Left Top of Terrace (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  lift-station:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LF
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Lift Station
+    legacyCodes:
+      - "510"
+    review:
+      issue: REV-038
+      note: The table description for LF is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   lift-station-structure:
     status: draft
     reconciliation: cec-only
@@ -2803,6 +3335,25 @@ features:
     legacyCodes:
       - "972"
     code: LN
+  log-vein:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: LGV
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Log Vein
+    legacyCodes:
+      - "373"
+    review:
+      issue: REV-038
+      note: The table description for LGV is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   low-point:
     status: draft
     reconciliation: cec-only
@@ -3040,6 +3591,23 @@ features:
     legacyCodes:
       - "310"
     code: ARW
+  paint-stripe:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: PS
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Paint Stripe
   parking-marker-post-flag-id:
     status: draft
     reconciliation: cec-only
@@ -3106,6 +3674,42 @@ features:
     legacyCodes:
       - "305"
     code: CL
+  pedestrian-traffic-signal-pole:
+    status: requires-review
+    reconciliation: code-collision
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PED
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Pedestrian Traffic Signal Pole
+    legacyCodes: []
+    review:
+      issue: REV-037
+      note: The table lists both pedestrian traffic signal pole and pedestrian crossing pole under PED. Confirm whether the two entries share a definition.
+  pedestrian-xing-pole:
+    status: requires-review
+    reconciliation: code-collision
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: PED
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Pedestrian Xing Pole
+    legacyCodes: []
+    review:
+      issue: REV-037
+      note: The table lists both pedestrian traffic signal pole and pedestrian crossing pole under PED. Confirm whether the two entries share a definition.
   perc-hole:
     status: draft
     reconciliation: cec-only
@@ -3201,6 +3805,25 @@ features:
         pdfPages: "135"
     code: POT
     geometry: point
+  pool:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: POL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Pool
+    legacyCodes:
+      - "242"
+    review:
+      issue: REV-038
+      note: The table description for POL is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   power-pole:
     status: draft
     reconciliation: equivalent
@@ -3320,6 +3943,23 @@ features:
         pdfPages: "137"
     code: RRM
     geometry: point
+  railroad-rail:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: RR
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Railroad Rail
   railroad-signal:
     status: draft
     reconciliation: provisionally-adopted
@@ -3355,6 +3995,148 @@ features:
     legacyCodes:
       - "418"
     code: RCI
+  restoration-invert:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: INV
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Invert
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  restoration-pond:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SED
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Pond
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  right-bottom-of-bank-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: BBR
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Right Bottom of Bank (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  right-channel-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RCH
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Right Channel (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  right-edge-of-pin-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RPN
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Right Edge of Pin (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  right-edge-of-water-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: REW
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Right Edge of Water (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  right-top-of-bank-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RTB
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Right Top of Bank (descending)
+      - code: TBR
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Right Top of Bank (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  right-top-of-terrace-descending:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RTR
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Right Top of Terrace (descending)
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   riprap:
     status: draft
     reconciliation: cec-only
@@ -3389,6 +4171,25 @@ features:
     legacyCodes:
       - "412"
     code: RIP
+  rock:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RCK
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Rock
+    legacyCodes:
+      - "374"
+    review:
+      issue: REV-038
+      note: The table description for RCK is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   roof-drain-downspout:
     status: draft
     reconciliation: cec-only
@@ -3910,6 +4711,210 @@ features:
     legacyCodes:
       - "415"
     code: SD
+  stream-restoration-centerline:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: CL
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Centerline
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-constructed-riffle:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SCRF
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure Constructed Riffle
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-core-log:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SCL
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure core log
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-cross-vane:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SCV
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure Cross Vane
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-drop-log:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SDL
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure drop log
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-flood-plain-sill:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SFPS
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure flood plain sill
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-j-hook:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SJH
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure J-Hook
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-log-vane:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SLV
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure log vane
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-rock-sill:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SRS
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure rock sill
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-root-wad:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SWD
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure Root Wad
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-step-pool:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: SSP
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure step pool
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
+  structure-tow-wood:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: STW
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Structure Tow Wood
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   stump:
     status: draft
     reconciliation: cec-only
@@ -4114,6 +5119,23 @@ features:
     legacyCodes:
       - "256"
     code: TST
+  thalweg:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TWG
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Thalweg
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   toe-of-slope:
     status: draft
     reconciliation: equivalent
@@ -4157,6 +5179,23 @@ features:
     legacyCodes:
       - "314"
     code: TC
+  top-inner-berm:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: TIB
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Top inner berm
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   top-of-bank:
     status: draft
     reconciliation: cec-only
@@ -4183,6 +5222,29 @@ features:
     legacyCodes:
       - "359"
     code: TB
+  top-of-curb-cross-section:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Cross-section and stakeout codes
+        pdfPages: 114, 116
+    review:
+      issue: REV-039
+      note: Listed in the cross-section or stakeout table. Confirm the context-specific input before use.
+    sourceCodes:
+      - code: TC
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Top Curb
+      - code: BC
+        source:
+          document: cec
+          section: Cross-section and stakeout codes
+          pdfPages: 114, 116
+        label: Top Curb
   top-of-pavement-type:
     status: draft
     reconciliation: cec-only
@@ -4354,6 +5416,25 @@ features:
     legacyCodes:
       - "937"
     code: UR
+  traffic-loop-detector:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: RL
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Traffic Loop Detector
+    legacyCodes:
+      - "943"
+    review:
+      issue: REV-038
+      note: The table description for RL is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   traffic-manhole:
     status: draft
     reconciliation: cec-only
@@ -4657,6 +5738,25 @@ features:
     legacyCodes:
       - "925"
     code: VBX
+  vault:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: VLT
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Vault
+    legacyCodes:
+      - "928"
+    review:
+      issue: REV-038
+      note: The table description for VLT is insufficient to assign observation geometry. Verify how this code is collected before enabling it.
   vent:
     status: draft
     reconciliation: cec-only
@@ -4690,6 +5790,24 @@ features:
         label: Waste Water Manhole
     legacyCodes: []
     code: WWM
+  waste-water-marking:
+    status: requires-review
+    reconciliation: code-collision
+    sources:
+      - document: cec
+        section: Main alphabetical and description tables
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WW
+        source:
+          document: cec
+          section: Main alphabetical and description tables
+          pdfPages: 114, 116
+        label: Waste Water Marking
+    legacyCodes: []
+    review:
+      issue: REV-037
+      note: Two different features use WW in the same baseline table. No canonical code is assigned.
   water-bottom:
     status: draft
     reconciliation: cec-only
@@ -4792,6 +5910,23 @@ features:
     legacyCodes:
       - "611"
     code: WPM
+  water-surface:
+    status: requires-review
+    reconciliation: requires-review
+    sources:
+      - document: cec
+        section: Ecosystem restoration codes
+        pdfPages: 114, 116
+    sourceCodes:
+      - code: WS
+        source:
+          document: cec
+          section: Ecosystem restoration codes
+          pdfPages: 114, 116
+        label: Water Suface
+    review:
+      issue: REV-039
+      note: Specialized restoration entry. Confirm observation geometry and the context-specific input convention.
   water-tap:
     status: draft
     reconciliation: cec-only

@@ -2,6 +2,36 @@ name: SCDOT Reference Coding Standard
 version: 0.1.0
 role: reference
 features:
+  above-ground-tank:
+    code: AGT
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: AGT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Above Ground Tank
+      - code: AGT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "108"
+        label: Above Ground Storage Tank
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "108"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   air-conditioning-unit:
     code: AC
     status: draft
@@ -29,6 +59,36 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  back-edge-of-sidewalk:
+    code: BSW
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: BSW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Back Edge of Sidewalk
+      - code: BSW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "111"
+        label: Back Edge of Sidewalk
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "111"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   benchmark:
     code: BM
     status: draft
@@ -56,6 +116,96 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  berm-ditch-left:
+    code: BDL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: BDL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Berm Ditch Left
+      - code: BDL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "109"
+        label: Berm Ditch Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "109"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  berm-ditch-right:
+    code: BDR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: BDR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Berm Ditch Right
+      - code: BDR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "109"
+        label: Berm Ditch Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "109"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  breakline:
+    code: BL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: BL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: BreakLine
+      - code: BL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "109"
+        label: Break Line
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "109"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   building-outline:
     code: B
     status: draft
@@ -83,6 +233,66 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  canopy-overhang:
+    code: CNP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: CNP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Canopy - Overhang
+      - code: CNP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "114"
+        label: Canopy / Overhang of Building
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "114"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  cap-for-underground-tank:
+    code: CAP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: CAP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Cap for Underground Tank
+      - code: CAP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "111"
+        label: Cap for Underground Tank
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "111"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   catch-basin:
     code: CBN
     status: draft
@@ -110,6 +320,700 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  cemetery:
+    code: CEM
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: CEM
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Cemetery
+      - code: CEM
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "113"
+        label: Cemetery
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "113"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  cl-road-profile-spot-shot:
+    code: CLP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: CLP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: CL Road Profile Spot Shot
+      - code: CLP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "114"
+        label: Centerline Road Profile Spot Shot
+    geometry: point
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "114"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  column-single-observation:
+    code: C
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: C
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Column
+      - code: C
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "111"
+        label: Column
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "111"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  concrete-monument:
+    code: CMT
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: CMT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Concrete Monument
+      - code: CMT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "114"
+        label: Concrete Monument
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "114"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  concrete-or-steel-bridge:
+    code: BRC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: BRC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Bridge - Concrete (or Steel)
+      - code: BRC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "110"
+        label: Bridge Concrete (or Steel)
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "110"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  concrete-pad:
+    code: CPD
+    status: requires-review
+    reconciliation: dtm-conflict
+    sourceCodes:
+      - code: CPD
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Concrete Pad
+      - code: CPD
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "115"
+        label: Concrete Pad / Slab
+    geometry: line
+    dtm:
+      classification: conditional
+      note: "conditional DTM omitted: detail No (unless pad is flush with existing grade).; summary DTM."
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "115"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+      - document: scdot
+        section: §5.07 suggested DTM
+        pdfPages: "154"
+    review:
+      issue: REV-020
+      note: "conditional DTM omitted: detail No (unless pad is flush with existing grade).; summary DTM."
+  creek-left:
+    code: CRL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: CRL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Creek Left
+      - code: CRL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "115"
+        label: Creek Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "115"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  creek-right:
+    code: CRR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: CRR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Creek Right
+      - code: CRR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "115"
+        label: Creek Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "115"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  crown-of-road:
+    code: CRW
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: CRW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Crown of Road
+      - code: CRW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "116"
+        label: Crown
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "116"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  culvert-structure:
+    code: CVL
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: CVL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Culvert
+      - code: CVL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "116"
+        label: Culvert
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "116"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  curb-face-left:
+    code: CFL
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: CFL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Curb Face Left
+      - code: CFL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "113"
+        label: Curb Face Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "113"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  curb-face-right:
+    code: CFR
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: CFR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Curb Face Right
+      - code: CFR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "113"
+        label: Curb Face Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "113"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  dam:
+    code: DAM
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: DAM
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Dam
+      - code: DAM
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "116"
+        label: Dam
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "116"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  dirt-driveway:
+    code: D
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: D
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Drive Dirt
+      - code: D
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "116"
+        label: Drive Dirt
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "116"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  ditch-left:
+    code: DTL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: DTL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Ditch Left
+      - code: DTL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "118"
+        label: Ditch Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "118"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  ditch-right:
+    code: DTR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: DTR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Ditch Right
+      - code: DTR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "118"
+        label: Ditch Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "118"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  drain-field:
+    code: DF
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: DF
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Drain Field
+      - code: DF
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "117"
+        label: Drain Field
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "117"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  drainage-junction-box:
+    code: JB
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: JB
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Junction Box
+      - code: JB
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "126"
+        label: Junction Box
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "126"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  driveway-asphalt-edge:
+    code: DP
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: DP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Driveway Asphalt Edge
+      - code: DP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "117"
+        label: Drive Paved Asphalt
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "117"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  driveway-concrete-edge:
+    code: DC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: DC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Driveway Concrete Edge
+      - code: DC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "117"
+        label: Drive Concrete Paved
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "117"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  drop-inlet:
+    code: DI
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: DI
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Drop Inlet
+      - code: DI
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "117"
+        label: Drop Inlet
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "117"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  edge-of-dirt-road-left:
+    code: ERL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: ERL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Edge Of Dirt Road Left
+      - code: ERL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "120"
+        label: Edge of Dirt Road Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "120"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  edge-of-dirt-road-right:
+    code: ERR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: ERR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Edge Of Dirt Road Right
+      - code: ERR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "120"
+        label: Edge of Dirt Road Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "120"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   edge-of-pavement:
     code: EP
     status: draft
@@ -137,6 +1041,66 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  edge-of-pavement-left:
+    code: EPL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: EPL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Edge Of Pavement Left
+      - code: EPL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "119"
+        label: Edge of Pavement Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "119"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  edge-of-pavement-right:
+    code: EPR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: EPR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Edge Of Pavement Right
+      - code: EPR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "120"
+        label: Edge of Pavement Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "120"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   electric-manhole:
     code: MHE
     status: draft
@@ -164,6 +1128,186 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  electric-transformer:
+    code: ETB
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: ETB
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Electric Transformer
+      - code: ETB
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "120"
+        label: Electric Transformer\Box\Marker
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "120"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  electrical-pedestal:
+    code: EPP
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: EPP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Electrical Pedestal
+      - code: EPP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "119"
+        label: Electrical Pedestal
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "119"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  existing-bent-cap:
+    code: EBC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: EBC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Existing Bent Cap
+      - code: EBC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "118"
+        label: Existing Bent Cap
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "118"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  existing-bent-column:
+    code: EBO
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: EBO
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Existing Bent Column
+      - code: EBO
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "119"
+        label: Existing Bent Column
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "119"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  fence-on-left:
+    code: FL
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: FL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Fence Left Other
+      - code: FL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "121"
+        label: Fence Left
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "121"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  fence-on-right:
+    code: FR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: FR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Fence Right Other
+      - code: FR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "122"
+        label: Fence Right
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "122"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   fiber-optic-line-markings:
     code: FOL
     status: draft
@@ -245,6 +1389,96 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  flower-bed-outline:
+    code: F
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: F
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Flower Bed
+      - code: F
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "120"
+        label: Flower Bed
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "120"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  gas-line:
+    code: GL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: GL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Gas Line
+      - code: GL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "122"
+        label: Gas Line
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "122"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  gas-line-test-point:
+    code: GLT
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: GLT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Gas Line Test Point
+      - code: GLT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "123"
+        label: Gas Line Test Point
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "123"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
   gas-manhole:
     code: MHG
     status: draft
@@ -299,6 +1533,126 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  gas-pump-island:
+    code: GPI
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: GPI
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Gas Pump Island
+      - code: GPI
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "123"
+        label: Gas Pump Island
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "123"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  gas-valve:
+    code: GV
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: GV
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Gas Valve
+      - code: GV
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "124"
+        label: Gas Valve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "124"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  gas-vent:
+    code: GVT
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: GVT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Gas Vent
+      - code: GVT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "124"
+        label: Gas Vent
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "124"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  geodetic-marker:
+    code: GEO
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: GEO
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Geodetic Marker
+      - code: GEO
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "122"
+        label: Geodetic Marker
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "122"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   grave:
     code: GRV
     status: requires-review
@@ -410,6 +1764,126 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  guy-wire-point-observation:
+    code: GW
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: GW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Guy Wire
+      - code: GW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "125"
+        label: Guy Wire
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "125"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  headwall:
+    code: HW
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: HW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Head Wall
+      - code: HW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "125"
+        label: Head Wall
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "125"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  hedge-row:
+    code: H
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: H
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Hedge Row
+      - code: H
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "125"
+        label: Hedge Row
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "125"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  iron-pin-property-corner:
+    code: IP
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: IP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Iron Pin / Property Corner
+      - code: IP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "126"
+        label: Iron Pin / Property Corner
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "126"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
   irrigation-valve:
     code: IRV
     status: draft
@@ -437,6 +1911,66 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  light-pole:
+    code: LP
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: LP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Light Pole
+      - code: LP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "126"
+        label: Light Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "126"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  mailbox-commercial:
+    code: MBX
+    status: requires-review
+    reconciliation: geometry-conflict
+    sourceCodes:
+      - code: MBX
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Mailbox Commercial
+      - code: MBX
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "127"
+        label: Mailbox Commercial
+    geometry: unknown
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "127"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-019
+      note: "geometry: detail line; summary Point."
   manhole-utility-unknown:
     code: MHU
     status: draft
@@ -464,6 +1998,100 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  marsh-line:
+    code: MAR
+    status: requires-review
+    reconciliation: dtm-conflict
+    sourceCodes:
+      - code: MAR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Marsh Line
+      - code: MAR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "127"
+        label: Marsh Line
+    geometry: line
+    dtm:
+      classification: requires-review
+      note: "DTM discrepancy: detail No; summary DTM."
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "127"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+      - document: scdot
+        section: §5.07 suggested DTM
+        pdfPages: "154"
+    review:
+      issue: REV-020
+      note: "DTM discrepancy: detail No; summary DTM."
+  median-concrete:
+    code: MDC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: MDC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Median - Concrete
+      - code: MDC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "128"
+        label: Median ‐ Concrete
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "128"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  meter-pole-service:
+    code: MP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: MP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Meter Pole - Service
+      - code: MP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "130"
+        label: Meter / Service Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "130"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   misc-line-note-req:
     code: MSL
     status: requires-review
@@ -532,6 +2160,246 @@ features:
     review:
       issue: REV-020
       note: "DTM discrepancy: detail No; summary DTM."
+  miscellaneous-curb-left:
+    code: MCL
+    status: requires-review
+    reconciliation: requires-review
+    sourceCodes:
+      - code: MCL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Miscellaneous Curb Left
+      - code: MCL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "127"
+        label: Miscellaneous Curb Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "127"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-019
+      note: "geometry field wording: detail Line; summary Line."
+  miscellaneous-curb-right:
+    code: MCR
+    status: requires-review
+    reconciliation: requires-review
+    sourceCodes:
+      - code: MCR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Miscellaneous Curb Right
+      - code: MCR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "127"
+        label: Miscellaneous Curb Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "127"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-019
+      note: "geometry field wording: detail Line; summary Line."
+  observed-date-water:
+    code: ODW
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: ODW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Observed Date Water
+      - code: ODW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "131"
+        label: Observed Date Water
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "131"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  orchard-tree:
+    code: OT
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: OT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Orchard Tree
+      - code: OT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "132"
+        label: Orchard Tree
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "132"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  orchard-tree-line-left:
+    code: OTL
+    status: requires-review
+    reconciliation: geometry-conflict
+    sourceCodes:
+      - code: OTL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Orchard Tree Line Left
+      - code: OTL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "132"
+        label: Orchard Tree Line Left
+    geometry: unknown
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "132"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-019
+      note: "geometry: detail point; summary Line."
+  orchard-tree-line-right:
+    code: OTR
+    status: requires-review
+    reconciliation: geometry-conflict
+    sourceCodes:
+      - code: OTR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Orchard Tree Line Right
+      - code: OTR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "132"
+        label: Orchard Tree Line Right
+    geometry: unknown
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "132"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-019
+      note: "geometry: detail point; summary Line."
+  outfall-ditch-flow-line:
+    code: ODL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: ODL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Outfall Ditch Flow Line
+      - code: ODL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "131"
+        label: Outfall Ditch - Flow Line
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "131"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  outlet-residential-power:
+    code: OUT
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: OUT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Outlet Residential Power
+      - code: OUT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "133"
+        label: Residential Power Outlet
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "133"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   overhead-electric:
     code: OH
     status: draft
@@ -586,6 +2454,96 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  pipe-existing-storm:
+    code: P
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: P
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Pipe Existing Storm
+      - code: P
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "133"
+        label: Pipe Existing Storm
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "133"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  planter:
+    code: PLT
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PLT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Planter
+      - code: PLT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "134"
+        label: Planter
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "134"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  point-calculated:
+    code: PLC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PLC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point Calculated
+      - code: PLC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "134"
+        label: Calculated Point
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "134"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   point-of-compound-curve:
     code: PCC
     status: draft
@@ -613,6 +2571,126 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  point-of-curve:
+    code: PC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point of Curve
+      - code: PC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "133"
+        label: Point of Curve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "133"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  point-of-intersection:
+    code: PI
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PI
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point of Intersection
+      - code: PI
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "134"
+        label: Point of Intersection
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "134"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  point-of-reverse-curve:
+    code: PRC
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: PRC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point of Reverse Curve
+      - code: PRC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "135"
+        label: Point of Reverse Curve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "135"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  point-of-tangency:
+    code: PT
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point of Tangency
+      - code: PT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "136"
+        label: Point of Tangency
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "136"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   point-on-curve:
     code: POC
     status: draft
@@ -640,6 +2718,36 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  point-on-sub-tangent:
+    code: POST
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: POST
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Point on Sub Tangent
+      - code: POST
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "135"
+        label: Point On Sub Tangent
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "135"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   point-on-tangent:
     code: POT
     status: draft
@@ -694,6 +2802,96 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  primary-survey-control:
+    code: PSC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PSC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Primary Survey Control
+      - code: PSC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "136"
+        label: Primary Survey Control
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "136"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  property-line-evidence:
+    code: PL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: PL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Property Line Evidence
+      - code: PL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "134"
+        label: Property Line Evidence
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "134"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  radius-point-of-curve:
+    code: RP
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: RP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Radius Point of Curve
+      - code: RP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "136"
+        label: Radius Point of Curve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "136"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
   railroad-crossing-arm:
     code: RRX
     status: draft
@@ -802,6 +3000,190 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  railroad-track-alignment:
+    code: RR
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: RR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Railroad Track
+      - code: RR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "137"
+        label: Railroad Track
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "137"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  railroad-trestle:
+    code: RRT
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RRT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Railroad Trestle
+      - code: RRT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "137"
+        label: Railroad Trestle
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "137"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  retention-pond-top-bank:
+    code: RDP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RDP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Retention Pond - Top Bank
+      - code: RDP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "136"
+        label: Retention/Detention Pond
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "136"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  right-of-way-line-existing:
+    code: RWE
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RWE
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Right-of-way Line Existing
+      - code: RWE
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "138"
+        label: Right-of-way Line Existing
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "138"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  right-of-way-monument:
+    code: RWM
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: RWM
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Right-of-way Monument
+      - code: RWM
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "138"
+        label: Right-of-way Monument
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "138"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  road-centerline-spot:
+    code: CL
+    status: requires-review
+    reconciliation: dtm-conflict
+    sourceCodes:
+      - code: CL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Center Line
+      - code: CL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "113"
+        label: Center Line
+    geometry: point
+    dtm:
+      classification: requires-review
+      note: "DTM discrepancy: detail No; summary DTM."
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "113"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+      - document: scdot
+        section: §5.07 suggested DTM
+        pdfPages: "154"
+    review:
+      issue: REV-020
+      note: "DTM discrepancy: detail No; summary DTM."
   sanitary-manhole:
     code: MHS
     status: draft
@@ -829,6 +3211,96 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  sanitary-sewer:
+    code: SS
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: SS
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sanitary Sewer
+      - code: SS
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "141"
+        label: Sanitary Sewer
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "141"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  sanitary-sewer-cleanout:
+    code: SSC
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: SSC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sanitary Sewer Cleanout
+      - code: SSC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "141"
+        label: Sanitary Sewer Cleanout
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "141"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  sanitary-sewer-valve:
+    code: SSV
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: SSV
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sanitary Sewer Valve
+      - code: SSV
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "141"
+        label: Sanitary Sewer Valve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "141"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   satellite-dish:
     code: SAT
     status: draft
@@ -856,6 +3328,246 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  sewer-air-release-valve:
+    code: SAR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: SAR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sewer Air Release Valve
+      - code: SAR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "139"
+        label: Sewer Air Release Valve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "139"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  shrub:
+    code: S
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: S
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Shrub
+      - code: S
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "139"
+        label: Shrub
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "139"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  shrub-line:
+    code: SL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: SL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Shrub Line
+      - code: SL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "139"
+        label: Shrub Line
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "139"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  sidewalk-left-of-c-l:
+    code: SWL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: SWL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sidewalk Left of C/L
+      - code: SWL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "142"
+        label: Sidewalk Left of C/L
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "142"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  sidewalk-right-of-c-l:
+    code: SWR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: SWR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sidewalk Right of C/L
+      - code: SWR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "143"
+        label: Sidewalk Right of C/L
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "143"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  sidewalk-to-the-road:
+    code: SW
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: SW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sidewalk to the Road
+      - code: SW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "142"
+        label: Sidewalk to the Road
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "142"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  sign-linear-collection:
+    code: SN
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: SN
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sign
+      - code: SN
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "140"
+        label: Sign
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "140"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  sign-post:
+    code: SP
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: SP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Sign Post
+      - code: SP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "140"
+        label: Sign Post
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "140"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
   spigot:
     code: SPG
     status: draft
@@ -883,6 +3595,36 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  spring:
+    code: SPR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: SPR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Spring
+      - code: SPR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "141"
+        label: Spring
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "141"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   sprinkler-head:
     code: SPK
     status: draft
@@ -910,6 +3652,36 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  steps-outline:
+    code: STP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: STP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Steps
+      - code: STP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "142"
+        label: Steps
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "142"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   storm-manhole:
     code: MHD
     status: draft
@@ -937,6 +3709,160 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  survey-control-point:
+    code: CP
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: CP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Control Point
+      - code: CP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "115"
+        label: Control Point
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "115"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  swamp-line:
+    code: SWP
+    status: requires-review
+    reconciliation: dtm-conflict
+    sourceCodes:
+      - code: SWP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Swamp Line
+      - code: SWP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "142"
+        label: Swamp Line
+    geometry: line
+    dtm:
+      classification: requires-review
+      note: "DTM discrepancy: detail No; summary DTM."
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "142"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+      - document: scdot
+        section: §5.07 suggested DTM
+        pdfPages: "155"
+    review:
+      issue: REV-020
+      note: "DTM discrepancy: detail No; summary DTM."
+  telegraph-pole:
+    code: TG
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TG
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Telegraph Pole
+      - code: TG
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "144"
+        label: Telegraph Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "144"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  telephone-booth:
+    code: TB
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: TB
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Telephone Booth
+      - code: TB
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "143"
+        label: Telephone Booth
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "143"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  telephone-box:
+    code: TBX
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TBX
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Telephone Box
+      - code: TBX
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "143"
+        label: Telephone Box
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "143"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   telephone-manhole:
     code: MHT
     status: draft
@@ -964,6 +3890,36 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  telephone-pedestal-point-observation:
+    code: TPP
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: TPP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Telephone Pedestal
+      - code: TPP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "145"
+        label: Telephone Pedestal
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "145"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
   telephone-pole:
     code: TP
     status: draft
@@ -991,6 +3947,36 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  tie-to-control-point:
+    code: TIE
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TIE
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Tie to Control Point
+      - code: TIE
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "144"
+        label: Tie Point
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "144"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
   toe-of-slope:
     code: BS
     status: draft
@@ -1018,6 +4004,730 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "106"
+  top-of-curb:
+    code: TC
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: TC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Top of Curb
+      - code: TC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "144"
+        label: Top of Curb
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "144"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  top-of-slope-or-shoulder-break:
+    code: TS
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: TS
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Top of Slope or Shoulder
+      - code: TS
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "146"
+        label: Top of Slope or Shoulder Break
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "146"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  topographic-spot-shot:
+    code: X
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: X
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Spot Shot
+      - code: X
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "152"
+        label: Spot Shot
+    geometry: point
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "152"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  tower-communication:
+    code: TCW
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TCW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Tower Communication
+      - code: TCW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "144"
+        label: Communication Tower
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "144"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  tower-outline-utility:
+    code: TW
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: TW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Tower Outline - Utility
+      - code: TW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "146"
+        label: Power Line \ Utility Tower
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "146"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  traffic-signal-box:
+    code: TFJ
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TFJ
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Traffic Signal Box
+      - code: TFJ
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "144"
+        label: Traffic Signal Box
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "144"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  traffic-signal-pole:
+    code: TSP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TSP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Traffic Signal Pole
+      - code: TSP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "146"
+        label: Signal Pole
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "146"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  tree:
+    code: T
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: T
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Tree
+      - code: T
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "143"
+        label: Tree
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "143"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  tree-line-left:
+    code: TL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Tree Line Left
+      - code: TL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "145"
+        label: Tree Line Left
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "145"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  tree-line-right:
+    code: TR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Tree Line Right
+      - code: TR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "145"
+        label: Tree Line Right
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "145"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  tv-cable-pedestal:
+    code: TVP
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: TVP
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: TV Cable Pedestal
+      - code: TVP
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "146"
+        label: Cable TV Pedestal
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "146"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  underground-cable:
+    code: UGC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: UGC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Underground Cable
+      - code: UGC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "147"
+        label: Underground Cable
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "147"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  underground-tank:
+    code: UGT
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: UGT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Underground Tank
+      - code: UGT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "147"
+        label: Underground Tank
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "147"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  underground-telephone-line:
+    code: UT
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: UT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Underground Telephone
+      - code: UT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "147"
+        label: Underground Telephone
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "147"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  underground-tv:
+    code: UTV
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: UTV
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Underground TV
+      - code: UTV
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "147"
+        label: Underground TV
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "147"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  vacuum-commercial:
+    code: VAC
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: VAC
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Vacuum Commercial
+      - code: VAC
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "148"
+        label: Commercial Vacuum
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "148"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  valley-gutter-left:
+    code: VGL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: VGL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Valley Gutter - Left
+      - code: VGL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "148"
+        label: Valley Gutter ‐ Left
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "148"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  valley-gutter-right:
+    code: VGR
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: VGR
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Valley Gutter - Right
+      - code: VGR
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "148"
+        label: Valley Gutter ‐ Right
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "148"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  walkways-trail-not-conc:
+    code: WLK
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: WLK
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Walkways - Trail not conc
+      - code: WLK
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "150"
+        label: Walkways / Trail (non concrete)
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "150"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  wall:
+    code: W
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: W
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Wall
+      - code: W
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "149"
+        label: Wall
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "149"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  wall-top:
+    code: WT
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: WT
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Wall Top
+      - code: WT
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "151"
+        label: Wall Top
+    geometry: line
+    dtm:
+      classification: included
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "151"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  water-edge:
+    code: WE
+    status: requires-review
+    reconciliation: dtm-conflict
+    sourceCodes:
+      - code: WE
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Water Edge
+      - code: WE
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "149"
+        label: Water Edge
+    geometry: line
+    dtm:
+      classification: requires-review
+      note: "DTM discrepancy: detail No; summary DTM."
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "149"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+      - document: scdot
+        section: §5.07 suggested DTM
+        pdfPages: "155"
+    review:
+      issue: REV-020
+      note: "DTM discrepancy: detail No; summary DTM."
+  water-high-mark:
+    code: WH
+    status: requires-review
+    reconciliation: geometry-conflict
+    sourceCodes:
+      - code: WH
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Water High Mark
+      - code: WH
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "150"
+        label: Water High Mark
+    geometry: unknown
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "150"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-019
+      note: "geometry: detail point; summary Line."
+  water-line:
+    code: WL
+    status: requires-review
+    reconciliation: code-collision
+    sourceCodes:
+      - code: WL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Water Line
+      - code: WL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "150"
+        label: Water Line
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "150"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
   water-manhole:
     code: MHW
     status: draft
@@ -1072,3 +4782,213 @@ features:
       - document: scdot
         section: §5.06 summary
         pdfPages: "107"
+  water-monitoring-well:
+    code: WMW
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: WMW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Water Monitoring Well
+      - code: WMW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "151"
+        label: Water Monitoring Well
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "151"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  water-valve:
+    code: WV
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: WV
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Water Valve
+      - code: WV
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "152"
+        label: Water Valve
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "152"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  well:
+    code: WEL
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: WEL
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Well
+      - code: WEL
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "149"
+        label: Well
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "149"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  wetland-boundary:
+    code: WET
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: WET
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Wet Lands
+      - code: WET
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "149"
+        label: Wetlands
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "149"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  wingwall-outline:
+    code: WW
+    status: requires-review
+    reconciliation: ambiguous-match
+    sourceCodes:
+      - code: WW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Wing Wall
+      - code: WW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "152"
+        label: Wing Wall
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "152"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Keep this reference code separate until the physical match and compatibility with baseline inputs are verified.
+  witness-post-utility:
+    code: WTS
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: WTS
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "107"
+        label: Witness Post Utility
+      - code: WTS
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "151"
+        label: Utility Witness Post
+    geometry: point
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "151"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "107"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.
+  wood-bridge:
+    code: BRW
+    status: requires-review
+    reconciliation: scdot-only
+    sourceCodes:
+      - code: BRW
+        source:
+          document: scdot
+          section: §5.06 summary
+          pdfPages: "106"
+        label: Bridge - Wood
+      - code: BRW
+        source:
+          document: scdot
+          section: §5.06 individual detail
+          pdfPages: "110"
+        label: Bridge Wood
+    geometry: line
+    dtm:
+      classification: excluded
+    sources:
+      - document: scdot
+        section: §5.06 individual detail
+        pdfPages: "110"
+      - document: scdot
+        section: §5.06 summary
+        pdfPages: "106"
+    review:
+      issue: REV-010
+      note: Confirm whether an equivalent feature is already represented and whether this input meets the baseline convention.

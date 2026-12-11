@@ -37,3 +37,11 @@ The [discrepancy and candidate comparison tables](feature-code-discrepancies.md)
 2. Resolve or retain review issues for the SCDOT geometry and DTM differences. Keep both source locations with an unresolved mapping.
 3. Compare descriptions, measurements and illustration evidence for differently coded features. Assign stable physical identifiers only after the comparison.
 4. Migrate verified, authorized code and illustration data into the [feature library](feature-code-crosswalk.md). Verify adopted assignments and source-specific classifications against the feature and mapping records, and track unresolved decisions in the [technical review register](review-register.md).
+
+## Field-code release coverage
+
+The populated field-code reference contains 462 physical feature records, 332 baseline mapping records and 169 supplementary mapping records. The baseline has 269 assigned codes, including seven provisional assignments, and 63 records with unresolved assignments. The supplementary mapping records 29 equivalent matches with an assigned baseline meaning. The preserved legacy index contains 252 numeric codes.
+
+The 282 main table rows, 24 section-work rows and 39 restoration rows were checked against the stored labels, code occurrences and numeric mappings. Point-finding and stakeout instructions are documented in the field coding page because they do not identify physical features. The supplementary source's 170 entries are covered by 169 feature mappings and the documented `VOID` instruction. The §5.07 classifications are evidence for the reference mapping only. No baseline DTM classification was inferred from them.
+
+The field-to-finish reference covers the twelve linework control letters and the feature-code escape. The nine exhibits were checked for examples and ordering. The app presents baseline, provisional and recorded-only entries together so a technical reviewer can find a code without treating an unresolved assignment as an accepted input.
