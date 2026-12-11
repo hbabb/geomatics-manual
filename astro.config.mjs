@@ -23,7 +23,11 @@ export default defineConfig({
     starlight({
       title: "Survey & Geomatics Technical Manual",
       plugins: [starlightThemeNord()],
-      customCss: ["./src/styles/custom.css"],
+      customCss: ["./src/styles/custom.css", "./src/styles/mastec.css"],
+      components: {
+        Search: "./src/components/SearchAndTheme.astro",
+        ThemeProvider: "./src/components/ManualThemeProvider.astro",
+      },
       sidebar: [
         { label: "Manual overview", link: "/" },
         {

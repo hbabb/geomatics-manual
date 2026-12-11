@@ -1,0 +1,18 @@
+---
+import ThemeProvider from "@astrojs/starlight/components/ThemeProvider.astro";
+---
+
+<ThemeProvider />
+<script is:inline>
+  (() => {
+    let manualTheme = "mastec";
+    try {
+      if (localStorage.getItem("geomatics-manual-theme") === "nord") {
+        manualTheme = "nord";
+      }
+    } catch {
+      // The default theme remains available when storage is blocked.
+    }
+    document.documentElement.dataset.manualTheme = manualTheme;
+  })();
+</script>
