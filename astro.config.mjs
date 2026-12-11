@@ -1,5 +1,19 @@
+import { globSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import starlight from "@astrojs/starlight";
 import { defineConfig } from "astro/config";
+
+const docsDirectory = fileURLToPath(
+  new URL("./src/content/docs/", import.meta.url),
+);
+const hasPages = (directory) =>
+  globSync(`${directory}/**/*.{md,mdx,mdoc}`, { cwd: docsDirectory }).some(
+    (path) => !path.split(/[\\/]/).at(-1).startsWith("_"),
+  );
+const subjectGroup = (label, directory) =>
+  hasPages(directory)
+    ? [{ label, items: [{ autogenerate: { directory } }] }]
+    : [];
 
 export default defineConfig({
   output: "static",
@@ -14,6 +28,10 @@ export default defineConfig({
           label: "Introduction",
           items: [{ autogenerate: { directory: "introduction" } }],
         },
+        ...subjectGroup("General Standards", "standards"),
+        ...subjectGroup("Survey Control", "control"),
+        ...subjectGroup("Equipment and Calibration", "equipment"),
+        ...subjectGroup("Survey Procedures", "procedures"),
         {
           label: "Field Data Collection",
           items: [
@@ -21,8 +39,15 @@ export default defineConfig({
               label: "Illustrated feature library",
               link: "/field-collection/features/",
             },
+            ...(hasPages("field-collection")
+              ? [{ autogenerate: { directory: "field-collection" } }]
+              : []),
           ],
         },
+        ...subjectGroup("Remote Sensing", "remote-sensing"),
+        ...subjectGroup("Office Procedures", "office"),
+        ...subjectGroup("Quality Assurance and Quality Control", "quality"),
+        ...subjectGroup("Software Workflows", "software"),
         {
           label: "Team Review",
           items: [

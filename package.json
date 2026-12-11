@@ -13,6 +13,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "lint": "markdownlint-cli2",
+    "review:local": "coderabbit review --agent --base origin/main",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check:links": "linkinator dist --recurse --skip '^https?://(?!(?:localhost|127[.]0[.]0[.]1)(?::|/))' --check-fragments"
