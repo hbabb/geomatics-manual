@@ -10,3 +10,5 @@ pnpm-lock.yaml
 /docs/source-inventory.md
 /docs/source-mapping.md
 /docs/subsection-locator.md
+/docs/local/
+/docs/extracted/

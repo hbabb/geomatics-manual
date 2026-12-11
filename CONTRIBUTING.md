@@ -1,6 +1,6 @@
 # Contributing
 
-Use a focused branch such as `docs/control-source-review` or `feat/feature-indexes`. Run the checks in the [README](README.md), use conventional commits and open a PR against `main`. Include affected pages, source references, validation results and unresolved review items.
+Use a focused branch such as `docs/control-source-review` or `feat/feature-indexes`. Run the checks in the [README](README.md), use conventional commits and open a PR against `main`. Before pushing, run `pnpm review:local` from the public PR branch with the intended changes staged or committed. The command compares committed and staged changes with `origin/main` using your authenticated CodeRabbit CLI. Stage intended tracked edits or set them aside before reviewing. Verify the findings against the current changes, address valid findings and rerun the relevant checks and CodeRabbit before pushing. Include affected pages, source references, validation results and unresolved review items.
 
 | Change                | Review focus                                                                                   |
 | --------------------- | ---------------------------------------------------------------------------------------------- |

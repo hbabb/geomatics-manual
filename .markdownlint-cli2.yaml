@@ -4,6 +4,8 @@ globs:
   - "src/content/**/*.md"
 ignores:
   - "node_modules"
+  - "docs/local/**"
+  - "docs/extracted/**"
 config:
   MD013: false
   MD033: false
