@@ -43,7 +43,7 @@ The coding attachment gives a separate set of ranges. Applicability remains open
 
 ## Drawing folders and names
 
-Keep drawings and associated files in `DWG`. Store external base drawings, reference images and PDFs in `DWG/XRef`. When separate folders are needed for a reference type, create them directly under `DWG` alongside `XRef`. Include the applicable discipline or set code in external base drawing filenames. Keep `XRef` and discipline folders (`SVXX`) flat. `SV01` is typical for the initial survey set. Additional set folders can be used for phases or distinct portions of a project.
+Keep drawings and associated files in `DWG`. Use `DWG/XRef` as the default location for external base drawings, reference images and PDFs. If reference images or other reference files need their own folder, place those files in a folder directly under `DWG` alongside `XRef`. Include the applicable discipline or set code in external base drawing filenames. Keep `XRef` and discipline folders (`SVXX`) flat. `SV01` is typical for the initial survey set. Additional set folders can be used for phases or distinct portions of a project.
 
 | Xref suffix after `000000XR-SV01-` | Contents                      |
 | ---------------------------------- | ----------------------------- |
