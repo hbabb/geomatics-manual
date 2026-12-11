@@ -2,11 +2,12 @@
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
 import FeatureTable from "../../../components/FeatureTable.astro";
 import {
+  groupFieldCodes,
   groupsForIndex,
   indexLinks,
   indexRoot,
 } from "../../../lib/feature-indexes";
-import { loadFeatureLibrary } from "../../../lib/feature-library";
+import { featureUrl, loadFeatureLibrary } from "../../../lib/feature-library";
 
 export async function getStaticPaths() {
   const { rows } = await loadFeatureLibrary();
@@ -14,14 +15,15 @@ export async function getStaticPaths() {
     params: { view: index.id },
     props: {
       index,
-      groups: groupsForIndex(index.id, rows),
+      groups: index.id === "codes" ? [] : groupsForIndex(index.id, rows),
+      codeGroups: index.id === "codes" ? groupFieldCodes(rows) : [],
       previous: indexLinks[position - 1],
       next: indexLinks[position + 1],
     },
   }));
 }
 
-const { index, groups, previous, next } = Astro.props;
+const { index, groups, codeGroups, previous, next } = Astro.props;
 const mode = {
   "legacy-codes": "legacy",
   descriptions: "description",
@@ -40,21 +42,67 @@ const tableMode =
     },
     next: next ? { link: next.href, label: next.title } : false,
   }}
-  headings={groups
-    .filter(({ title }) => title)
-    .map(({ title, slug }) => ({ depth: 2, slug, text: title }))}
+  headings={
+    index.id === "codes"
+      ? codeGroups.map(({ heading, slug }) => ({
+          depth: 2,
+          slug,
+          text: heading,
+        }))
+      : groups
+          .filter(({ title }) => title)
+          .map(({ title, slug }) => ({ depth: 2, slug, text: title }))
+  }
 >
   {["dtm", "non-dtm", "conditional-dtm"].includes(index.id) && (
     <p>DTM classification applies within the baseline coding standard.</p>
   )}
-  {groups.length ? (
-    groups.map(({ title, slug, rows }) => (
-      <>
-        {title && <h2 id={slug}>{title}</h2>}
-        <FeatureTable rows={rows} mode={tableMode} />
-      </>
-    ))
-  ) : (
-    <p>No records are available for this index.</p>
+  {index.id === "codes" && (
+    <>
+      <p>
+        Confirm provisional codes before use. Recorded-only codes identify
+        historical or reference entries whose use as baseline inputs is
+        unverified.
+      </p>
+      {codeGroups.map(({ heading, slug, entries }) => (
+        <section aria-labelledby={slug}>
+          <h2 id={slug}>{heading}</h2>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Code</th>
+                <th scope="col">Feature</th>
+                <th scope="col">Use</th>
+              </tr>
+            </thead>
+            <tbody>
+              {entries.map(({ code, feature, use }) => (
+                <tr>
+                  <th scope="row">
+                    <code>{code}</code>
+                  </th>
+                  <td>
+                    <a href={featureUrl(feature.id)}>{feature.data.title}</a>
+                  </td>
+                  <td>{use}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      ))}
+      {!codeGroups.length && <p>No field codes are available.</p>}
+    </>
   )}
+  {index.id !== "codes" &&
+    (groups.length ? (
+      groups.map(({ title, slug, rows }) => (
+        <>
+          {title && <h2 id={slug}>{title}</h2>}
+          <FeatureTable rows={rows} mode={tableMode} />
+        </>
+      ))
+    ) : (
+      <p>No records are available for this index.</p>
+    ))}
 </StarlightPage>

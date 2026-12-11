@@ -6,6 +6,10 @@
 
 - Recorded the source editions, section and figure locations, attachment discrepancies and technical review items.
 
+### Field codes
+
+- Populated the searchable field code and legacy indexes, individual feature records, and the field-to-finish command reference.
+
 ### Website
 
 - Established an Astro and Starlight introduction, Pagefind search and print styles.

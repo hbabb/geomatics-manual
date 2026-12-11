@@ -32,6 +32,8 @@ const { rows, mode = "standard" } = Astro.props;
           </th>
           <td>
             {baseline?.code ? <code>{baseline.code}</code> : "Unassigned"}
+            {baseline?.reconciliation === "provisionally-adopted" &&
+              " (provisional)"}
           </td>
           {mode === "legacy" && (
             <td>{baseline?.legacyCodes.join(", ") || "—"}</td>

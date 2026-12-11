@@ -182,3 +182,25 @@ export async function loadFeatureLibrary() {
 export type LibraryRow = Awaited<
   ReturnType<typeof loadFeatureLibrary>
 >["rows"][number];
+
+export function codesForFeature({ baseline, scdot }: LibraryRow) {
+  const codes = new Map<string, string>();
+  if (baseline?.code) {
+    codes.set(
+      baseline.code,
+      baseline.reconciliation === "provisionally-adopted"
+        ? "Provisional"
+        : "Baseline",
+    );
+  }
+  for (const alias of baseline?.aliases ?? []) {
+    if (!codes.has(alias)) codes.set(alias, "Baseline alias");
+  }
+  for (const { code } of baseline?.sourceCodes ?? []) {
+    if (!codes.has(code)) codes.set(code, "Recorded only");
+  }
+  if (scdot?.code && !codes.has(scdot.code)) {
+    codes.set(scdot.code, "Recorded only");
+  }
+  return [...codes].map(([code, use]) => ({ code, use }));
+}

@@ -55,3 +55,18 @@ Use the [numbered subsection locator](subsection-locator.md) for physical and pr
 The UAS accuracy reporting page clarifies the metadata selection criteria using §7.12, notes 4–5, of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=9) (PDF page 9, printed page A9). The metadata requirements remain unverified under [REV-025](review-register.md#rev-025), even when the project confirms that the 2014 edition applies.
 
 The UAS control page distinguishes independent checkpoints from aerial triangulation control using §§7.8–7.9 of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=8). The static network page distinguishes the baseline observation minimum from static-only submission requirements in the [NGS OPUS Projects user guide, §2](https://geodesy.noaa.gov/OPUS-Projects/user_guide/section2.html).
+
+## Field code and linework citations
+
+| Manual material | Original section | PDF pages | Printed page locator |
+| --- | --- | --- | --- |
+| Point descriptions, symbol-first rules, 64-character limit and asterisk escape | CEC field coding memorandum revised March 10, 2023 | 126 | Memorandum first page |
+| Figure identifiers 1–9 and line and curve commands | CEC field coding memorandum and exhibits 1 and 3 | 127, 129, 131 | Memorandum 2 and exhibit numbers 1 and 3 |
+| Multiple codes and the hyphen separator | CEC exhibits 2 and 6 | 130, 134 | Exhibit numbers 2 and 6 |
+| Circle radius and observation sequence | CEC exhibit 4 | 132 | Exhibit number 4 |
+| Rectangle plane, appended width and closing a figure | CEC field coding memorandum and exhibit 5 | 127–128, 133 | Memorandum 2–3 and exhibit number 5 |
+| Extend, signed turn distances and combined commands | CEC field coding memorandum and exhibit 7 | 128, 135 | Memorandum 3 and exhibit number 7 |
+| Found rebar note and escape example | CEC exhibit 8 | 136 | Exhibit number 8 |
+| Horizontal and vertical offsets and offset termination | CEC field coding memorandum and exhibit 9 | 127, 137 | Memorandum 2 and exhibit number 9 |
+| Section-work codes and specialized restoration codes | CEC alphabetical and description-sorted feature tables | 114, 116 | Unnumbered code sheets |
+| Ignore-point entry | SCDOT §5.06 | 107, 148 | 107, 148 |
