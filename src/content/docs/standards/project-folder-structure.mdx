@@ -1,0 +1,94 @@
+---
+title: Project folder structure
+description: Survey project folders for source files, fieldwork, calculations, records and review.
+sidebar:
+  order: 1
+---
+
+import { FileTree } from "@astrojs/starlight/components";
+
+## Survey folders
+
+<FileTree>
+
+- ByOthers/
+- ControlAndDatum
+  - Control/
+- `Daily Logs/`
+- DataShortcuts/
+- Dwg
+  - Database/
+  - XRef/
+- Documents/
+- ExternalData/
+- FieldWork
+  - Download-Pre-Processed/
+  - FieldNotes/
+  - StakedAs/
+  - Upload/
+- Outbox/
+- Photos/
+- Record/
+- Reference/
+- Research
+  - OneCall/
+- SurveyCalculations
+  - Boundary/
+  - Post-Processed-Data/
+  - Reports/
+- Void/
+
+</FileTree>
+
+| Folder               | Contents and filing practice                                                                                                                                                                                                                                                        |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ByOthers`           | Files obtained from outside parties for use in survey drawings. Place submissions in dated folders before copying files to their applicable drawing or reference locations. Include relevant correspondence where appropriate.                                                      |
+| `ControlAndDatum`    | Project datum report and control information. The `Control` subfolder contains control forms, location maps and current control files.                                                                                                                                              |
+| `Daily Logs`         | Daily survey logs downloaded each day.                                                                                                                                                                                                                                              |
+| `DataShortcuts`      | Civil 3D data shortcut XML files, such as surfaces shared with the civil group. This folder is reserved for data shortcuts.                                                                                                                                                         |
+| `Documents`          | Legal descriptions, notes and certificates.                                                                                                                                                                                                                                         |
+| `Dwg`                | Drawings and related files, including images. Use `Database` for Civil 3D survey databases and `XRef` for reference drawings, images and PDF files. Create additional subfolders as needed for reference types. See [drawing and file naming](/standards/file-and-drawing-naming/). |
+| `ExternalData`       | Links and shortcuts to externally stored data, with chain-of-custody reports for data that cannot be linked. Store remote-sensing raw data externally. Store post-processed data externally except files referenced regularly for design.                                           |
+| `FieldWork`          | Field notes, staked-as and traverse reports, and site maps. Use `Download-Pre-Processed` for raw data and CSV exports, `FieldNotes` for scans, `StakedAs` for collector reports and `Upload` for files issued to field crews.                                                       |
+| `Outbox`             | Electronic files transmitted outside the organization, except externally stored files. Use a date-name subfolder. The source cites an internal transmittal policy for additional requirements.                                                                                      |
+| `Photos`             | Site photographs, in dated subfolders, unless the client prohibits photographs.                                                                                                                                                                                                     |
+| `Record`             | PDF record copies of submitted drawings in dated subfolders, with the applicable review record.                                                                                                                                                                                     |
+| `Reference`          | Reference material, such as title commitments, survey requests and maps.                                                                                                                                                                                                            |
+| `Research`           | Courthouse and utility research. Use `OneCall` for requests to the service and received utility information.                                                                                                                                                                        |
+| `SurveyCalculations` | Calculation files and reports. Use `Boundary` for boundary reasoning and markups, `Post-Processed-Data` for processed or adjusted CSV files, and `Reports` for closure, adjustment and translation PDF reports. Record the review in the report comments.                           |
+| `Void`               | Revised and miscellaneous material held for deletion at the end of the project.                                                                                                                                                                                                     |
+
+Name dated folders in `YYYYMMDD` format. Add a brief descriptive suffix when needed.
+
+## Main project directories
+
+<FileTree>
+
+- Communications/
+- `Contracts & POs/`
+- `Cost Estimates/`
+- `Draft Documents/`
+- `Final Documents/`
+- Invoices/
+- `Project Management`
+  - Safety/
+- Review/
+
+</FileTree>
+
+| Folder                      | Contents and filing practice                                                                                |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `Communications`            | Incoming and outgoing communications in dated subfolders. Include the recipient where applicable.           |
+| `Contracts & POs`           | Purchases, contracts and master service agreements.                                                         |
+| `Cost Estimates`            | Information used to estimate the scope of survey work.                                                      |
+| `Draft Documents`           | Draft letters, proposals and similar material held until closeout.                                          |
+| `Final Documents`           | Final letters and proposals. The source restricts write access to administrative staff.                     |
+| `Invoices`                  | Draft and final invoices filed by accounting.                                                               |
+| `Project Management/Safety` | Draft and signed final safety forms, including signed daily tailgate forms.                                 |
+| `Review`                    | Internal review PDF or DWF files in date-name subfolders. Centralize review files for all disciplines here. |
+
+The cited internal policies, access and closeout responsibilities, and chain-of-custody and datum templates need organizational review. See REV-002 and REV-007 in the [technical review register](/team-review/review-register/).
+
+## Source
+
+CEC Survey Manual, §1, PDF pages 6–8 (printed pages 1–3).

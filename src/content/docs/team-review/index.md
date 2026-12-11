@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Use the [technical review register](/team-review/review-register/) to find open issues, source page references and the requested review action.
+Use the [technical review register](/team-review/review-register/) to find open issues, source page references and the requested review action. Open [feature code discrepancies](/team-review/feature-code-discrepancies/) to compare geometry and DTM conflicts and see candidate pairs.
 
 ## Current review priorities
 
@@ -16,6 +16,6 @@ Use the [technical review register](/team-review/review-register/) to find open 
 
 ## Submit a review finding
 
-Include the issue ID or its direct link, document edition, section, physical PDF page, observed discrepancy and proposed disposition in the review PR. Use the team's approved private workspace to share detailed source excerpts, worksheets and project examples. If the worksheets are unavailable, use the source locations in the register to recreate the comparison.
+Send the review lead the issue link, document edition, section, physical PDF page, observed discrepancy and proposed disposition. Use the issue links and the comparison tables when discussing a finding with the team. Check each proposed disposition against its cited source pages.
 
 Record the reviewer-approved disposition in the register before changing a procedure, code assignment or numerical requirement.

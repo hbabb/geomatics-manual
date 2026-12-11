@@ -1,6 +1,6 @@
 # Asset register
 
-These group records locate material for individual asset review. Filenames, attribution notices, edits and technical approvals must be recorded on individual entries before an image is added. Reuse authorization is pending for every group.
+These group records locate material for individual asset review. Filenames, attribution notices, edits and technical approvals must be recorded on individual entries before an image is added. The individual entries below identify approved extracts in the draft app. Other source assets remain pending individual review.
 
 | Group | Source and PDF pages | Material | Candidate destination |
 | --- | --- | --- | --- |
@@ -51,3 +51,24 @@ Each row identifies a page or group of related pages with material to verify at 
 | CEC-A18 | 138–139 | Civil 3D user settings screenshots | Authorized rasters with internal paths and settings reviewed |
 
 The [SCDOT numbered figure locator](scdot-figure-locator.md) identifies an additional 115 numbered captions by physical page. SCDOT diagrams and annotated photographs in §5.06 also appear without figure numbers. They must be accounted for by page and feature before migration.
+
+## Control draft assets in the app
+
+| ID | Filename | Destination | Source | Treatment and review |
+| --- | --- | --- | --- | --- |
+| CEC-A04-01 | `traverse-closure-source.jpg` | Traverse calculations | CEC §4.9, PDF 25, object 213 | Original embedded JPEG extracted without resizing or drawing changes. Credit Civil & Environmental Consultants, Inc. Published in the draft app under the owner’s authorization. Technical review pending. |
+| CEC-A06-01 | `peg-test-source.jpg` | Peg testing | CEC §4.13, PDF 32, object 250 | Original embedded JPEG extracted without resizing or drawing changes. Credit Civil & Environmental Consultants, Inc. Published in the draft app under the owner’s authorization. Technical review pending. |
+
+## Chapters 5–7 draft assets in the app
+
+These assets are original embedded images credited to Civil & Environmental Consultants, Inc. They were extracted without altering observations or labels. Technical review remains pending.
+
+| Identifier | Filename | Page | PDF object | Draft page |
+| --- | --- | --- | --- | --- |
+| CEC-A08-01 | `uas-prefabricated-target-source.jpg` | 36 | 268 | Ground targets and checkpoints |
+| CEC-A09-01 | `gps-primary-building-corner-source.png` | 43 | 296 | GPS offsets and building corners |
+| CEC-A09-02 | `gps-secondary-building-corner-two-offsets-source.png` | 44 | 300 | GPS offsets and building corners |
+| CEC-A09-03 | `gps-secondary-building-corner-inline-source.png` | 44 | 301 | GPS offsets and building corners |
+| CEC-A09-04 | `gps-offset-around-canopy-source.png` | 45 | 305 | GPS offsets and building corners |
+
+The remaining chapter 5 site imagery and the accuracy report excerpt require identification and third-party attribution review. The chapter 6 equipment procedures have no embedded technical illustrations apart from the manual header.

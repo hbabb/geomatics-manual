@@ -58,6 +58,7 @@ export default defineConfig({
           label: "Team Review",
           items: [
             { slug: "team-review" },
+            { slug: "team-review/feature-code-discrepancies" },
             {
               label: "Technical review register",
               link: "/team-review/review-register/",

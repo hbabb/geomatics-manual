@@ -1,6 +1,6 @@
 # Proposed source mapping
 
-Paths are proposed Starlight documentation groups. All content destinations are pending. Source-derived content remains restricted pending authorization.
+Paths are proposed Starlight documentation groups. The subject-level map records the proposed scope. The draft page map below records the pages currently available in the app.
 
 | Source | Sections and physical pages | Proposed destination |
 | --- | --- | --- |
@@ -27,3 +27,27 @@ Paths are proposed Starlight documentation groups. All content destinations are 
 Expand each range into subsection, table, illustration and form records as page-level verification proceeds. Record shared-page boundaries where a page contains the end of one section and the start of another.
 
 Use the [numbered subsection locator](subsection-locator.md) for physical and printed heading starts within these ranges. Use the [asset register](asset-register.md) and [SCDOT figure locator](scdot-figure-locator.md) when attaching individual source references to migrated content.
+
+## Published draft pages
+
+| Source | PDF pages | Printed pages | Draft destination | Status |
+| --- | --- | --- | --- | --- |
+| CEC §1 | 6–8 | 1–3 | `standards/project-folder-structure.mdx` | Published draft, organizational review open |
+| CEC §§2.1–2.7 | 9–10 | 4–5 | `standards/file-and-drawing-naming.md` | Published draft, source point ranges conflict |
+| CEC §§3.1–3.2 | 11–12 | 6–7 | `procedures/general-field-procedures.md` | Published draft, organizational and safety review open |
+| CEC §3.3 | 12 | 7 | `office/field-documentation-and-downloads.md` | Published draft, internal application review open |
+| CEC §4.1 | 13 | 8 | `control/general-control-requirements.md` | Published draft, threshold overlap and units require review |
+| CEC §4.2 | 14–15 | 9–10 | `control/gps-control-planning.md` | Published draft, historical datum and observation guidance require review |
+| CEC §§4.3–4.4 | 15–17 | 10–12 | `control/post-processed-and-published-control.md` | Published draft, diagram and processing references need review |
+| CEC §§4.5–4.7 | 17–19 | 12–14 | `control/rtk-and-network-control.md` | Published draft, observation requirements retained for review |
+| CEC §4.8 | 19–24 | 14–19 | `control/conventional-traverse.md` | Published draft, notes and report assets pending |
+| CEC §§4.9–4.10 | 24–26 | 19–21 | `control/traverse-calculations.md` | Published draft, source sketch included and notation issue open |
+| CEC §4.11 | 27–31 | 22–26 | `control/differential-leveling.md` | Published draft, scanned notes pending |
+| CEC §§4.12–4.13 | 32 | 27 | `control/peg-testing.md` | Published draft, embedded sketch included |
+| CEC §§5.1–5.3 | 33–35 | 28–30 | `remote-sensing/uas-survey-control.md` | Published draft, accuracy citation review open |
+| CEC §§5.3, 5.5–5.6 | 33–39 | 28–34 | `remote-sensing/ground-targets-and-checkpoints.md` | Published draft, original target photo included, site imagery pending |
+| CEC §5.4 | 36 | 31 | `remote-sensing/uas-accuracy-reporting.md` | Published draft, historical reporting reference |
+| CEC §6.1 | 40 | 35 | `equipment/total-station-field-procedures.md` | Published draft, prism and loop exception review open |
+| CEC §§6.2–6.3 | 40–41 | 35–36 | `equipment/instrument-calibration.md` | Published draft, equipment and organizational review open |
+| CEC §§7.1–7.2 | 42–46 | 37–41 | `equipment/gps-field-observations.md` | Published draft, confidence and equipment review open |
+| CEC §7.1 items 4–6 | 43–45 | 38–40 | `equipment/gps-offsets.md` | Published draft, four original source diagrams included |
