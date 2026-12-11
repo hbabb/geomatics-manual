@@ -16,7 +16,7 @@ For boundary monuments and survey control, the source requires at least two obse
 ## Equipment and project checks
 
 - For tilt-compensating equipment, calibrate at least weekly using the manufacturer’s procedure. At least daily, compare observations on the same point with a plumb rod and a tilted rod, then record the check.
-- The general control procedure specifies a fixed-height GPS tripod. The [published-control procedure](/control/post-processed-and-published-control/#published-control) also lists a bipod for the on-site primary point. Confirm the required setup with the survey project manager before observing that point. Check tripod height and plumb and check rover rod height and plumb at least weekly.
+- Use a fixed-height GPS tripod for control observations. The [published-control procedure](/control/post-processed-and-published-control/#published-control) also lists a bipod for the on-site primary point. Confirm the required setup with the survey project manager before observing that point. Check tripod height and plumb and check rover rod height and plumb at least weekly.
 - Confirm the receiver’s antenna offset and measurement reference point.
 - Verify the project coordinate system before observing points. If the wrong system was used, record the discrepancy and start a new job in the correct system before continuing.
 - Observe a known point as a check at the beginning and end of each workday.
