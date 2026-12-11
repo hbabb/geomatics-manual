@@ -18,3 +18,5 @@ References use physical PDF pages. These findings guide selection and technical 
 | Surface and DTM | §9, PDF 53–66 | §§4.08, 5.05 and 5.07, PDF 72–74, 105 and 154–155 | Record SCDOT DTM guidance with its source. Compare feature geometry and DTM treatment independently. |
 | Office, QA/QC and deliverables | §§10.2 and 12–13, PDF 67–68 and 85–89, and review forms, PDF 91–92 | §§2.10–2.11, 3.08–3.09 and 4.16–4.17, PDF 25–27, 38–40 and 99–100 | Compare independent checks and report contents. Keep SCDOT file and acceptance requirements tied to agency workflows. |
 | Forms and checklists | Attachment A, PDF 90–112 | Appendices A, B, D, F and I, PDF 156–158, 163, 165 and 188–191 | Inventory original fields and approval steps before adaptation. Supplementary forms require a scope and reuse decision. |
+
+SCDOT §5.01, PDF page 101, describes Section 5 as guidance for department crews and informational material for consultants, with consultant contract requirements governed separately. The review register tracks this applicability detail for any future supplementary pages.
