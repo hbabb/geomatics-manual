@@ -490,7 +490,7 @@ features:
     geometry: line
     dtm:
       classification: conditional
-      note: "conditional DTM omitted: detail No (unless pad is flush with existing grade).; summary DTM."
+      note: "The §5.06 detail says No unless the pad is flush with existing grade. The §5.07 suggested DTM table lists inclusion without this condition."
     sources:
       - document: scdot
         section: §5.06 individual detail
@@ -503,7 +503,7 @@ features:
         pdfPages: "154"
     review:
       issue: REV-020
-      note: "conditional DTM omitted: detail No (unless pad is flush with existing grade).; summary DTM."
+      note: "The §5.06 detail says No unless the pad is flush with existing grade. The §5.07 suggested DTM table lists inclusion without this condition."
   creek-left:
     code: CRL
     status: requires-review
@@ -2018,7 +2018,7 @@ features:
     geometry: line
     dtm:
       classification: requires-review
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
     sources:
       - document: scdot
         section: §5.06 individual detail
@@ -2031,7 +2031,7 @@ features:
         pdfPages: "154"
     review:
       issue: REV-020
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
   median-concrete:
     code: MDC
     status: requires-review
@@ -2112,7 +2112,7 @@ features:
     geometry: line
     dtm:
       classification: requires-review
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
     sources:
       - document: scdot
         section: §5.06 individual detail
@@ -2125,7 +2125,7 @@ features:
         pdfPages: "154"
     review:
       issue: REV-020
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
   misc-point-note-req:
     code: MSP
     status: requires-review
@@ -2146,7 +2146,7 @@ features:
     geometry: point
     dtm:
       classification: requires-review
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
     sources:
       - document: scdot
         section: §5.06 individual detail
@@ -2159,7 +2159,7 @@ features:
         pdfPages: "154"
     review:
       issue: REV-020
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
   miscellaneous-curb-left:
     code: MCL
     status: requires-review
@@ -2189,7 +2189,7 @@ features:
         pdfPages: "106"
     review:
       issue: REV-019
-      note: "geometry field wording: detail Line; summary Line."
+      note: "The §5.06 detail says Point = No and Line = Line. The §5.06 summary classifies the feature as Line."
   miscellaneous-curb-right:
     code: MCR
     status: requires-review
@@ -2219,7 +2219,7 @@ features:
         pdfPages: "106"
     review:
       issue: REV-019
-      note: "geometry field wording: detail Line; summary Line."
+      note: "The §5.06 detail says Point = No and Line = Line. The §5.06 summary classifies the feature as Line."
   observed-date-water:
     code: ODW
     status: requires-review
@@ -3170,7 +3170,7 @@ features:
     geometry: point
     dtm:
       classification: requires-review
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
     sources:
       - document: scdot
         section: §5.06 individual detail
@@ -3183,7 +3183,7 @@ features:
         pdfPages: "154"
     review:
       issue: REV-020
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
   sanitary-manhole:
     code: MHS
     status: draft
@@ -3759,7 +3759,7 @@ features:
     geometry: line
     dtm:
       classification: requires-review
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
     sources:
       - document: scdot
         section: §5.06 individual detail
@@ -3772,7 +3772,7 @@ features:
         pdfPages: "155"
     review:
       issue: REV-020
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
   telegraph-pole:
     code: TG
     status: requires-review
@@ -4654,7 +4654,7 @@ features:
     geometry: line
     dtm:
       classification: requires-review
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
     sources:
       - document: scdot
         section: §5.06 individual detail
@@ -4667,7 +4667,7 @@ features:
         pdfPages: "155"
     review:
       issue: REV-020
-      note: "DTM discrepancy: detail No; summary DTM."
+      note: "The §5.06 detail excludes this feature. The §5.07 suggested DTM table lists it for inclusion."
   water-high-mark:
     code: WH
     status: requires-review

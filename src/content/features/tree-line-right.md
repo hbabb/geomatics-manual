@@ -1,6 +1,6 @@
 ---
 title: Tree Line Right
-category: communications-utilities
+category: vegetation-and-landscaping
 geometry: line
 description: Tree Line Right
 status: requires-review

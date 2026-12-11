@@ -1,6 +1,6 @@
 ---
 title: Tree Line Left
-category: communications-utilities
+category: vegetation-and-landscaping
 geometry: line
 description: Tree Line Left
 status: requires-review

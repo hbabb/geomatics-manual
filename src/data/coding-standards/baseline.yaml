@@ -107,7 +107,7 @@ commands:
     code: R
     title: Rectangle
     syntax: <figure> R or <figure> R<width>
-    behavior: Use R on the third corner to compute the fourth. Its elevation is computed from the plane of the observed corners. Alternatively observe the endpoints of one side and append the width directly after R on the second observation.
+    behavior: Use R on the third corner to compute the fourth. Its elevation is computed from the plane of the observed corners. Alternatively observe the endpoints of one side and append the width directly after R on the second observation. In the example, R4 specifies a 4-foot width.
     examples:
       - |-
         BC1 B
@@ -127,7 +127,7 @@ commands:
     code: O
     title: Circle
     syntax: <figure> O<radius> or <figure> O
-    behavior: For one point, observe the center and append the radius to O. For two points, observe the center with O and the circumference with E on consecutive observations. For three points, use O at the first circumference point and use the same figure at the other two. The three observations need not be consecutive.
+    behavior: For one point, observe the center and append the radius to O. For two points, observe the center with O and the circumference with E on consecutive observations. For three points, use O at the first circumference point and use the same figure at the other two. The three observations need not be consecutive. In the single-observation example, O5 specifies a 5-foot radius.
     examples:
       - EC1 O5
       - |-
@@ -148,7 +148,7 @@ commands:
     code: X
     title: Extend line
     syntax: <figure> X<distance>
-    behavior: Append the distance directly to X. Extend past the coded point in the direction of the last two figure points. Compute the added elevation from their slope.
+    behavior: Append the distance directly to X. Extend past the coded point in the direction of the last two figure points. Compute the added elevation from their slope. The example extends the line by 6.5 feet.
     examples:
       - |-
         BD1 B
@@ -183,7 +183,7 @@ commands:
     code: H
     title: Horizontal offset
     syntax: <figure> H<signed distance>
-    behavior: Create a parallel figure to the right for positive distance or to the left for negative distance. Apply at the specified observation. H and V can be used together.
+    behavior: Create a parallel figure to the right for positive distance or to the left for negative distance. Apply at the specified observation. The examples offset the figure by 1 foot. H and V can be used together.
     examples:
       - |-
         GU1 B H1
