@@ -29,7 +29,7 @@ Keep both the individual and summary evidence. A DTM mark describes the applicab
 
 Of the 280 main CEC code strings and the 170 SCDOT summary strings, 36 are identical. The first-pass comparison yielded 19 different meanings, eight likely equivalents and nine cases requiring focused review of scope, geometry, measurement location or a repeated code. The likely equivalents remain candidates. A separate local shortlist records 32 candidate pairs with different code strings, including cases that should remain distinct. This shortlist does not cover all possible equivalents.
 
-On this checkout, the detailed occurrence tables, shared-code dispositions and SCDOT discrepancy rows are in the ignored `docs/local/feature-source-inventory/` directory. The source values stay outside the public repository and published builds. Other checkouts can locate the same material using the physical PDF references above.
+The detailed occurrence tables, candidate pairs, shared-code dispositions and SCDOT discrepancy rows are local working files under `docs/local/feature-source-inventory/`. They are excluded from Git and site builds. Anyone with access to the originating checkout can read them there. Other reviewers can request a copy from the inventory maintainer through the team's approved private workspace. If the worksheets are unavailable, recreate the comparison from the cited physical PDF pages and record the resulting dispositions for peer review.
 
 ## Reconciliation order
 
