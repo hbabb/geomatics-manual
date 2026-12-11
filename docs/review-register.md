@@ -1,0 +1,19 @@
+# Technical review register
+
+All entries are open. Destinations are proposed. No resolutions have been approved.
+
+| ID | Subject | Source and PDF pages | Category | Destination | Review action |
+| --- | --- | --- | --- | --- | --- |
+| REV-001 | Content and asset reuse | Both manuals and supplements | Source authorization | All source-derived pages | Record permissions for adaptation, repository visibility, reviewer access and asset reuse. |
+| REV-002 | Attachment differences | CEC contents 4–5 and supplied attachments 90–141 | Missing source material | Forms and references | Confirm unlocated items and whether the monument sheet substitutes for A06. |
+| REV-003 | Point numbering | CEC §§2.4 and 4, 9 and 13–32 | Technical inconsistency | Standards and control | Compare ranges and applicability before editing. |
+| REV-004 | Topographic limits | CEC §9.13 and Attachment A, 59 and 103–107 | Technical inconsistency | Survey procedures and quality | Verify overlap requirements and which circumstances each covers. |
+| REV-005 | Accuracy references and equipment | CEC §§5–7, 9.4, 13.3 and B06, 33–46, 54–56, 88–89 and 118–125 | Outdated reference and equipment review | Remote sensing and equipment | Verify editions and distinguish historical specifications from modernization proposals. |
+| REV-006 | Datums and foot definitions | CEC §4, 13–32; SCDOT §4.05.08, 57–58 | Regulatory review | Survey control | Track historical and agency-specific datum and unit requirements by source. |
+| REV-007 | Internal dependencies | CEC §§1–3, 12 and B06, 6–12, 85–86 and 118–125 | Organization-specific procedure | Standards, office and equipment | Identify policy, path, approval and role dependencies before neutralizing wording. |
+| REV-008 | Civil 3D compatibility | CEC guides, 138–141 | Software workflow review | Software workflows | Preserve original versions and verify paths, settings and screenshots. |
+| REV-009 | Coding exceptions and example inconsistencies | CEC code tables, memo and exhibits, 114–116 and 126–137 | Feature code exception | Coding standard and field collection | Verify aliases, point and line exceptions, numbering bounds and command sequences. |
+| REV-010 | Physical equivalence, geometry, DTM and collisions | CEC 114–116; SCDOT §§5.06–5.07, 106–155 | Ambiguous feature match | Feature reconciliation | Review each feature across descriptions, diagrams and DTM guidance. Open distinct records for individual conflicts. |
+| REV-011 | Control and accuracy differences | CEC §§4–7, 13–46; SCDOT §§2–4, 12–100 | Agency-specific requirement | Control and remote sensing | Compare scope, techniques and accuracy statistics before proposing supplemental guidance. |
+| REV-012 | Safety and project-specific instructions | CEC §§10–11, 67–84; SCDOT §1, 11 | Regulatory review | Survey procedures | Obtain current professional review and screen examples for identifying information. |
+| REV-013 | Illustration accuracy | CEC exhibits 129–137; SCDOT §5.06, 108–152 | Illustration review | Illustrated field collection | Verify observation positions, linework, dimensions and figure labels visually before reuse. |
