@@ -1,0 +1,61 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import FeatureTable from "../../../components/FeatureTable.astro";
+import {
+  groupsForIndex,
+  indexLinks,
+  indexRoot,
+} from "../../../lib/feature-indexes";
+import { loadFeatureLibrary } from "../../../lib/feature-library";
+
+export async function getStaticPaths() {
+  const { rows } = await loadFeatureLibrary();
+  return indexLinks.map((index, position) => ({
+    params: { view: index.id },
+    props: {
+      index,
+      groups: groupsForIndex(index.id, rows),
+      previous: indexLinks[position - 1],
+      next: indexLinks[position + 1],
+    },
+  }));
+}
+
+const { index, groups, previous, next } = Astro.props;
+const mode = {
+  "legacy-codes": "legacy",
+  descriptions: "description",
+  crosswalk: "crosswalk",
+} as const;
+const tableMode =
+  index.id in mode ? mode[index.id as keyof typeof mode] : "standard";
+---
+
+<StarlightPage
+  frontmatter={{
+    title: index.title,
+    description: `Generated technical index for ${index.title.toLowerCase()}.`,
+    prev: {
+      link: previous?.href ?? indexRoot,
+      label: previous?.title ?? "Feature indexes",
+    },
+    next: next ? { link: next.href, label: next.title } : false,
+  }}
+  headings={groups
+    .filter(({ title }) => title)
+    .map(({ title, slug }) => ({ depth: 2, slug, text: title }))}
+>
+  {["dtm", "non-dtm", "conditional-dtm"].includes(index.id) && (
+    <p>DTM classification applies within the named coding standard.</p>
+  )}
+  {groups.length ? (
+    groups.map(({ title, slug, rows }) => (
+      <>
+        {title && <h2 id={slug}>{title}</h2>}
+        <FeatureTable rows={rows} mode={tableMode} />
+      </>
+    ))
+  ) : (
+    <p>No records are available for this index.</p>
+  )}
+</StarlightPage>

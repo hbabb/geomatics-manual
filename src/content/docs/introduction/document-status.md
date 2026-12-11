@@ -7,7 +7,7 @@ sidebar:
 
 ## Baseline draft
 
-Version 0.1.0 establishes the provisional baseline for peer review. The current site contains the introduction. Technical reference pages depend on source verification and authorization.
+Version 0.1.0 establishes the provisional baseline for peer review. The current site contains the introduction and feature library structure. Technical reference pages depend on source verification and authorization.
 
 ## Technical review
 

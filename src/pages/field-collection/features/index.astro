@@ -1,0 +1,31 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import FeatureTable from "../../../components/FeatureTable.astro";
+import { loadFeatureLibrary } from "../../../lib/feature-library";
+
+const { rows } = await loadFeatureLibrary();
+---
+
+<StarlightPage
+  frontmatter={{
+    title: "Illustrated feature library",
+    description:
+      "Browse physical features by name and view source-supported field collection guidance.",
+  }}
+>
+  <p>
+    Open a feature to see its physical definition, available illustrations and
+    coding references.
+  </p>
+  <p>
+    <a href="/reference/feature-indexes/">Browse the feature indexes</a>
+  </p>
+  {rows.length ? (
+    <FeatureTable rows={rows} />
+  ) : (
+    <p>
+      Feature definitions are pending source verification and reuse
+      authorization.
+    </p>
+  )}
+</StarlightPage>

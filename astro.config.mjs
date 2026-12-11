@@ -14,6 +14,25 @@ export default defineConfig({
           label: "Introduction",
           items: [{ autogenerate: { directory: "introduction" } }],
         },
+        {
+          label: "Field Data Collection",
+          items: [
+            {
+              label: "Illustrated feature library",
+              link: "/field-collection/features/",
+            },
+          ],
+        },
+        {
+          label: "Technical Reference",
+          items: [
+            { label: "Feature indexes", link: "/reference/feature-indexes/" },
+            {
+              label: "Linework control commands",
+              link: "/reference/linework-commands/",
+            },
+          ],
+        },
       ],
     }),
   ],
