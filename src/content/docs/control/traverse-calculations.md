@@ -35,7 +35,7 @@ The text also gives a separate example of eight arcseconds of angular closure ac
 | Sum               | 165° 42′ 38″ |
 | Average           | 82° 51′ 19″  |
 
-The doubling procedure in §4.9 cites §4.10, which presents the European calculation. See [REV-024](/team-review/review-register/#rev-024) for that reference mismatch.
+The doubling procedure in §4.9 cites §4.10, which presents the European calculation. See [REV-024](/team-review/review-register/#rev-024) for that reference mismatch. The worked example leaves readings that straddle 0° unspecified. See [REV-029](/team-review/review-register/#rev-029) before applying the averaging step in that case.
 
 ## Source
 
