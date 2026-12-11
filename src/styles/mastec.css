@@ -1,0 +1,134 @@
+/* Palette and typography from the supplied Project Atlas design system. */
+:root:not([data-manual-theme="nord"]) {
+  --atlas-blue: #0057b8;
+  --atlas-navy: #072037;
+  --atlas-gray-dark: #58595b;
+  --atlas-gray-mid: #a7a9ac;
+  --atlas-border: #d1d3d4;
+  --atlas-background: #eaeaea;
+  --atlas-white: #fff;
+  --atlas-turquoise: #00d6d6;
+  --atlas-citron: #d0df00;
+  --atlas-orange: #ff5b24;
+  --atlas-rust: #b2491b;
+  --atlas-cream: #f5efe6;
+
+  --sl-font: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --sl-font-mono: Consolas, "Courier New", monospace;
+  --sl-text-h1: 2rem;
+  --sl-text-h2: 1.5rem;
+  --sl-text-h3: 1.125rem;
+  --sl-color-bg-nav: var(--atlas-navy);
+  --sl-color-hairline: var(--atlas-border);
+  --sl-color-hairline-shade: var(--atlas-border);
+  --sl-color-hairline-light: var(--atlas-gray-mid);
+
+  --sl-color-white: var(--atlas-white);
+  --sl-color-black: var(--atlas-navy);
+  --sl-color-gray-1: var(--atlas-white);
+  --sl-color-gray-2: var(--atlas-background);
+  --sl-color-gray-3: var(--atlas-border);
+  --sl-color-gray-4: var(--atlas-gray-mid);
+  --sl-color-gray-5: var(--atlas-gray-dark);
+  --sl-color-gray-6: var(--atlas-navy);
+  --sl-color-gray-7: var(--atlas-navy);
+  --sl-color-bg: var(--atlas-navy);
+  --sl-color-bg-sidebar: var(--atlas-navy);
+  --sl-color-bg-inline-code: var(--atlas-gray-dark);
+  --sl-color-text: var(--atlas-background);
+  --sl-color-accent-low: var(--atlas-navy);
+  --sl-color-accent: var(--atlas-blue);
+  --sl-color-accent-high: var(--atlas-turquoise);
+  --sl-color-text-accent: var(--atlas-turquoise);
+  --sl-color-text-invert: var(--atlas-navy);
+  --sl-color-bg-accent: var(--atlas-turquoise);
+}
+
+:root[data-theme="light"]:not([data-manual-theme="nord"]) {
+  --sl-color-white: var(--atlas-navy);
+  --sl-color-black: var(--atlas-white);
+  --sl-color-gray-1: var(--atlas-navy);
+  --sl-color-gray-2: var(--atlas-navy);
+  --sl-color-gray-3: var(--atlas-gray-dark);
+  --sl-color-gray-4: var(--atlas-gray-dark);
+  --sl-color-gray-5: var(--atlas-border);
+  --sl-color-gray-6: var(--atlas-background);
+  --sl-color-gray-7: var(--atlas-white);
+  --sl-color-bg: var(--atlas-background);
+  --sl-color-bg-sidebar: var(--atlas-white);
+  --sl-color-bg-inline-code: var(--atlas-background);
+  --sl-color-text: var(--atlas-navy);
+  --sl-color-accent-low: var(--atlas-background);
+  --sl-color-accent-high: var(--atlas-blue);
+  --sl-color-text-accent: var(--atlas-blue);
+  --sl-color-text-invert: var(--atlas-white);
+  --sl-color-bg-accent: var(--atlas-blue);
+}
+
+:root:not([data-manual-theme="nord"]) header.header {
+  border-bottom: 2px solid var(--atlas-citron);
+}
+
+:root:not([data-manual-theme="nord"])
+  header.header
+  :is(.site-title, starlight-theme-select label, #manual-theme-picker) {
+  color: var(--atlas-white);
+}
+
+:root:not([data-manual-theme="nord"]) header.header #manual-theme-picker {
+  border-color: var(--atlas-gray-mid);
+  color-scheme: dark;
+}
+
+:root:not([data-manual-theme="nord"])
+  header.header
+  starlight-theme-select
+  option {
+  color: var(--atlas-white);
+}
+
+:root:not([data-manual-theme="nord"])
+  header.header
+  :is(a, button, select):focus-visible {
+  outline-color: var(--atlas-citron);
+}
+
+:root:not([data-manual-theme="nord"]) header.header button[data-open-modal] {
+  border-radius: 2px;
+}
+
+@media (max-width: 49.999rem) {
+  :root:not([data-manual-theme="nord"]) header.header button[data-open-modal] {
+    color: var(--atlas-white);
+  }
+}
+
+:root[data-theme="light"]:not([data-manual-theme="nord"]) .content-panel {
+  background-color: var(--atlas-white);
+}
+
+:root:not([data-manual-theme="nord"])
+  .sl-markdown-content
+  :is(.starlight-aside, pre) {
+  border-radius: 2px;
+}
+
+:root[data-theme="light"]:not([data-manual-theme="nord"]) .starlight-aside {
+  background-color: var(--atlas-cream);
+}
+
+:root:not([data-manual-theme="nord"]) .starlight-aside--caution {
+  --sl-color-asides-border: var(--atlas-orange);
+}
+
+:root:not([data-manual-theme="nord"]) .starlight-aside--danger {
+  --sl-color-asides-border: var(--atlas-rust);
+}
+
+@media print {
+  :root:not([data-manual-theme="nord"]) {
+    --sl-color-bg: var(--atlas-white);
+    --sl-color-text: var(--atlas-navy);
+    --sl-color-white: var(--atlas-navy);
+  }
+}
