@@ -16,7 +16,7 @@ The source leaves the unit unstated for the rod readings and the 0.020 adjustmen
 3. Move the instrument to approximately 10 ft from A and center the bubble again.
 4. Read A and subtract the signed A − B difference established at the midpoint to compute the nominal reading at B. The example uses 6.32 − 0.71 = 5.61.
 5. Read B and compare the actual and nominal values. The example gives 5.64 actual and 5.61 nominal. The source requires a line-of-sight adjustment if the difference exceeds 0.020 (unit unstated in the source).
-6. The source directs the operator to use the supplied instrument tool to adjust the middle crosshair to the nominal reading and then repeat the test from the beginning. Review the instrument-specific service requirements before applying this step.
+6. If an adjustment is required under step 5, use the supplied instrument tool to adjust the middle crosshair to the nominal reading and repeat the test from the beginning. Review the instrument-specific service requirements before applying this step.
 7. Date and file the readings. The source names a crew chief's office timekeeper book, which requires organizational review under [REV-007](/team-review/review-register/#rev-007).
 
 ## Source

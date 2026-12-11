@@ -26,6 +26,8 @@ sidebar:
 3. Rotate the instrument 180° and compare the inner circle with the same mark.
 4. If the inner circle moves relative to the mark, send the tribrach for cleaning and adjustment.
 
+The source does not identify the plummet mounting. Confirm under [REV-027](/team-review/review-register/#rev-027) that rotating the instrument also rotates the plummet before relying on this test.
+
 ## Automatic levels
 
 Field personnel must understand and perform a peg test before operating an automatic level. [Peg test](/control/peg-testing/) weekly and before a long circuit. Send the instrument to the supplier for cleaning and calibration yearly.
