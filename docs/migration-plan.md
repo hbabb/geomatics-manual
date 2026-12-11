@@ -24,16 +24,19 @@ Review the public PR from tracked changes using `pnpm review:local`. Keep the lo
 `.git/info/exclude` controls Git's handling of untracked drafts. Prettier can still read those files, and Astro will build them when they are in the app's content directories. Run public checks in a temporary export of the Git index. This includes the committed and staged files selected for the PR, with local drafts and unstaged edits outside the export. Stage the intended public changes first.
 
 ```sh
-check_dir=$(mktemp -d)
-git checkout-index --all --prefix="$check_dir/"
 (
-  cd "$check_dir" &&
-    pnpm install --frozen-lockfile &&
-    pnpm check &&
-    pnpm lint &&
-    pnpm format:check &&
-    pnpm build &&
-    pnpm check:links
+  set -eu
+  check_dir=$(mktemp -d)
+  trap 'rm -rf -- "$check_dir"' EXIT
+  trap 'exit 1' HUP INT TERM
+  git checkout-index --all --prefix="$check_dir/"
+  cd "$check_dir"
+  pnpm install --frozen-lockfile
+  pnpm check
+  pnpm lint
+  pnpm format:check
+  pnpm build
+  pnpm check:links
 )
 ```
 
