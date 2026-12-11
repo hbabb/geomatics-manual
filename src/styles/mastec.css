@@ -82,6 +82,13 @@
 
 :root:not([data-manual-theme="nord"])
   header.header
+  starlight-theme-select
+  option {
+  color: var(--atlas-white);
+}
+
+:root:not([data-manual-theme="nord"])
+  header.header
   :is(a, button, select):focus-visible {
   outline-color: var(--atlas-citron);
 }
