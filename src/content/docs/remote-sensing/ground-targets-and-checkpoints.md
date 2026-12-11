@@ -19,9 +19,7 @@ Collect additional checkpoints with ground-based RTK GPS. Consider the same site
 | Painted target                | White plus, iron-cross or bow-tie shape. Select the pavement application carefully. The source gives 12 in square as a minimum pavement example. |
 | Temporary bag target          | White bags secured in a bow-tie or L shape where retrieval is unnecessary under the source procedure.                                            |
 
-![A square target with black top and bottom triangles and white side triangles converging at its center.](../../../assets/images/uas-prefabricated-target-source.jpg)
-
-_Original target example from the CEC Survey Manual, PDF page 36 (printed page 31)._
+The source target example on PDF page 36 is pending [attribution and illustration review](/team-review/review-register/#rev-032).
 
 ## Photo-identifiable locations
 

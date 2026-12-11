@@ -26,7 +26,7 @@ Keep the rod vertical using its bubble when available. The source describes slow
 
 ## Source elevation closure table
 
-Here (M) is the circuit length expressed in miles. Record these as source values, subject to [REV-005](/team-review/review-register/#rev-005).
+Here M is the circuit length in miles. The table does not identify the unit of the closure values. See [REV-031](/team-review/review-register/#rev-031) before using the table to evaluate a circuit.
 
 | Classification         | Closure value |
 | ---------------------- | ------------- |

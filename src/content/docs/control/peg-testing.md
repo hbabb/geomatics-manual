@@ -7,9 +7,9 @@ sidebar:
 
 The source calls for a peg test weekly and before a long leveling circuit for permanent control benchmarks.
 
-![Two peg-test instrument positions. The first setup is approximately halfway between rods A and B. The second setup is approximately ten feet from rod A, with the rods still approximately 300 feet apart.](../../../assets/images/peg-test-source.jpg)
+The source sketch on PDF page 32 is pending [illustration review](/team-review/review-register/#rev-032).
 
-_CEC Survey Manual, §4.13, PDF page 32 (printed page 27). Original embedded drawing, pending technical review._
+The source leaves the unit unstated for the rod readings and the 0.020 adjustment threshold. The setup distances are stated in feet.
 
 1. Set rods A and B approximately 300 ft apart. Set the instrument approximately halfway between them and center the bubble.
 2. Read both rods and compute the signed difference A − B. In the source example, A reads 4.35 and B reads 3.64, giving +0.71.

@@ -11,21 +11,23 @@ Use the tables to review the source evidence before adopting a baseline code, ge
 
 Compare the individual entry in §5.06 with the code summary or suggested DTM table. A mark in the summary table is agency guidance scoped to that source. See [REV-019](/team-review/review-register/#rev-019) and [REV-020](/team-review/review-register/#rev-020).
 
-| Code  | Issue                   | Individual entry                                        | Summary table   |
-| ----- | ----------------------- | ------------------------------------------------------- | --------------- |
-| `CL`  | DTM discrepancy         | No · PDF 113                                            | DTM · PDF 154   |
-| `CPD` | conditional DTM omitted | No (unless pad is flush with existing grade). · PDF 115 | DTM · PDF 154   |
-| `MAR` | DTM discrepancy         | No · PDF 127                                            | DTM · PDF 154   |
-| `MBX` | geometry                | line · PDF 127                                          | Point · PDF 106 |
-| `MCL` | geometry field wording  | Line · PDF 127                                          | Line · PDF 106  |
-| `MCR` | geometry field wording  | Line · PDF 127                                          | Line · PDF 106  |
-| `MSL` | DTM discrepancy         | No · PDF 130                                            | DTM · PDF 154   |
-| `MSP` | DTM discrepancy         | No · PDF 130                                            | DTM · PDF 154   |
-| `OTL` | geometry                | point · PDF 132                                         | Line · PDF 107  |
-| `OTR` | geometry                | point · PDF 132                                         | Line · PDF 107  |
-| `SWP` | DTM discrepancy         | No · PDF 142                                            | DTM · PDF 155   |
-| `WE`  | DTM discrepancy         | No · PDF 149                                            | DTM · PDF 155   |
-| `WH`  | geometry                | point · PDF 150                                         | Line · PDF 107  |
+| Code  | Issue                   | Individual entry                                        | Summary table    |
+| ----- | ----------------------- | ------------------------------------------------------- | ---------------- |
+| `CL`  | DTM discrepancy         | No · PDF 113                                            | DTM · PDF 154    |
+| `CPD` | conditional DTM omitted | No (unless pad is flush with existing grade). · PDF 115 | DTM · PDF 154    |
+| `MAR` | DTM discrepancy         | No · PDF 127                                            | DTM · PDF 154    |
+| `MBX` | geometry                | line · PDF 127                                          | Point · PDF 106  |
+| `MCL` | geometry field wording  | `Point = No`, `Line = Line` · PDF 127                   | `Line` · PDF 106 |
+| `MCR` | geometry field wording  | `Point = No`, `Line = Line` · PDF 127                   | `Line` · PDF 106 |
+| `MSL` | DTM discrepancy         | No · PDF 130                                            | DTM · PDF 154    |
+| `MSP` | DTM discrepancy         | No · PDF 130                                            | DTM · PDF 154    |
+| `OTL` | geometry                | point · PDF 132                                         | Line · PDF 107   |
+| `OTR` | geometry                | point · PDF 132                                         | Line · PDF 107   |
+| `SWP` | DTM discrepancy         | No · PDF 142                                            | DTM · PDF 155    |
+| `WE`  | DTM discrepancy         | No · PDF 149                                            | DTM · PDF 155    |
+| `WH`  | geometry                | point · PDF 150                                         | Line · PDF 107   |
+
+For MCL and MCR, the collection descriptions support interpreting both entries as linear features. The table preserves the individual entry’s field wording separately from the summary classification.
 
 ## Codes shared by both sources
 

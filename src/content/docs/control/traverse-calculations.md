@@ -11,9 +11,7 @@ Use the data collector traverse routine when available. Review closure and ident
 
 Use interior angles for a closed loop. The handwritten example on PDF page 25 compares the measured sum against 360° for a four-point traverse. The nearby shorthand leaves grouping implicit. See [REV-024](/team-review/review-register/#rev-024) before applying the notation to other loop sizes.
 
-![Source sketch of a four-sided traverse with four interior angle readings. The measured sum is 359° 59′ 55″ and the difference from the target sum is 5 arcseconds.](../../../assets/images/traverse-closure-source.jpg)
-
-_CEC Survey Manual, §4.9, PDF page 25 (printed page 20). Original embedded example, pending technical review._
+The source sketch on PDF page 25 is pending [illustration review](/team-review/review-register/#rev-032).
 
 The text also gives a separate example of eight arcseconds of angular closure across four angles, equivalent to two arcseconds per angle. It describes an expected instrument capability of averaged angles within 5 to 10 arcseconds or better per setup. When angular error exceeds the applicable tolerance, re-observe angles until the cause is identified.
 

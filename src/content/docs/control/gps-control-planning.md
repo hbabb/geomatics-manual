@@ -15,6 +15,8 @@ Where regional practices and project requirements call for scaling to ground, do
 
 The source recommends placing sky obstructions north of occupations, citing satellite availability. The assumptions and applicability of that recommendation remain open under [REV-022](/team-review/review-register/#rev-022). The section specifies a clear sky view beginning 15 degrees above the horizon and identifies tree canopy and reflective objects, including buildings and vehicles, as potential sources of observation error.
 
+### Observation redundancy
+
 Make at least two observations of 180 epochs each for traverse control points and property corners. Where applicable, traverse and level through all control points using the conventional and vertical control procedures.
 
 ## Documentation
