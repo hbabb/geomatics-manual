@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Pavement boundary observations in plan view</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="19">
+    <path d="M40 140H250L420 178H680V302H40Z" fill="#dce1e5"/>
+    <path d="M40 60H680V178H420L250 140H40Z" fill="#dce7d8"/>
+    <path d="M40 140H250L420 178H680" fill="none" stroke="#ae2030" stroke-width="3" stroke-dasharray="9 7"/>
+    <circle cx="83" cy="140" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="250" cy="140" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="420" cy="178" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="629" cy="178" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <text x="60" y="238">Pavement</text>
+    <text x="470" y="106">Adjoining ground</text>
+    <path d="M241 72L249 124" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="69" y="70">Edge observation</text>
+  </g>
+</svg>

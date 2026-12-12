@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Observed paint marks or flags tracing buried fiber</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M116 149L250 145L386 183L534 185L633 161" fill="none" stroke="#ae2030" stroke-width="3" stroke-dasharray="9 6"/>
+    <circle cx="116" cy="149" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="250" cy="145" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="386" cy="183" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="534" cy="185" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="633" cy="161" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <path d="M116 149v-24h21l-21 13" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M250 145v-24h21l-21 13" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M386 183v-24h21l-21 13" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M534 185v-24h21l-21 13" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M633 161v-24h21l-21 13" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

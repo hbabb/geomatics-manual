@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Flowline shown in a stream cross-section</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M65 126H171L248 207L360 237L476 207L549 126H654V281H65Z" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M223 181H500L476 207L360 236L248 207Z" fill="#b9dceb" stroke="#263746" stroke-width="3"/>
+    <text x="66" y="270">Flowline</text>
+    <path d="M177 278L348 229" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="360" cy="237" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

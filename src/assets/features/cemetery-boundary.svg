@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Cemetery boundary shown around rows of markers</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="139" y="63" width="445" height="219" rx="0" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M159 83H564V260H159Z" fill="none" stroke="#263746" stroke-width="3" stroke-dasharray="10 7"/>
+    <rect x="248" y="120" width="33" height="21" rx="6" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="248" y="190" width="33" height="21" rx="6" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="343" y="120" width="33" height="21" rx="6" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="343" y="190" width="33" height="21" rx="6" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="438" y="120" width="33" height="21" rx="6" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="438" y="190" width="33" height="21" rx="6" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

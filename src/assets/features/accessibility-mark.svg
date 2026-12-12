@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Accessible parking symbol painted on pavement</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="219" y="35" width="282" height="278" rx="7" fill="#35618b" stroke="#263746" stroke-width="3"/>
+    <circle cx="354" cy="99" r="13" fill="white" stroke="white" stroke-width="3"/>
+    <path d="M354 117L364 176H413L445 230 M357 148H401 M335 143Q286 156 293 208Q308 250 351 243Q382 238 393 206" fill="none" stroke="white" stroke-width="3"/>
+  </g>
+</svg>

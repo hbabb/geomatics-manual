@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Recessed utility handhole lid and frame in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="134" y="70" width="453" height="211" rx="0" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <rect x="263" y="102" width="196" height="149" rx="16" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="279" y="121" width="164" height="112" rx="13" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="340" y="145" width="43" height="10" rx="3" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

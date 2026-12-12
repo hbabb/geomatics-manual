@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Track centerline between both rails in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="78" y="81" width="574" height="192" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="103" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="166" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="229" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="292" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="355" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="418" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="481" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="544" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="607" y="91" width="18" height="169" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M78 134H652 M78 144H652 M78 205H652 M78 215H652" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M100 174L274 174L466 174L626 174" fill="none" stroke="#ae2030" stroke-width="3" stroke-dasharray="9 6"/>
+    <circle cx="100" cy="174" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="274" cy="174" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="466" cy="174" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="626" cy="174" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

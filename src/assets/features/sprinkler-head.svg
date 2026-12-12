@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Sprinkler head and center in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="118" y="65" width="483" height="225" rx="0" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <circle cx="362" cy="169" r="59" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <circle cx="362" cy="169" r="41" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M329 170h67 M361 137v66" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="77" y="72">Head center</text>
+    <path d="M188 80L350 161" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="362" cy="169" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

@@ -26,6 +26,7 @@ export default defineConfig({
       customCss: ["./src/styles/custom.css", "./src/styles/mastec.css"],
       components: {
         Search: "./src/components/SearchAndTheme.astro",
+        PageTitle: "./src/components/ManualPageTitle.astro",
         ThemeProvider: "./src/components/ManualThemeProvider.astro",
       },
       sidebar: [

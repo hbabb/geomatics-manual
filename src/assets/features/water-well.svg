@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Well casing and wellhead above the ground</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="321" y="143" width="79" height="125" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="307" y="122" width="106" height="23" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M321 270V307 M400 270V307 M402 153H480V179" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

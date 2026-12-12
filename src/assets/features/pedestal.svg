@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Above-ground utility pedestal on a base</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="300" y="94" width="122" height="174" rx="12" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M302 134H422 M336 147H389" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="281" y="251" width="162" height="16" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

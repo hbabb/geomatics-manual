@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Electric vehicle charging pedestal and cable</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="318" y="87" width="91" height="181" rx="9" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="337" y="113" width="53" height="40" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M410 152Q478 162 468 249Q452 289 427 232" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="420" y="201" width="20" height="42" rx="3" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

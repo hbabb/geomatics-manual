@@ -67,3 +67,105 @@ All seven candidates are held outside the app and production image pending indiv
 | CEC-A09-04 | `gps-offset-around-canopy-source.png` | GPS offsets and building corners | CEC §7.1, PDF 45, object 305 | 40 | Original embedded diagram extracted as PNG. Source credit is the CEC Survey Manual. Technical approval pending. |
 
 See REV-032 in the [review register](review-register.md) for the approvals and target-photograph attribution. The remaining Chapter 5 site imagery and accuracy report excerpt require identification and third-party attribution review. The Chapter 6 equipment procedures have no embedded technical illustrations apart from the manual header.
+
+## Authored feature diagrams
+
+These diagrams illustrate observation locations using new schematic artwork. Each location was checked against the individual feature instruction. The artwork carries no scale or inferred dimensions.
+
+| Asset | Feature | Source locator | Measurement location |
+| --- | --- | --- | --- |
+| `fire-hydrant.svg` | Fire hydrant | SCDOT §5.06 FH, PDF and printed page 121 | Point on the hydrant closest to the road centerline |
+| `edge-of-pavement.svg` | Edge of pavement | SCDOT §5.06 EP, PDF and printed page 119 | Series of points on the pavement edge |
+| `toe-of-slope.svg` | Toe of slope | SCDOT §5.06 BS, PDF and printed page 111 | Series of points along the lower grade break |
+| `manhole-center.svg` | Storm, electric, gas, sanitary, telephone, water and unknown utility manholes | SCDOT §5.06 MHD, MHE, MHG (PDF and printed page 128), MHS, MHT, MHU, MHW (PDF and printed page 129) | Center of each manhole |
+| `ground-light.svg` | Ground light | SCDOT §5.06 FLT, PDF and printed page 121 | Center of the ground light |
+
+The feature illustrations are original schematic SVGs. Each of the 269 assigned field-code pages references its asset, alt text, caption and evidence in the corresponding `src/content/features/` Markdown file. That frontmatter records the file-to-feature provenance, including when an original drawing uses a shared view. Images with an observation point or line use a source that identifies that location. Identification views depict the physical feature or measurement context when the code table supplies no precise shot location. The application presents the drawings for team feedback.
+
+The `beehive-square-grate.svg` identification view depicts a raised square grate. Its physical form was checked against the [square beehive grate detail](https://agendalink.fortbendcountytx.gov/docs/2018/CCTR/20180724_3080/31577_2018-20673.pdf#page=24).
+
+## SCDOT field photo and drawing crops
+
+These assets reproduce individual feature illustrations from SCDOT §5.06. PDF page and printed page numbers coincide for each crop. The crops preserve the original observation annotations and omit the page headers, footers and unrelated content. The selected figure crops have no separate credit line on the feature entry. Manual reuse authorization is tracked under REV-001. The codes in the last column are the app codes for the feature pages using each crop. Each figure's alt text, measurement caption and source locator are maintained on its feature record. The team can review collection applicability in the app.
+
+| Image | PDF and printed page | App field codes |
+| --- | --- | --- |
+| `field-measurement-108-1.webp` | 108 | ACU |
+| `field-measurement-108-3.webp` | 108 | BD, BDC, BDCDR |
+| `field-measurement-111-1.webp` | 111 | BS |
+| `field-measurement-111-2.webp` | 111 | EW |
+| `field-measurement-112-1.webp` | 112 | CBN |
+| `field-measurement-112-2.webp` | 112 | CBN |
+| `field-measurement-112-3.webp` | 112 | CBN |
+| `field-measurement-112-4.webp` | 112 | CBN |
+| `field-measurement-112-5.webp` | 112 | CBN |
+| `field-measurement-113-1.webp` | 113 | CM |
+| `field-measurement-113-2.webp` | 113 | GU |
+| `field-measurement-113-4.webp` | 113 | CL |
+| `field-measurement-114-2.webp` | 114 | FCM |
+| `field-measurement-114-3.webp` | 114 | BO |
+| `field-measurement-115-1.webp` | 115 | CP |
+| `field-measurement-117-1.webp` | 117 | EC, ED |
+| `field-measurement-119-2.webp` | 119 | EA, EP |
+| `field-measurement-119-3.webp` | 119 | EPD |
+| `field-measurement-121-1.webp` | 121 | HYD |
+| `field-measurement-121-2.webp` | 121 | FGP |
+| `field-measurement-121-3.webp` | 121 | GLT |
+| `field-measurement-122-1.webp` | 122 | UF |
+| `field-measurement-122-3.webp` | 122 | UG |
+| `field-measurement-123-2.webp` | 123 | GMT |
+| `field-measurement-123-3.webp` | 123 | GUP |
+| `field-measurement-124-1.webp` | 124 | GR |
+| `field-measurement-124-3.webp` | 124 | GBX |
+| `field-measurement-125-1.webp` | 125 | GUY |
+| `field-measurement-125-2.webp` | 125 | HE |
+| `field-measurement-125-3.webp` | 125 | HW |
+| `field-measurement-126-2.webp` | 126 | IVL |
+| `field-measurement-126-4.webp` | 126 | LIT |
+| `field-measurement-128-2.webp` | 128 | DMH |
+| `field-measurement-128-3.webp` | 128 | EMH |
+| `field-measurement-128-4.webp` | 128 | GMH |
+| `field-measurement-129-1.webp` | 129 | SMH |
+| `field-measurement-129-2.webp` | 129 | TMH |
+| `field-measurement-129-3.webp` | 129 | UMH |
+| `field-measurement-129-4.webp` | 129 | WMH |
+| `field-measurement-130-2.webp` | 130 | MI |
+| `field-measurement-130-3.webp` | 130 | MIP |
+| `field-measurement-131-3.webp` | 131 | OE |
+| `field-measurement-132-1.webp` | 132 | OT |
+| `field-measurement-134-1.webp` | 134 | PCC |
+| `field-measurement-135-1.webp` | 135 | POC |
+| `field-measurement-135-3.webp` | 135 | POT |
+| `field-measurement-135-4.webp` | 135 | PWP |
+| `field-measurement-137-1.webp` | 137 | RR |
+| `field-measurement-137-2.webp` | 137 | RRM |
+| `field-measurement-137-3.webp` | 137 | RRS |
+| `field-measurement-138-1.webp` | 138 | RRX |
+| `field-measurement-138-2.webp` | 138 | RSB |
+| `field-measurement-138-3.webp` | 138 | FRW |
+| `field-measurement-139-1.webp` | 139 | BSH |
+| `field-measurement-139-2.webp` | 139 | SAT |
+| `field-measurement-140-1.webp` | 140 | SI |
+| `field-measurement-140-2.webp` | 140 | SGN |
+| `field-measurement-140-3.webp` | 140 | SPG |
+| `field-measurement-140-4.webp` | 140 | SPH |
+| `field-measurement-141-3.webp` | 141 | SCO |
+| `field-measurement-142-1.webp` | 142 | SP |
+| `field-measurement-144-1.webp` | 144 | BC |
+| `field-measurement-144-3.webp` | 144 | RCB |
+| `field-measurement-145-1.webp` | 145 | WD |
+| `field-measurement-145-2.webp` | 145 | TEP |
+| `field-measurement-145-3.webp` | 145 | TPD |
+| `field-measurement-146-1.webp` | 146 | TS |
+| `field-measurement-146-2.webp` | 146 | RPL |
+| `field-measurement-146-3.webp` | 146 | CPD |
+| `field-measurement-147-1.webp` | 147 | UT |
+| `field-measurement-149-1.webp` | 149 | BW |
+| `field-measurement-149-2.webp` | 149 | WA |
+| `field-measurement-149-3.webp` | 149 | WWL |
+| `field-measurement-149-4.webp` | 149 | WT |
+| `field-measurement-151-1.webp` | 151 | WMT |
+| `field-measurement-151-2.webp` | 151 | MWC |
+| `field-measurement-151-3.webp` | 151 | TW |
+| `field-measurement-152-1.webp` | 152 | WBX |
+| `field-measurement-152-3.webp` | 152 | GND |

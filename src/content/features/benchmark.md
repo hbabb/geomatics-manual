@@ -14,4 +14,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "110"
+illustrations:
+  - image: ../../assets/features/benchmark-disk.svg
+    alt: "Benchmark monument and identifying disk in plan"
+    caption: "Record the benchmark description with its horizontal position. Establish elevation using the leveling procedure."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "110"
+      printedPages: "110"
 ---

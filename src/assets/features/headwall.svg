@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Headwall across a pipe inlet at the embankment</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="177" y="114" width="367" height="155" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <circle cx="361" cy="205" r="56" fill="#263746" stroke="#263746" stroke-width="3"/>
+    <path d="M80 167H176 M544 167H640" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="271" y="89">Headwall</text>
+  </g>
+</svg>

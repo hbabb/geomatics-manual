@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Top and back edge of a concrete curb in section</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M77 240H294V131H450V187H635V278H77Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <text x="299" y="106">Curb top</text>
+    <text x="465" y="171">Back edge</text>
+  </g>
+</svg>

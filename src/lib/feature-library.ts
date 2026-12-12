@@ -168,39 +168,26 @@ export async function loadFeatureLibrary() {
       `Feature library validation failed:\n${errors.map((error) => "- " + error).join("\n")}`,
     );
 
-  const baselineMappings: Partial<Record<string, Mapping>> =
-    baseline.data.features;
-  const scdotMappings: Partial<Record<string, Mapping>> = scdot.data.features;
-  const rows = features.map((feature) => ({
-    feature,
-    baseline: baselineMappings[feature.id],
-    scdot: scdotMappings[feature.id],
-  }));
-  return { rows, baseline, scdot };
+  const mappings: Partial<Record<string, Mapping>> = baseline.data.features;
+  const referenceMappings: Partial<Record<string, Mapping>> =
+    scdot.data.features;
+  const rows = features.flatMap((feature) => {
+    const mapping = mappings[feature.id];
+    if (!mapping?.code) {
+      return [];
+    }
+    return [
+      {
+        feature,
+        mapping,
+        code: mapping.code,
+        reference: referenceMappings[feature.id],
+      },
+    ];
+  });
+  return { rows, baseline };
 }
 
 export type LibraryRow = Awaited<
   ReturnType<typeof loadFeatureLibrary>
 >["rows"][number];
-
-export function codesForFeature({ baseline, scdot }: LibraryRow) {
-  const codes = new Map<string, string>();
-  if (baseline?.code) {
-    codes.set(
-      baseline.code,
-      baseline.reconciliation === "provisionally-adopted"
-        ? "Provisional"
-        : "Baseline",
-    );
-  }
-  for (const alias of baseline?.aliases ?? []) {
-    if (!codes.has(alias)) codes.set(alias, "Baseline alias");
-  }
-  for (const { code } of baseline?.sourceCodes ?? []) {
-    if (!codes.has(code)) codes.set(code, "Recorded only");
-  }
-  if (scdot?.code && !codes.has(scdot.code)) {
-    codes.set(scdot.code, "Recorded only");
-  }
-  return [...codes].map(([code, use]) => ({ code, use }));
-}

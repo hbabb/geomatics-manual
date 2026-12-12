@@ -1,0 +1,18 @@
+---
+import DefaultPageTitle from "@astrojs/starlight/components/PageTitle.astro";
+
+const route = Astro.locals.starlightRoute.id;
+const isFeaturePage = /^field-collection\/features\/[^/]+$/.test(route);
+---
+
+{isFeaturePage ? (
+  <span hidden data-feature-title-in-content></span>
+) : (
+  <DefaultPageTitle />
+)}
+
+<style>
+  :global(.content-panel:has([data-feature-title-in-content])) {
+    display: none;
+  }
+</style>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Chain-link fence fabric between posts</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="136" y="92" width="15" height="176" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="576" y="92" width="15" height="176" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="151" y="122" width="425" height="111" rx="0" fill="white" stroke="#263746" stroke-width="3"/>
+    <path d="M160 122l38 111 M198 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M202 122l38 111 M240 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M244 122l38 111 M282 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M286 122l38 111 M324 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M328 122l38 111 M366 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M370 122l38 111 M408 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M412 122l38 111 M450 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M454 122l38 111 M492 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M496 122l38 111 M534 122l-38 111" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

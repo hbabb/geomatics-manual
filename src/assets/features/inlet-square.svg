@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Square drainage inlet grate in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="219" y="66" width="283" height="220" rx="6" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="247" y="93" width="228" height="163" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M266 98V250" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M297 98V250" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M328 98V250" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M359 98V250" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M390 98V250" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M421 98V250" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M452 98V250" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Rebar survey monument in section</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 208H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="348" y="112" width="26" height="166" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M348 129L374 118" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 145L374 134" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 161L374 150" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 177L374 166" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 193L374 182" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 209L374 198" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 225L374 214" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 241L374 230" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 257L374 246" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M348 273L374 262" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="332" y="100" width="58" height="18" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

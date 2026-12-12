@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Manhole center in plan view</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="19">
+    <circle cx="401" cy="173" r="76" fill="#dce1e5" stroke="#243540" stroke-width="3"/>
+    <circle cx="401" cy="173" r="61" fill="#e9eef0" stroke="#243540" stroke-width="3"/>
+    <path d="M350 146H452 M342 170H460 M350 194H452" fill="none" stroke="#243540" stroke-width="3" opacity=".45"/>
+    <circle cx="401" cy="173" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <path d="M185 204L381 176" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="54" y="209">Center shot</text>
+    <text x="328" y="287">Manhole in plan</text>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Point where two same-direction curves meet</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M92 257 A330 330 0 0 0 325.345 160.345 A205 205 0 0 0 385.388 15.388" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="74" y="71">Curve junction</text>
+    <path d="M185 79L313 152" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="325.345" cy="160.345" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

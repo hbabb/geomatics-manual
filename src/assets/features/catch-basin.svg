@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Catch basin grate and pavement edge in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="70" y="66" width="580" height="205" rx="0" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <rect x="70" y="165" width="580" height="106" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="304" y="117" width="146" height="108" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M322 127V215" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M342 127V215" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M362 127V215" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M382 127V215" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M402 127V215" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M422 127V215" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="105" y="233">Pavement</text>
+  </g>
+</svg>

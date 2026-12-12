@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Ground light center in plan view</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="19">
+    <path d="M40 72H680V302H40Z" fill="#dce7d8"/>
+    <path d="M318 112H487V239H318Z" fill="#b9c8d0"/>
+    <path d="M318 112H487V239H318Z M335 130H471V220H335Z" fill="none" stroke="#243540" stroke-width="3"/>
+    <circle cx="402" cy="176" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <path d="M205 222L383 179" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="62" y="226">Center shot</text>
+    <text x="293" y="91">Ground light in plan</text>
+  </g>
+</svg>

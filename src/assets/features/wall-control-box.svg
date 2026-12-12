@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Utility box fixed to a building wall</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="113" y="65" width="494" height="203" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M113 103H607 M113 147H607 M113 191H607 M113 232H607" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="291" y="111" width="135" height="116" rx="6" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M358 225V268" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

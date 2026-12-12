@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Oil wellhead with vertical riser and side outlets</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="342" y="122" width="37" height="147" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="271" y="153" width="181" height="33" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="263" y="146" width="27" height="49" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="434" y="146" width="27" height="49" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M360 122V83 M333 83H388" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

@@ -4,7 +4,7 @@ import { featureUrl } from "../lib/feature-library";
 
 interface Props {
   rows: LibraryRow[];
-  mode?: "standard" | "legacy" | "description";
+  mode?: "standard" | "description";
 }
 
 const { rows, mode = "standard" } = Astro.props;
@@ -15,8 +15,7 @@ const { rows, mode = "standard" } = Astro.props;
     <thead>
       <tr>
         <th scope="col">Physical feature</th>
-        <th scope="col">Baseline code</th>
-        {mode === "legacy" && <th scope="col">Legacy numeric codes</th>}
+        <th scope="col">Field code</th>
         {mode === "description" ? (
           <th scope="col">Description</th>
         ) : (
@@ -25,19 +24,14 @@ const { rows, mode = "standard" } = Astro.props;
       </tr>
     </thead>
     <tbody>
-      {rows.map(({ feature, baseline }) => (
+      {rows.map(({ feature, code }) => (
         <tr>
           <th scope="row">
             <a href={featureUrl(feature.id)}>{feature.data.title}</a>
           </th>
           <td>
-            {baseline?.code ? <code>{baseline.code}</code> : "Unassigned"}
-            {baseline?.reconciliation === "provisionally-adopted" &&
-              " (provisional)"}
+            <code>{code}</code>
           </td>
-          {mode === "legacy" && (
-            <td>{baseline?.legacyCodes.join(", ") || "—"}</td>
-          )}
           <td>
             {mode === "description"
               ? feature.data.description

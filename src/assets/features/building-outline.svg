@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Outside perimeter of a building in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M142 103H558V195H454V265H142Z" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M142 103L558 103L558 195L454 195L454 265L142 265L142 103" fill="none" stroke="#ae2030" stroke-width="3" stroke-dasharray="9 6"/>
+    <circle cx="142" cy="103" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="558" cy="103" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="558" cy="195" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="454" cy="195" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="454" cy="265" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="142" cy="265" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="142" cy="103" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>High point shown on a ground profile</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M75 255L232 180L361 106L491 171L648 241V286H75Z" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <text x="86" y="65">High point</text>
+    <path d="M197 73L349 98" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="361" cy="106" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Boundary where the coded surface meets adjacent material in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M65 158H322L432 179H656V289H65Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M65 59H655V179H432L322 158H65Z" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M112 158L322 158L432 179L627 179" fill="none" stroke="#ae2030" stroke-width="3" stroke-dasharray="9 6"/>
+    <circle cx="112" cy="158" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="322" cy="158" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="432" cy="179" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="627" cy="179" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>
