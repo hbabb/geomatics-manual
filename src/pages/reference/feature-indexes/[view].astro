@@ -51,6 +51,10 @@ const tableMode = index.id === "descriptions" ? "description" : "standard";
 >
   {index.id === "codes" && (
     <>
+      <p>
+        Review these field codes and suggest changes. For field collection, use
+        the codes configured for your project.
+      </p>
       {codeGroups.map(({ heading, slug, entries }) => (
         <section aria-labelledby={slug}>
           <h2 id={slug}>{heading}</h2>

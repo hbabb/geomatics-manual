@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Raised square beehive inlet grate above the ground</title>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <text x="247" y="65">Raised slotted grate</text>
+    <text x="117" y="287">Ground surface</text>
+  </g>
+  <g stroke="#263746" stroke-width="3">
+    <path d="M105 248H616" fill="none"/>
+    <path d="M188 222L356 148L535 215L370 289Z" fill="#bac8d2"/>
+    <path d="M227 208L296 121L361 92L437 119L499 207L366 266Z" fill="#e6ecf0"/>
+    <path d="M296 121L365 150L437 119M365 150L366 266" fill="none"/>
+    <path d="M249 192L316 131M270 203L331 136M293 215L346 143M320 228L355 150M386 170L418 131M410 180L436 142M439 189L452 156M465 198L470 179" fill="none"/>
+    <path d="M360 71V91" fill="none"/>
+  </g>
+</svg>

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Use the [field code index](/reference/feature-indexes/codes/) to identify a feature before coding it.
+Use the [field code index](/reference/feature-indexes/codes/) to identify a feature. Use the codes configured for your project when collecting data.
 
 ## Point and line descriptions
 
