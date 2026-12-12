@@ -14,7 +14,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-108-1.webp
     alt: "Outdoor air conditioning unit"
-    caption: "The arrow identifies the roadway-side observation at the air conditioning unit."
+    caption: "For roadway collection, take one observation at the unit’s point nearest the survey centerline or at the point opposite the building."
     source:
       document: scdot
       section: §5.06 individual feature illustration

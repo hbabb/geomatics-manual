@@ -7,22 +7,27 @@ import {
   featureUrl,
   loadFeatureLibrary,
 } from "../../../lib/feature-library";
-import { categories, dtmLabels } from "../../../lib/feature-schema";
+import { dtmLabels } from "../../../lib/feature-schema";
 
 export async function getStaticPaths() {
-  const { rows } = await loadFeatureLibrary();
+  const { rows, baseline } = await loadFeatureLibrary();
+  const line = baseline.data.conventions?.line;
   return rows.map((row, index) => ({
     params: { feature: row.feature.id },
-    props: { row, previous: rows[index - 1], next: rows[index + 1] },
+    props: { row, previous: rows[index - 1], next: rows[index + 1], line },
   }));
 }
 
-const { row, previous, next } = Astro.props;
-const { feature, mapping, code } = row;
+const { row, previous, next, line } = Astro.props;
+const { feature, mapping, code, reference } = row;
 const { Content, headings } = await render(feature);
 const { data } = feature;
-const showDescription =
-  data.title.toLowerCase() !== data.description.toLowerCase();
+const sourceFigures = data.illustrations.filter(
+  ({ image }) => image.format !== "svg",
+);
+const [primaryFigure, ...additionalFigures] = sourceFigures.length
+  ? sourceFigures
+  : data.illustrations;
 const usedSlugs = new Set(headings.map(({ slug }) => slug));
 
 function allocateSlug(base: string) {
@@ -34,24 +39,40 @@ function allocateSlug(base: string) {
   return slug;
 }
 
-const illustrationsSlug = data.illustrations.length
-  ? allocateSlug("illustrations")
+const captionId = primaryFigure
+  ? allocateSlug("measurement-location")
   : undefined;
+const geometry = mapping.geometry ?? data.geometry;
+const roadwayDtm =
+  reference?.reconciliation === "equivalent" && reference.geometry === geometry
+    ? reference.dtm
+    : undefined;
+const dtm = mapping.dtm ?? roadwayDtm;
+const dtmStatus = dtm?.classification ?? "unknown";
+const dtmValue =
+  dtmStatus === "included"
+    ? "Yes"
+    : dtmStatus === "excluded"
+      ? "No"
+      : dtmLabels[dtmStatus];
+const example =
+  geometry === "line" && line?.requiresIdentifier && line.identifierRange
+    ? `${code}${line.identifierRange.min}`
+    : code;
+const additionalExamples = mapping.examples.filter(
+  (entry) => entry !== example,
+);
 const hasCodingDetails = Boolean(
   mapping.aliases.length ||
-  mapping.geometry ||
-  mapping.dtm ||
+  mapping.dtm?.note ||
   mapping.attributes.length ||
-  mapping.examples.length ||
+  additionalExamples.length ||
   mapping.exception,
 );
 const codingSlug = hasCodingDetails
   ? allocateSlug("coding-details")
   : undefined;
 const pageHeadings = [
-  ...(illustrationsSlug
-    ? [{ depth: 2, slug: illustrationsSlug, text: "Illustrations" }]
-    : []),
   ...headings,
   ...(codingSlug
     ? [{ depth: 2, slug: codingSlug, text: "Coding details" }]
@@ -61,8 +82,9 @@ const pageHeadings = [
 
 <StarlightPage
   frontmatter={{
-    title: data.title,
+    title: `${code} ${data.title}`,
     description: data.description,
+    tableOfContents: pageHeadings.length ? undefined : false,
     prev: previous
       ? {
           link: featureUrl(previous.feature.id),
@@ -75,49 +97,73 @@ const pageHeadings = [
   }}
   headings={pageHeadings}
 >
-  <p>
-    <strong>Field code</strong> <code>{code}</code>
-  </p>
-  {showDescription && <p>{data.description}</p>}
-  <dl>
-    <dt>Category</dt>
-    <dd>{categories[data.category]}</dd>
-    <dt>Geometry</dt>
-    <dd>{data.geometry}</dd>
-  </dl>
-  {illustrationsSlug && (
-    <>
-      <h2 id={illustrationsSlug}>Illustrations</h2>
-      {data.illustrations.map(({ image, alt, caption }) => (
-        <figure>
-          <Image src={image} alt={alt} />
-          <figcaption>{caption}</figcaption>
+  <section aria-labelledby="_top">
+    <div class:list={["field-sheet", { illustrated: primaryFigure }]}>
+      <div class="field-instructions">
+        <h1 id="_top" class="field-title">
+          <span>{code}</span> {data.title}
+        </h1>
+        <dl>
+          <div>
+            <dt>Point</dt>
+            <dd>
+              {geometry === "unknown"
+                ? "Unknown"
+                : geometry === "point"
+                  ? "Yes"
+                  : "No"}
+            </dd>
+          </div>
+          <div>
+            <dt>Line</dt>
+            <dd>
+              {geometry === "unknown"
+                ? "Unknown"
+                : geometry === "line"
+                  ? "Yes"
+                  : "No"}
+            </dd>
+          </div>
+          <div>
+            <dt>DTM inclusion</dt>
+            <dd>
+              {dtmValue}
+              {!mapping.dtm && roadwayDtm && <small>Roadway</small>}
+            </dd>
+          </div>
+        </dl>
+        <p id={captionId}>{primaryFigure?.caption ?? data.description}</p>
+        <p class="field-example">
+          <strong>Example</strong> Point description = <code>{example}</code>
+        </p>
+      </div>
+      {primaryFigure && (
+        <figure class="primary-figure" aria-describedby={captionId}>
+          <Image src={primaryFigure.image} alt={primaryFigure.alt} />
         </figure>
-      ))}
-    </>
-  )}
+      )}
+    </div>
+    {additionalFigures.length > 0 && (
+      <div class="additional-figures">
+        {additionalFigures.map(({ image, alt, caption }) => (
+          <figure>
+            <Image src={image} alt={alt} />
+            <figcaption>{caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    )}
+  </section>
   <Content />
   {codingSlug && (
     <section aria-labelledby={codingSlug}>
       <h2 id={codingSlug}>Coding details</h2>
-      {(mapping.aliases.length > 0 || mapping.geometry || mapping.dtm) && (
+      {(mapping.aliases.length > 0 || mapping.dtm?.note) && (
         <dl>
           {mapping.aliases.length > 0 && (
             <>
               <dt>Aliases</dt>
               <dd>{mapping.aliases.join(", ")}</dd>
-            </>
-          )}
-          {mapping.geometry && (
-            <>
-              <dt>Standard geometry</dt>
-              <dd>{mapping.geometry}</dd>
-            </>
-          )}
-          {mapping.dtm && (
-            <>
-              <dt>DTM inclusion</dt>
-              <dd>{dtmLabels[mapping.dtm.classification]}</dd>
             </>
           )}
           {mapping.dtm?.note && (
@@ -135,7 +181,7 @@ const pageHeadings = [
           ))}
         </ul>
       )}
-      {mapping.examples.map((example) => <pre><code>{example}</code></pre>)}
+      {additionalExamples.map((example) => <pre><code>{example}</code></pre>)}
       {mapping.exception && (
         <p>
           <strong>Coding exception</strong> {mapping.exception.reason}
@@ -144,3 +190,84 @@ const pageHeadings = [
     </section>
   )}
 </StarlightPage>
+
+<style>
+  .field-sheet.illustrated,
+  .additional-figures {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .field-title {
+    margin: 0;
+    color: var(--sl-color-white);
+    font-size: clamp(1.4rem, 2vw, var(--sl-text-h1));
+    font-weight: 600;
+    line-height: var(--sl-line-height-headings);
+  }
+
+  .field-title span {
+    margin-inline-end: 0.35em;
+    font-family: var(--sl-font-mono);
+  }
+
+  .field-example strong {
+    margin-inline-end: 0.35em;
+  }
+
+  .field-instructions p:first-child,
+  .field-sheet figure,
+  .additional-figures figure {
+    margin: 0;
+  }
+
+  .field-instructions dl {
+    display: grid;
+    gap: 0.15rem;
+    margin: 0.75rem 0 0;
+  }
+
+  .field-instructions dl > div {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.35rem;
+    margin-block: 0;
+  }
+
+  .field-instructions dt,
+  .field-instructions dd {
+    margin: 0;
+  }
+
+  .field-instructions dt::after {
+    content: " =";
+  }
+
+  .field-instructions small {
+    margin-inline-start: 0.5em;
+    color: var(--sl-color-gray-3);
+  }
+
+  .primary-figure img,
+  .additional-figures img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.25rem;
+  }
+
+  .additional-figures {
+    margin-block-start: 1.5rem;
+  }
+
+  @media (min-width: 42rem) {
+    .field-sheet.illustrated {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    }
+
+    .additional-figures {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>

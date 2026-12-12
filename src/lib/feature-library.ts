@@ -169,12 +169,21 @@ export async function loadFeatureLibrary() {
     );
 
   const mappings: Partial<Record<string, Mapping>> = baseline.data.features;
+  const referenceMappings: Partial<Record<string, Mapping>> =
+    scdot.data.features;
   const rows = features.flatMap((feature) => {
     const mapping = mappings[feature.id];
     if (!mapping?.code) {
       return [];
     }
-    return [{ feature, mapping, code: mapping.code }];
+    return [
+      {
+        feature,
+        mapping,
+        code: mapping.code,
+        reference: referenceMappings[feature.id],
+      },
+    ];
   });
   return { rows, baseline };
 }
