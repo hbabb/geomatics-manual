@@ -8,4 +8,12 @@ sources:
   - document: cec
     section: Main alphabetical and description tables
     pdfPages: 114, 116
+illustrations:
+  - image: ../../assets/features/riser.svg
+    alt: "Vertical pipe riser emerging from the ground"
+    caption: "Stand Pipe. The illustration identifies the feature."
+    source:
+      document: cec
+      section: Main alphabetical feature table
+      pdfPages: "114"
 ---

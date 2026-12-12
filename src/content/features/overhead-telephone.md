@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "132"
+illustrations:
+  - image: ../../assets/features/overhead-projection.svg
+    alt: "Ground observations directly beneath an overhead line"
+    caption: "Locate points beneath the overhead line to define its direction."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "132"
+      printedPages: "132"
 ---

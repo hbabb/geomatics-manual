@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "135"
+illustrations:
+  - image: ../../assets/features/roadside-pole.svg
+    alt: "Pole center and road centerline shown in plan"
+    caption: "Observe the center of the pole closest to the road centerline. Record the owner and pole number when available."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "135"
+      printedPages: "135"
 ---

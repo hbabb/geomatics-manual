@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "130"
+illustrations:
+  - image: ../../assets/features/misc-point.svg
+    alt: "Point feature located in relation to the road"
+    caption: "For roadway collection, observe the center of the object nearest the road centerline and describe the feature."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "130"
+      printedPages: "130"
 ---

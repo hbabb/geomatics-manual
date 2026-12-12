@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "140"
+illustrations:
+  - image: ../../assets/features/water-spigot.svg
+    alt: "Water spigot and observation in roadway plan"
+    caption: "For roadway collection, observe the center of the water spigot nearest the road centerline."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "140"
+      printedPages: "140"
 ---

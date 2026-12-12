@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "124"
+illustrations:
+  - image: ../../assets/features/guard-rail.svg
+    alt: "Guard rail road-facing edge in plan"
+    caption: "In roadway collection, follow the guard rail edge nearest the road centerline."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "124"
+      printedPages: "124"
 ---

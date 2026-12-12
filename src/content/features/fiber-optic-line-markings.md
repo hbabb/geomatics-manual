@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "122"
+illustrations:
+  - image: ../../assets/features/fiber-markouts.svg
+    alt: "Observed paint marks or flags tracing buried fiber"
+    caption: "Locate enough paint marks or flags to map the fiber-optic alignment."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "122"
+      printedPages: "122"
 ---

@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "121"
+illustrations:
+  - image: ../../assets/features/flag-pole.svg
+    alt: "Flagpole and its center in a roadway setting"
+    caption: "For roadway collection, observe the center of the pole closest to the road centerline."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "121"
+      printedPages: "121"
 ---

@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "108"
+illustrations:
+  - image: ../../assets/features/building-outline.svg
+    alt: "Outside perimeter of a building in plan"
+    caption: "Locate the outside corners of the building footprint."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "108"
+      printedPages: "108"
 ---

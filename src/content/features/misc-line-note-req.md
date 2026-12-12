@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "130"
+illustrations:
+  - image: ../../assets/features/misc-line.svg
+    alt: "Illustrative line defined by multiple observations"
+    caption: "Locate enough points to define the line and include a description."
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "130"
+      printedPages: "130"
 ---
