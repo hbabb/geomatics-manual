@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Deck or porch extension at a building wall</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="102" y="58" width="251" height="218" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <rect x="353" y="117" width="247" height="159" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M374 120V274" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M405 120V274" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M436 120V274" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M467 120V274" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M498 120V274" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M529 120V274" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M560 120V274" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="172" y="101">Building</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Monitoring well with open cover and raised PVC in section</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 233H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="307" y="191" width="104" height="94" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M308 190L251 128" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="346" y="132" width="30" height="153" rx="0" fill="white" stroke="#263746" stroke-width="3"/>
+    <text x="72" y="64">Top of PVC</text>
+    <path d="M183 72L349 124" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="361" cy="132" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

@@ -9,7 +9,7 @@
 ### Field codes
 
 - Populated the searchable field code indexes, individual feature records, and the field-to-finish command reference.
-- Added measurement-location diagrams for 11 field codes.
+- Added illustrations for all 269 assigned field codes, with observation locations shown where documented.
 
 ### Website
 

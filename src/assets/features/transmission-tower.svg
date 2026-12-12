@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Lattice transmission tower and crossarms</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M272 268L348 64H372L452 268Z M307 177H415 M327 123H397 M267 123H458 M242 177H482 M291 218H431 M307 177L431 218 M415 177L291 218 M327 123L415 177 M397 123L307 177" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Rock riprap lining a bank</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M92 268H625L500 101H386Z" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M223 237l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M257 211l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M295 178l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M330 151l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M374 122l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M303 238l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M344 206l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M388 178l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M429 150l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M465 125l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M394 247l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M440 220l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M487 194l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M526 240l8 -14l19 -3l15 14l-8 16l-21 2Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

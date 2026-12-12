@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Culvert barrel below a roadway embankment</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M73 276H163L267 121H459L558 276H650" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M262 122H468" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="142" y="220" width="440" height="54" rx="26" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M149 247H578" fill="none" stroke="#263746" stroke-width="3" stroke-dasharray="10 7"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Change in slope at a grade break in section</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M77 224H319L466 162H649V268H77Z" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <text x="79" y="114">Grade break</text>
+    <path d="M190 122L307 216" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="319" cy="224" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

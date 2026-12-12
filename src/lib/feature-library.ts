@@ -171,7 +171,7 @@ export async function loadFeatureLibrary() {
   const mappings: Partial<Record<string, Mapping>> = baseline.data.features;
   const rows = features.flatMap((feature) => {
     const mapping = mappings[feature.id];
-    if (!mapping?.code || mapping.reconciliation === "provisionally-adopted") {
+    if (!mapping?.code) {
       return [];
     }
     return [{ feature, mapping, code: mapping.code }];

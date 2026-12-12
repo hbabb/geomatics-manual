@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Shoreline between water and adjoining ground in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M67 70H650V177Q502 236 360 181T67 181Z" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M67 181Q213 125 360 181T650 177V284H67Z" fill="#b9dceb" stroke="#263746" stroke-width="3"/>
+    <path d="M87 174L215 155L360 181L497 203L625 185" fill="none" stroke="#ae2030" stroke-width="3" stroke-dasharray="9 6"/>
+    <circle cx="87" cy="174" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="215" cy="155" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="360" cy="181" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="497" cy="203" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+    <circle cx="625" cy="185" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

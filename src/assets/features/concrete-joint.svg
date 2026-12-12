@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Joint between adjacent concrete slabs</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="90" y="75" width="539" height="217" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M360 77V290" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="386" y="128">Joint</text>
+  </g>
+</svg>

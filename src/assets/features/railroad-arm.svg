@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Railroad crossing-arm base in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="64" y="254" width="592" height="55" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M65 282H654" fill="none" stroke="#263746" stroke-width="3" stroke-dasharray="15 10"/>
+    <text x="81" y="277">Road centerline</text>
+    <circle cx="359" cy="160" r="36" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M360 160H555" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="74" y="75">Base center</text>
+    <path d="M185 83L347 152" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="359" cy="160" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

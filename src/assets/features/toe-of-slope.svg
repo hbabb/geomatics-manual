@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
   <title>Toe of slope alignment and cross-section</title>
-
   <defs>
     <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
       <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
@@ -17,7 +16,7 @@
     <circle cx="480" cy="179" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
     <circle cx="623" cy="168" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
     <text x="46" y="238">Cross-section</text>
-    <path d="M203 306 H395 L513 245 H680" fill="none" stroke="#243540" stroke-width="3" />
+    <path d="M203 306 H395 L513 245 H680" fill="none" stroke="#243540" stroke-width="3"/>
     <circle cx="395" cy="306" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
     <path d="M315 241 L383 294" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
     <text x="233" y="235">Toe observation</text>

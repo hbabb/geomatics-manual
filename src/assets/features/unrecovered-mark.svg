@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Requested location and surrounding search area</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="106" y="62" width="505" height="231" rx="8" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M180 205Q230 90 349 94T533 202Q504 260 368 261T180 205" fill="none" stroke="#263746" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="284" y="182">Search area</text>
+  </g>
+</svg>

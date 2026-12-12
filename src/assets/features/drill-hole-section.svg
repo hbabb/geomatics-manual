@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Exploration hole extending below the surface</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="94" y="107" width="530" height="175" rx="0" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <rect x="337" y="109" width="46" height="172" rx="0" fill="white" stroke="#263746" stroke-width="3"/>
+    <path d="M94 164H337 M383 164H624 M94 216H337 M383 216H624" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

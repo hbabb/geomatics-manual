@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Curb face and adjoining gutter in section</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M78 241H343V136H635V277H78Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <text x="86" y="264">Pavement</text>
+    <text x="503" y="119">Curb top</text>
+    <text x="95" y="151">Gutter</text>
+    <path d="M206 159L331 233" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="343" cy="241" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

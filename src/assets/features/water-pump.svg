@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Water pump body with inlet and discharge</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="170" y="250" width="377" height="18" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <circle cx="328" cy="178" r="66" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="388" y="139" width="110" height="76" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M328 112V73H450 M263 177H145 M293 178H363" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

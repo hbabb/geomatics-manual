@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Test site boundary shown in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="117" y="60" width="488" height="230" rx="0" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <path d="M187 103H522V238H187Z" fill="none" stroke="#263746" stroke-width="3" stroke-dasharray="9 7"/>
+    <text x="318" y="178">Test site</text>
+  </g>
+</svg>

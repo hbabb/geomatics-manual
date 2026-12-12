@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Brick paving in plan</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <rect x="123" y="76" width="474" height="201" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M125 125H597" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M125 176H597" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M125 226H597" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M165 76v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M239 76v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M313 76v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M387 76v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M461 76v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M535 76v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M201 125v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M275 125v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M349 125v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M423 125v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M497 125v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M571 125v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M165 176v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M239 176v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M313 176v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M387 176v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M461 176v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M535 176v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M165 226v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M239 226v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M313 226v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M387 226v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M461 226v49" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M535 226v49" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

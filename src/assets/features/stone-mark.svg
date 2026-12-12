@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Stone survey monument emerging from the ground</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 234H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M285 234L302 156L347 116L411 130L455 197L429 246H299Z" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>

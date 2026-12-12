@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Bridge end support below the deck</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M75 267H244V217H394V267H645" fill="#e1ebde" stroke="#263746" stroke-width="3"/>
+    <rect x="244" y="149" width="150" height="74" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="273" y="111" width="327" height="38" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <text x="260" y="254">Abutment</text>
+  </g>
+</svg>

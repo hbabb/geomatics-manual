@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Ground surface at a monitoring well in section</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 227H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="309" y="160" width="103" height="110" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="295" y="141" width="132" height="19" rx="0" fill="#e6ecf0" stroke="#263746" stroke-width="3"/>
+    <path d="M348 245V190H374V245" fill="none" stroke="#263746" stroke-width="3"/>
+    <text x="90" y="181">Adjacent ground</text>
+    <path d="M201 189L412 219" fill="none" stroke="#ae2030" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="424" cy="227" r="6" fill="white" stroke="#ae2030" stroke-width="3"/>
+  </g>
+</svg>

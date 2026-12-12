@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img">
+  <title>Wrought iron fence with vertical pickets</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#ae2030"/>
+    </marker>
+  </defs>
+  <rect width="720" height="350" fill="#f8fafb"/>
+  <g fill="#16232d" font-family="system-ui, sans-serif" font-size="20">
+    <path d="M70 268H650" fill="none" stroke="#263746" stroke-width="3"/>
+    <rect x="132" y="89" width="16" height="179" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <rect x="572" y="89" width="16" height="179" rx="0" fill="#bac8d2" stroke="#263746" stroke-width="3"/>
+    <path d="M148 128H572 M148 219H572" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M178 98V223 M172 108L178 98L184 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M213 98V223 M207 108L213 98L219 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M248 98V223 M242 108L248 98L254 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M283 98V223 M277 108L283 98L289 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M318 98V223 M312 108L318 98L324 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M353 98V223 M347 108L353 98L359 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M388 98V223 M382 108L388 98L394 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M423 98V223 M417 108L423 98L429 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M458 98V223 M452 108L458 98L464 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M493 98V223 M487 108L493 98L499 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M528 98V223 M522 108L528 98L534 108" fill="none" stroke="#263746" stroke-width="3"/>
+    <path d="M563 98V223 M557 108L563 98L569 108" fill="none" stroke="#263746" stroke-width="3"/>
+  </g>
+</svg>
