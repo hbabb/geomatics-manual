@@ -22,7 +22,7 @@ illustrations:
       printedPages: "145"
   - image: ../../assets/features/roadside-pole.svg
     alt: "Pole center and road centerline shown in plan"
-    caption: "Observe the center of the pole closest to the road centerline. Record the owner and pole number when available."
+    caption: "The plan view identifies the center of the pole nearest the road centerline."
     source:
       document: scdot
       section: §5.06 individual detail
