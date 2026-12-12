@@ -11,7 +11,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-111-2.webp
     alt: "Sidewalk with an annotated edge along a landscaped strip"
-    caption: "The photograph shows the back edge of a sidewalk as it follows a bend."
+    caption: "Collect a series of observations along the sidewalk edge. The photograph shows the back edge around a bend."
     source:
       document: scdot
       section: §5.06 individual feature illustration

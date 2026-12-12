@@ -11,7 +11,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-151-2.webp
     alt: "Monitoring well cover with an arrow at the center"
-    caption: "The image identifies the monitoring well cover used for the top-of-cover reading."
+    caption: "Observe the top of the monitoring well cover. The arrow marks the center of the cover."
     source:
       document: scdot
       section: §5.06 individual feature illustration

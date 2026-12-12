@@ -11,7 +11,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-113-4.webp
     alt: "Points marked along the center of a paved roadway"
-    caption: "The marked points illustrate the pavement centerline alignment."
+    caption: "Follow the pavement centerline."
     source:
       document: scdot
       section: §5.06 individual feature illustration

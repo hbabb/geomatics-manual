@@ -11,7 +11,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-117-1.webp
     alt: "Paved driveway with a marked edge and road connection"
-    caption: "The photograph shows the edge of a concrete driveway at its road connection."
+    caption: "Follow the driveway edge, including its connection to the road where shown."
     source:
       document: scdot
       section: §5.06 individual feature illustration

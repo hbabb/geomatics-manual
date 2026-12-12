@@ -14,7 +14,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-117-1.webp
     alt: "Concrete driveway showing the perimeter of the concrete surface"
-    caption: "The marked line illustrates the boundary of the concrete surface."
+    caption: "Collect a series of observations along the boundary of the concrete surface."
     source:
       document: scdot
       section: §5.06 individual feature illustration

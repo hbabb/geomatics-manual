@@ -11,7 +11,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-134-1.webp
     alt: "Alignment diagram identifying the junction between two curves"
-    caption: "Use the calculated point where the two curves meet."
+    caption: "Use the calculated point where two curves of different radii turning in the same direction meet."
     source:
       document: scdot
       section: §5.06 individual feature illustration

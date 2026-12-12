@@ -11,7 +11,7 @@ sources:
 illustrations:
   - image: ../../assets/features/field-photos/field-measurement-144-1.webp
     alt: "Roadside curb showing points along the top of curb"
-    caption: "The marked observations illustrate a top-of-curb alignment."
+    caption: "Identify whether the feature is the top or back of curb. The marked observations follow the top of curb."
     source:
       document: scdot
       section: §5.06 individual feature illustration
