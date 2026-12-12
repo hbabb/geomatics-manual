@@ -11,4 +11,13 @@ sources:
   - document: scdot
     section: §5.06 individual detail
     pdfPages: "128"
+illustrations:
+  - image: ../../assets/features/manhole-center.svg
+    alt: Plan view of a circular manhole with its center marked as the measurement location.
+    caption: Observe the center of the drainage manhole.
+    source:
+      document: scdot
+      section: §5.06 individual detail
+      pdfPages: "128"
+      printedPages: "128"
 ---

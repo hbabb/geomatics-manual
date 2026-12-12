@@ -8,7 +8,8 @@
 
 ### Field codes
 
-- Populated the searchable field code and legacy indexes, individual feature records, and the field-to-finish command reference.
+- Populated the searchable field code indexes, individual feature records, and the field-to-finish command reference.
+- Added measurement-location diagrams for 11 field codes.
 
 ### Website
 

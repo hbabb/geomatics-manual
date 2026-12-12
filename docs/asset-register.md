@@ -67,3 +67,15 @@ All seven candidates are held outside the app and production image pending indiv
 | CEC-A09-04 | `gps-offset-around-canopy-source.png` | GPS offsets and building corners | CEC §7.1, PDF 45, object 305 | 40 | Original embedded diagram extracted as PNG. Source credit is the CEC Survey Manual. Technical approval pending. |
 
 See REV-032 in the [review register](review-register.md) for the approvals and target-photograph attribution. The remaining Chapter 5 site imagery and accuracy report excerpt require identification and third-party attribution review. The Chapter 6 equipment procedures have no embedded technical illustrations apart from the manual header.
+
+## Authored feature diagrams
+
+These diagrams illustrate observation locations using new schematic artwork. Each location was checked against the individual feature instruction. The artwork carries no scale or inferred dimensions.
+
+| Asset | Feature | Source locator | Measurement location |
+| --- | --- | --- | --- |
+| `fire-hydrant.svg` | Fire hydrant | SCDOT §5.06 FH, PDF and printed page 121 | Point on the hydrant closest to the road centerline |
+| `edge-of-pavement.svg` | Edge of pavement | SCDOT §5.06 EP, PDF and printed page 119 | Series of points on the pavement edge |
+| `toe-of-slope.svg` | Toe of slope | SCDOT §5.06 BS, PDF and printed page 111 | Series of points along the lower grade break |
+| `manhole-center.svg` | Storm, electric, gas, sanitary, telephone, water and unknown utility manholes | SCDOT §5.06 MHD, MHE, MHG (PDF and printed page 128), MHS, MHT, MHU, MHW (PDF and printed page 129) | Center of each manhole |
+| `ground-light.svg` | Ground light | SCDOT §5.06 FLT, PDF and printed page 121 | Center of the ground light |

@@ -1,13 +1,11 @@
 ---
 title: Survey & Geomatics Technical Manual
-description: Baseline documentation for survey and geomatics field and office review.
+description: Current survey and geomatics procedures and field codes.
 ---
 
-:::caution[Baseline Draft — Pending Technical Review]
-This manual has not been approved as an organizational standard. Applicable laws, regulations, project specifications and professional judgment govern survey work.
-:::
+Browse the current procedures and field codes and tell us what you would change.
 
-The manual is intended for survey and geomatics professionals supporting infrastructure and utility-scale renewable energy construction.
+The manual serves survey and geomatics professionals supporting infrastructure and utility-scale renewable energy construction. Applicable laws, regulations, project specifications and professional judgment govern survey work.
 
 ## Browse the manual
 

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Use the [field code index](/reference/feature-indexes/codes/) to identify a feature before coding it. Verify provisional assignments and recorded-only codes against the project coding configuration.
+Use the [field code index](/reference/feature-indexes/codes/) to identify a feature before coding it.
 
 ## Point and line descriptions
 
@@ -42,12 +42,8 @@ The first observation records an electric pull box where underground electric fi
 
 Include descriptive notes in the field code text after a space. The 64-character limit covers codes, commands and notes together. Text in a separate description field does not attach to the point in this field-to-finish workflow.
 
-When note text would generate unintended linework, prefix the note with an asterisk for office processing. The multiple-coding examples also describe a hyphen separator for notes. Confirm which separator the project configuration accepts before relying on it.
+When note text would generate unintended linework, prefix the note with an asterisk for office processing. Use the separator configured for the project when processing these notes.
 
 ```text
 FRB *5/8" W/CAP
 ```
-
-## Section and stakeout entries
-
-The section-work listings also contain `FIND` and `FND` for point finding and `STK` for stakeout. `VOID` is a recorded ignore-point entry. These entries have no physical feature definitions. Confirm their handling before using them in a project code configuration.

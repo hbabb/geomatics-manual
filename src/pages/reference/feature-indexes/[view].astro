@@ -24,12 +24,7 @@ export async function getStaticPaths() {
 }
 
 const { index, groups, codeGroups, previous, next } = Astro.props;
-const mode = {
-  "legacy-codes": "legacy",
-  descriptions: "description",
-} as const;
-const tableMode =
-  index.id in mode ? mode[index.id as keyof typeof mode] : "standard";
+const tableMode = index.id === "descriptions" ? "description" : "standard";
 ---
 
 <StarlightPage
@@ -54,16 +49,8 @@ const tableMode =
           .map(({ title, slug }) => ({ depth: 2, slug, text: title }))
   }
 >
-  {["dtm", "non-dtm", "conditional-dtm"].includes(index.id) && (
-    <p>DTM classification applies within the baseline coding standard.</p>
-  )}
   {index.id === "codes" && (
     <>
-      <p>
-        Confirm provisional codes before use. Recorded-only codes identify
-        historical or reference entries whose use as baseline inputs is
-        unverified.
-      </p>
       {codeGroups.map(({ heading, slug, entries }) => (
         <section aria-labelledby={slug}>
           <h2 id={slug}>{heading}</h2>
@@ -72,11 +59,10 @@ const tableMode =
               <tr>
                 <th scope="col">Code</th>
                 <th scope="col">Feature</th>
-                <th scope="col">Use</th>
               </tr>
             </thead>
             <tbody>
-              {entries.map(({ code, feature, use }) => (
+              {entries.map(({ code, feature }) => (
                 <tr>
                   <th scope="row">
                     <code>{code}</code>
@@ -84,7 +70,6 @@ const tableMode =
                   <td>
                     <a href={featureUrl(feature.id)}>{feature.data.title}</a>
                   </td>
-                  <td>{use}</td>
                 </tr>
               ))}
             </tbody>

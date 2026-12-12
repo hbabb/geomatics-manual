@@ -1,11 +1,10 @@
-import { codesForFeature, type LibraryRow } from "./feature-library";
+import type { LibraryRow } from "./feature-library";
 import { categories } from "./feature-schema";
 
 export const indexRoot = "/reference/feature-indexes/";
 
 const indexes = {
   codes: "Alphabetical field codes",
-  "legacy-codes": "Legacy numeric codes",
   descriptions: "Alphabetical feature descriptions",
   categories: "Features by category",
   points: "Point features",
@@ -22,9 +21,6 @@ export const indexLinks = Object.entries(indexes).map(([id, title]) => ({
 }));
 
 const numeric = new Intl.Collator("en", { numeric: true });
-const firstLegacy = (row: LibraryRow) =>
-  [...(row.baseline?.legacyCodes ?? [])].sort(numeric.compare)[0] ?? "";
-
 export function groupsForIndex(id: keyof typeof indexes, rows: LibraryRow[]) {
   switch (id) {
     case "categories":
@@ -35,11 +31,6 @@ export function groupsForIndex(id: keyof typeof indexes, rows: LibraryRow[]) {
           rows: rows.filter((row) => row.feature.data.category === slug),
         }))
         .filter((group) => group.rows.length);
-    case "legacy-codes":
-      rows = rows
-        .filter(firstLegacy)
-        .sort((a, b) => numeric.compare(firstLegacy(a), firstLegacy(b)));
-      break;
     case "descriptions":
       rows = [...rows].sort((a, b) =>
         a.feature.data.description.localeCompare(b.feature.data.description),
@@ -61,7 +52,7 @@ export function groupsForIndex(id: keyof typeof indexes, rows: LibraryRow[]) {
         "conditional-dtm": "conditional",
       }[id];
       rows = rows.filter(
-        (row) => row.baseline?.dtm?.classification === classification,
+        (row) => row.mapping.dtm?.classification === classification,
       );
       break;
     }
@@ -71,10 +62,10 @@ export function groupsForIndex(id: keyof typeof indexes, rows: LibraryRow[]) {
 
 export function groupFieldCodes(rows: LibraryRow[]) {
   const entries = rows
-    .flatMap((row) =>
-      codesForFeature(row).map((record) => ({
-        ...record,
-        feature: row.feature,
+    .flatMap(({ code, mapping, feature }) =>
+      [...new Set([code, ...mapping.aliases])].map((value) => ({
+        code: value,
+        feature,
       })),
     )
     .sort(
