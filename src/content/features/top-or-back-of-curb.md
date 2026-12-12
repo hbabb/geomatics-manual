@@ -9,6 +9,14 @@ sources:
     section: Main alphabetical and description tables
     pdfPages: 114, 116
 illustrations:
+  - image: ../../assets/features/field-photos/field-measurement-144-1.webp
+    alt: "Roadside curb showing points along the top of curb"
+    caption: "The marked observations illustrate a top-of-curb alignment."
+    source:
+      document: scdot
+      section: §5.06 individual feature illustration
+      pdfPages: "144"
+      printedPages: "144"
   - image: ../../assets/features/curb-back.svg
     alt: "Top and back edge of a concrete curb in section"
     caption: "The code describes the top or back of curb. Identify which edge is being collected."
