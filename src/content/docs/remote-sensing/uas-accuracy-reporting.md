@@ -1,28 +1,27 @@
 ---
 title: UAS accuracy reporting
-description: Solution comparisons, ground-control residuals and metadata reporting fields.
+description: Test final aerial mapping products and document accuracy claims.
 sidebar:
-  order: 3
+  order: 5
 ---
 
-Process and report one solution before referencing the ground control and another with the control referenced. Report the residual differences at the ground control. Retain applicable accuracy reports and a copy of the project deliverables under the source's ASPRS §7.12 reference.
+Report accuracy for each product you deliver. Preserve the existing practice of retaining the pre-control and controlled processing solutions and recording ground-control residuals where those solutions can be produced. Keep those residuals separate from independent validation of the final product.
 
-Under the 2014 reporting criteria below, use “tested to meet” only when comparison of the final product against independent checkpoints of higher accuracy verifies the stated accuracy class. Report accuracy statistics calculated from those checks separately from ground-control residuals. Use “produced to meet” when an established production process supports the stated class and independent testing was not performed.
+## Test and report the finished product
 
-## Horizontal metadata
+1. Identify the delivered files, product version, ASPRS edition, target classes, coordinate reference, units and testing method. Compare the finished product to the withheld [checkpoints](/remote-sensing/ground-targets-and-checkpoints/#independent-checkpoints).
+2. Record the checkpoint ID, coordinates, survey accuracy, land cover, product position, signed differences and any justified exclusions. Document how elevations were sampled from the delivered surface. Summarize the count, minimum, maximum, mean, median, standard deviation and RMSE for the applicable tests. Inspect spatial patterns before treating an isolated discrepancy as an outlier.
+3. Report the product-fit and checkpoint-survey components of error separately. Combine them in quadrature for the applicable horizontal and vertical product RMSE, following §7.12. For example, a vertical fit of 8 cm RMSE and checkpoint survey accuracy of 3 cm RMSE give a product vertical RMSE of about 8.54 cm. Report separate NVA and VVA results when both are tested. Use the horizontal and vertical product RMSE values to compute the 3D RMSE where specified.
+4. Compare the product results with the agreed acceptance criteria. Under Edition 2, report VVA as found unless the contract supplies a VVA threshold. Delineate and disclose low-confidence elevation areas, including coverage gaps or areas where vegetation restricts ground observations.
+5. Retain the accuracy report, control and checkpoint survey records, processing reports, low-confidence mapping and the corresponding deliverables. Include the edition, applicable accuracy class and measured results in the delivered metadata. Use centimeters for the ASPRS class and results.
 
-Apply the source metadata fields to digital orthophotography, planimetric data and elevation sets.
+## Choose the reporting claim
 
-| Product statement                          | Fields in the source                                                                                                                                                              |
-| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tested to meet the stated accuracy class   | Identify the cited 2014 standard and horizontal accuracy class in cm RMSEx/RMSEy. Record measured RMSEx and RMSEy in cm and the positional horizontal accuracy at 95% confidence. |
-| Produced to meet the stated accuracy class | Identify the cited 2014 standard and horizontal accuracy class in cm RMSEx/RMSEy. Record the associated horizontal accuracy in cm at 95% confidence.                              |
+| Evidence                                                                                                 | Report                                                                                                                                             |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Adequate independent sample and applicable accuracy criteria met                                         | Use the tested-to-meet statement for the applicable class and report the measured RMSE.                                                            |
+| Fewer than 30 independent checkpoints for an applicable test                                             | Use the reduced-sample statement in §7.16.1. Include the actual count and measured result. Use its production-class language only where justified. |
+| Independent testing was not performed and a documented, repeatable production process supports the class | Use the produced-to-meet statement in §7.16.2. Identify the supported class as a production claim.                                                 |
+| Result exceeds the agreed limit or evidence is insufficient                                              | Report what was measured and the limitation. Resolve with the project manager before issuing an acceptance claim.                                  |
 
-## Vertical metadata
-
-| Product statement                          | Fields in the source                                                                                                                                                                                                                    |
-| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tested to meet the stated accuracy class   | Identify the cited 2014 standard and RMSEz class in cm. Record actual nonvegetated vertical accuracy as RMSEz in cm and the associated value at 95% confidence. Record actual vegetated vertical accuracy in cm at the 95th percentile. |
-| Produced to meet the stated accuracy class | Identify the cited 2014 standard and RMSEz class in cm. Record the associated nonvegetated accuracy at 95% confidence and vegetated accuracy at the 95th percentile.                                                                    |
-
-Confirm the reporting standard and edition applicable to the project. The metadata requirements above remain under review and are unverified even if the 2014 edition applies.
+Use the applicable statement from the standard. Edition 2 reports positional accuracy in RMSE. Keep any separately required contract metrics identifiable by their own specification. See §§7.7–7.8, 7.12, 7.16 and Appendix C. [ASPRS positional accuracy standards](https://asprs.org/Main/Main/Standards/Positional-Accuracy-Standards.aspx)

@@ -12,7 +12,7 @@ The manual serves survey and geomatics professionals supporting infrastructure a
 - [General Standards](/standards/project-folder-structure/) covers project folders, file naming and point numbering.
 - [Survey Control](/control/general-control-requirements/) covers control networks, traverse, leveling and peg testing.
 - [Survey Procedures](/procedures/general-field-procedures/) covers survey preparation, boundary and topographic surveys, drainage, construction staking and pipeline surveys.
-- [Remote Sensing](/remote-sensing/uas-survey-control/) covers UAS control, ground targets, accuracy reporting, aerial mapping and mobile LiDAR.
+- [Remote Sensing](/remote-sensing/uas-survey-control/) covers UAV control and accuracy reporting, [aerial photogrammetry](/remote-sensing/uas-photogrammetry/), [aerial LiDAR](/remote-sensing/uas-lidar/) and mobile LiDAR.
 - [Equipment and Calibration](/equipment/instrument-calibration/) covers total stations, automatic levels and GPS field observations.
 - [Office Procedures](/office/field-documentation-and-downloads/) covers daily documentation, downloads, survey data and drawings.
 - [Field codes](/reference/feature-indexes/codes/), the [feature library](/field-collection/features/), and [linework commands](/reference/linework-commands/) cover field-to-finish coding.

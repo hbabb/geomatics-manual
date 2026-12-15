@@ -8,6 +8,8 @@
 
 ### Manual conversion
 
+- Added ASPRS-aligned aerial and UAV guides for photogrammetry and LiDAR. Updated the shared control, checkpoint and accuracy-reporting guidance.
+- Added federal cadastral survey, USGS 3DEP LiDAR, and federal orthoimagery and UAV calibration guidance.
 - Added boundary, topographic, drainage, staking, pipeline, office and subcontractor procedures.
 - Added equipment and software references, three historical Civil 3D workflows, and supplementary aerial, mobile LiDAR and roadway collection guidance.
 - Converted twelve form and checklist templates to printable reference pages.

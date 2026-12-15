@@ -44,9 +44,9 @@ Use the [numbered subsection locator](subsection-locator.md) for physical and pr
 | CEC §§4.9–4.10 | 24–26 | 19–21 | `control/traverse-calculations.md` | Published draft, source sketch and notation review open |
 | CEC §4.11 | 27–31 | 22–26 | `control/differential-leveling.md` | Published draft, scanned notes pending |
 | CEC §§4.12–4.13 | 32 | 27 | `control/peg-testing.md` | Published draft, embedded sketch pending technical approval |
-| CEC §§5.1–5.3 | 33–35 | 28–30 | `remote-sensing/uas-survey-control.md` | Published draft, accuracy citation review open |
-| CEC §§5.3, 5.5–5.6 | 33–39 | 28–34 | `remote-sensing/ground-targets-and-checkpoints.md` | Published draft, target photo and site imagery pending review |
-| CEC §5.4 | 36 | 31 | `remote-sensing/uas-accuracy-reporting.md` | Published draft, historical reporting reference |
+| CEC §§5.1–5.3 | 33–35 | 28–30 | `remote-sensing/uas-survey-control.md` | Field workflow retained; accuracy criteria updated in the UAV standards crosswalk |
+| CEC §§5.3, 5.5–5.6 | 33–39 | 28–34 | `remote-sensing/ground-targets-and-checkpoints.md` | Target placement examples retained; checkpoint criteria updated; source imagery pending review |
+| CEC §5.4 | 36 | 31 | `remote-sensing/uas-accuracy-reporting.md` | Reporting workflow retained; metadata claims updated; historical comparison preserved below |
 | CEC §6.1 | 40 | 35 | `equipment/total-station-field-procedures.md` | Published draft, prism and loop exception review open |
 | CEC §§6.2–6.3 | 40–41 | 35–36 | `equipment/instrument-calibration.md` | Published draft, equipment and organizational review open |
 | CEC §§7.1–7.2 | 42–46 | 37–41 | `equipment/gps-field-observations.md` | Published draft, confidence and equipment review open |
@@ -83,9 +83,22 @@ Use the [numbered subsection locator](subsection-locator.md) for physical and pr
 | SCDOT §§3.01–3.09 | 28–40 | 28–40 | `remote-sensing/mobile-lidar.md` | Supplementary agency overview; detailed mapping tables retained as source references |
 | CEC B01 exhibits 1–9 | 129–137 | Exhibit numbers 1–9 | `field-collection/linework-examples.md` | Eight source drawing crops and one redrawn, anonymized point example |
 
-The UAS accuracy reporting page clarifies the metadata selection criteria using §7.12, notes 4–5, of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=9) (PDF page 9, printed page A9). The metadata requirements remain unverified under [REV-025](review-register.md#rev-025), even when the project confirms that the 2014 edition applies.
+The static network page distinguishes the baseline observation minimum from static-only submission requirements in the [NGS OPUS Projects user guide, §2](https://geodesy.noaa.gov/OPUS-Projects/user_guide/section2.html).
 
-The UAS control page distinguishes independent checkpoints from aerial triangulation control using §§7.8–7.9 of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=8). The static network page distinguishes the baseline observation minimum from static-only submission requirements in the [NGS OPUS Projects user guide, §2](https://geodesy.noaa.gov/OPUS-Projects/user_guide/section2.html).
+## UAV standards crosswalk
+
+The updated pages apply the [ASPRS Positional Accuracy Standards for Digital Geospatial Data, Edition 2, Version 2 (2024)](https://asprs.org/Main/Main/Standards/Positional-Accuracy-Standards.aspx) and link to the applicable clauses and addenda. Page numbers in this table are printed standard pages. For aerial LiDAR density measurement, use the separately published [January 2025 ASPRS guidelines](https://www.asprs.org/Main/Main/Standards/Quantifying-Horizontal-Sampling-Density-of-Aerial-Lidar-Point-Cloud-Data.aspx).
+
+| Area | Prior practice and location | Updated standard and destination |
+| --- | --- | --- |
+| Ground control accuracy | CEC §§5.2–5.3, PDF 33 and 35 (printed 28 and 30), gives one-third of product RMSE with aircraft RTK and one-quarter without it, with 0.17 and 0.125 ft illustrations described at 95% confidence. | ASPRS §§7.9–7.13 and Appendix B.1, pp. 23–28 and 39. The UAV pages distinguish triangulation and calibration control from independent testing. Confirm the interpretation of the combined-product horizontal control equation before specifying differing horizontal and vertical targets. |
+| Ground survey workflow | CEC §5.3, PDF 35 (printed 30), calls for a three-hour static occupation, OPUS processing, 120 epochs for RTK targets, duplicate observations and a Trimble Business Center adjustment. | Kept in UAS survey control as field procedure minimums. ASPRS Addendum II informs field methods and survey accuracy reporting. The retained minimums do not establish that the points meet the required survey accuracy. |
+| Targets and test samples | CEC §§5.3, 5.5–5.6, PDF 34 and 36–39 (printed 29 and 31–34), specifies four corner targets, a center target, target examples and 20 independent checkpoints. | Ground targets and checkpoints retains starting geometry and target examples. ASPRS §§7.13–7.14, 7.16.1 and Appendix C.3, pp. 27–32 and 52–54, govern checkpoint placement, sample sizes and reduced-sample statements. |
+| Accuracy reporting | CEC §5.4, PDF 36 (printed 31), calls for before/after control solutions, GCP residuals, archives and 2014 metadata language. The latter cited 95% confidence and a VVA percentile. | UAS accuracy reporting retains processing diagnostics and separates them from final product testing. ASPRS §§7.4, 7.7–7.8, 7.12 and 7.16, pp. 19, 22–23, 25–27 and 29–32, govern RMSE, survey checkpoint uncertainty, NVA/VVA and reporting claims. |
+| Photogrammetry | CEC §§5.2–5.6, PDF 33–39, §9.4, PDF 55–56, and B06, PDF 119 and 124, cover UAS control and historical acquisition equipment and precision. | Aerial and UAV photogrammetry incorporates ASPRS Addendum III and Addendum V §A, pp. 110–134 and 159–174. Equipment models and legacy contour-based examples stay in the source record. |
+| LiDAR | CEC §§5.2–5.6, PDF 33–39, §9.4, PDF 56, and B06, PDF 119–120 and 125, cover UAS control, LiDAR equipment and historical precision. | Aerial and UAV LiDAR incorporates ASPRS Addendum IV and Addendum V §B, pp. 135–158 and 175–184. §§7.4 and 7.15 separate data internal precision from product accuracy. The 2025 density guide supplements sampling QA. |
+
+The [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=9), §7.12, notes 4–5 (PDF page 9, printed A9), remains the locator for the historical metadata comparison under REV-025. It does not set the updated UAV requirements.
 
 ## Field code and linework citations
 
@@ -101,3 +114,15 @@ The UAS control page distinguishes independent checkpoints from aerial triangula
 | Horizontal and vertical offsets and offset termination | CEC field coding memorandum and exhibit 9 | 127, 137 | Memorandum 2 and exhibit number 9 |
 | Section-work codes and specialized restoration codes | CEC alphabetical and description-sorted feature tables | 114, 116 | Unnumbered code sheets |
 | Ignore-point entry | SCDOT §5.06 | 107, 148 | 107, 148 |
+
+## Federal guidance
+
+Federal references supplement the existing workflows and apply according to the assigned authority or task order.
+
+| Topic | Federal source and locator | Manual destination and integration |
+| --- | --- | --- |
+| Public land survey and resurvey evidence | [BLM Manual of Surveying Instructions, 2009](https://www.blm.gov/sites/blm.gov/files/Manual_Of_Surveying_Instructions_2009.pdf), chapters VI–VII and IX; [BLM Land Records](https://www.blm.gov/services/land-records) | Federal cadastral surveys extends boundary reconnaissance and records research from CEC §8, PDF 47–52, with federal records, corner evaluation and official handoff context. |
+| Cadastral GNSS | [BLM PIM 2020-004](https://www.blm.gov/policy/pim-2020-004), Attachments 1 and 2; Attachment 2 Local and Network Accuracy tables and Supporting Information item 6 | Federal cadastral surveys links to the manual’s control planning and gives the applicable federal accuracy metrics. The independent ASPRS mapping test uses different statistics. |
+| 3DEP airborne LiDAR | [USGS Lidar Base Specification, 2025 rev. A](https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-online), Collection Requirements, Data Processing and Handling, Deliverables and Tables 1, 2, 4 and 6 | USGS 3DEP LiDAR builds on the aerial and UAV LiDAR procedure. It identifies selected QL2 criteria, the spacing discrepancy, checkpoint evidence and product delivery. |
+| National Geospatial Program orthoimagery | [USGS Techniques and Methods 11–B5, V1.0](https://pubs.usgs.gov/publication/tm11B5), Acquisition and Processing, Product Generation, Metadata and Quality Assessment and Testing | Federal aerial imagery and UAV calibration carries forward aerial imagery acquisition, inspection and delivery using the program specification where adopted. |
+| UAV imagery calibration | [USGS Open-File Report 2023–1033](https://pubs.usgs.gov/publication/ofr20231033), Radiometric Calibration, Geometric Data Quality and Additional Calibration Considerations | Federal aerial imagery and UAV calibration adds geometric quality checks and radiometric traceability to the ASPRS-aligned workflow. The research examples do not replace project accuracy testing. |
