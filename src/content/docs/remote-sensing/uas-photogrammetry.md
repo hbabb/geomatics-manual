@@ -16,6 +16,8 @@ Use the ASPRS photogrammetry guidance in Edition 2, Version 2 (2024), Addendum I
 
 ## Control and aerial triangulation
 
+The table applies to Edition 2, Version 2 (2024). For a 2014-edition contract, follow that edition’s §§7.7–7.8 and Annex B.1. [2014 ASPRS triangulation and control requirements](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=8)
+
 | Product                                   | Planning guidance                                                                                                                                                                                                                                                                                                                                       |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Orthoimagery or planimetry only           | Under §§7.9–7.10, plan aerial triangulation horizontal fit and ground-control horizontal RMSE within half the product’s target horizontal RMSE. The vertical limits for these two planning checks may be as large as the horizontal product target.                                                                                                     |
