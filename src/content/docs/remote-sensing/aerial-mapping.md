@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-This roadway mapping reference describes agency procurement and verification practices. Apply the project’s specified methods, accuracy class, control requirements and deliverables. For the manual’s UAS control procedures, see [UAS survey control](/remote-sensing/uas-survey-control/).
+This roadway mapping reference describes agency procurement and verification practices. Apply the project’s specified methods, accuracy class, control requirements and deliverables. For the updated ASPRS guidance, see [Aerial and UAV photogrammetry](/remote-sensing/uas-photogrammetry/) and [Aerial and UAV LiDAR](/remote-sensing/uas-lidar/).
 
 ## Choosing a collection method
 

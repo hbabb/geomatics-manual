@@ -51,7 +51,25 @@ export default defineConfig({
               : []),
           ],
         },
-        ...subjectGroup("Remote Sensing", "remote-sensing"),
+        {
+          label: "Remote Sensing",
+          items: [
+            {
+              label: "UAV Mapping",
+              items: [
+                { slug: "remote-sensing/uas-survey-control" },
+                { slug: "remote-sensing/ground-targets-and-checkpoints" },
+                { slug: "remote-sensing/uas-photogrammetry" },
+                { slug: "remote-sensing/uas-lidar" },
+                { slug: "remote-sensing/uas-accuracy-reporting" },
+              ],
+            },
+            { slug: "remote-sensing/aerial-mapping" },
+            { slug: "remote-sensing/usgs-3dep-lidar" },
+            { slug: "remote-sensing/federal-photogrammetry" },
+            { slug: "remote-sensing/mobile-lidar" },
+          ],
+        },
         ...subjectGroup("Office Procedures", "office"),
         ...subjectGroup("Quality Assurance and Quality Control", "quality"),
         ...subjectGroup("Software Workflows", "software"),

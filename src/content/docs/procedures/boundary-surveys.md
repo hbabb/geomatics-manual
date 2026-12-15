@@ -7,6 +7,8 @@ sidebar:
 
 ## Research
 
+For federal interest lands or work that relies on Public Land Survey System evidence, see [Federal cadastral surveys](/procedures/federal-cadastral-surveys/) for records, corner evidence and federal GNSS guidance.
+
 The following items are necessary to perform and complete a boundary survey and should be in the field folder and in the appropriate folder in the project file before the field crew leaves for the project site. These items include:
 
 1. HASP Plan
