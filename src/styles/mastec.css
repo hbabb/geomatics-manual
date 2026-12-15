@@ -1,5 +1,5 @@
 /* Palette and typography from the supplied Project Atlas design system. */
-:root:not([data-manual-theme="nord"]) {
+:root {
   --atlas-blue: #0057b8;
   --atlas-navy: #072037;
   --atlas-gray-dark: #58595b;
@@ -44,7 +44,7 @@
   --sl-color-bg-accent: var(--atlas-turquoise);
 }
 
-:root[data-theme="light"]:not([data-manual-theme="nord"]) {
+:root[data-theme="light"] {
   --sl-color-white: var(--atlas-navy);
   --sl-color-black: var(--atlas-white);
   --sl-color-gray-1: var(--atlas-navy);
@@ -65,69 +65,94 @@
   --sl-color-bg-accent: var(--atlas-blue);
 }
 
-:root:not([data-manual-theme="nord"]) header.header {
+:root header.header {
   border-bottom: 2px solid var(--atlas-citron);
 }
 
-:root:not([data-manual-theme="nord"])
-  header.header
-  :is(.site-title, starlight-theme-select label, #manual-theme-picker) {
+:root header.header :is(.site-title, starlight-theme-select label) {
   color: var(--atlas-white);
 }
 
-:root:not([data-manual-theme="nord"]) header.header #manual-theme-picker {
-  border-color: var(--atlas-gray-mid);
-  color-scheme: dark;
-}
-
-:root:not([data-manual-theme="nord"])
-  header.header
-  starlight-theme-select
-  option {
+:root header.header starlight-theme-select option {
   color: var(--atlas-white);
 }
 
-:root:not([data-manual-theme="nord"])
-  header.header
-  :is(a, button, select):focus-visible {
+:root header.header :is(a, button, select):focus-visible {
   outline-color: var(--atlas-citron);
 }
 
-:root:not([data-manual-theme="nord"]) header.header button[data-open-modal] {
+:root header.header button[data-open-modal] {
   border-radius: 2px;
 }
 
 @media (max-width: 49.999rem) {
-  :root:not([data-manual-theme="nord"]) header.header button[data-open-modal] {
+  :root header.header button[data-open-modal] {
     color: var(--atlas-white);
   }
 }
 
-:root[data-theme="light"]:not([data-manual-theme="nord"]) .content-panel {
+:root[data-theme="dark"] {
+  /* Atlas defines a light palette. Use its medium-dark gray for the dark reading surface. */
+  --sl-color-bg: var(--atlas-gray-dark);
+  --sl-color-bg-inline-code: var(--atlas-navy);
+}
+
+@media screen {
+  :root[data-theme="dark"] :is(.main-pane, .right-sidebar) {
+    /* Atlas blue and turquoise are too low-contrast on medium-dark gray. */
+    --sl-color-text-accent: var(--atlas-white);
+  }
+
+  :root[data-theme="dark"] .main-frame :focus-visible {
+    outline-color: var(--atlas-citron);
+  }
+}
+
+:root[data-theme="light"] .content-panel {
   background-color: var(--atlas-white);
 }
 
-:root:not([data-manual-theme="nord"])
-  .sl-markdown-content
-  :is(.starlight-aside, pre) {
+:root .pagination-links {
+  gap: 1.5rem;
+}
+
+:root .pagination-links a {
+  border-color: var(--atlas-border);
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+:root .pagination-links a:hover {
+  border-color: var(--sl-color-text-accent);
+}
+
+:root .pagination-links .link-title {
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+}
+
+:root .sl-markdown-content :is(.starlight-aside, pre) {
   border-radius: 2px;
 }
 
-:root[data-theme="light"]:not([data-manual-theme="nord"]) .starlight-aside {
+:root[data-theme="light"] .starlight-aside {
   background-color: var(--atlas-cream);
 }
 
-:root:not([data-manual-theme="nord"]) .starlight-aside--caution {
+:root .starlight-aside--caution {
   --sl-color-asides-border: var(--atlas-orange);
 }
 
-:root:not([data-manual-theme="nord"]) .starlight-aside--danger {
+:root .starlight-aside--danger {
   --sl-color-asides-border: var(--atlas-rust);
 }
 
 @media print {
-  :root:not([data-manual-theme="nord"]) {
+  :root,
+  :root[data-theme] {
     --sl-color-bg: var(--atlas-white);
+    --sl-color-bg-inline-code: var(--atlas-background);
+    --sl-color-text-accent: var(--atlas-blue);
     --sl-color-text: var(--atlas-navy);
     --sl-color-white: var(--atlas-navy);
   }
