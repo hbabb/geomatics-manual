@@ -2,7 +2,6 @@ import { globSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import starlight from "@astrojs/starlight";
 import { defineConfig } from "astro/config";
-import starlightThemeNord from "starlight-theme-nord";
 
 const docsDirectory = fileURLToPath(
   new URL("./src/content/docs/", import.meta.url),
@@ -22,12 +21,9 @@ export default defineConfig({
   integrations: [
     starlight({
       title: "Survey & Geomatics Technical Manual",
-      plugins: [starlightThemeNord()],
       customCss: ["./src/styles/custom.css", "./src/styles/mastec.css"],
       components: {
-        Search: "./src/components/SearchAndTheme.astro",
         PageTitle: "./src/components/ManualPageTitle.astro",
-        ThemeProvider: "./src/components/ManualThemeProvider.astro",
       },
       sidebar: [
         { label: "Manual overview", link: "/" },
