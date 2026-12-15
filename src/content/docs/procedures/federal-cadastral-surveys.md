@@ -23,7 +23,7 @@ For assignments governed by BLM PIM 2020-004, Attachment 1 governs the GNSS fiel
 | Cadastral project control     | Less than 0.025 m               | Less than 0.050 m                 |
 | Cadastral corner measurements | Less than 0.050 m               | Less than 0.100 m                 |
 
-These are the limits printed in the Attachment 2 tables. Local accuracy describes the position relative to nearby directly connected points. Network accuracy describes the tie to the reference system. Confirm with the agency how to evaluate a result exactly at a table limit, particularly where the supporting text for certain corner measurements uses inclusive wording. [BLM PIM 2020-004 and its attachments](https://www.blm.gov/policy/pim-2020-004)
+These are the limits printed in the Attachment 2 tables. Local accuracy describes the position relative to nearby directly connected points. Network accuracy describes the tie to the National Spatial Reference System (NSRS). Confirm with the agency how to evaluate a result exactly at a table limit. Supporting Information items 3–6 use inclusive wording in the adjustment examples. [BLM PIM 2020-004 and its attachments](https://www.blm.gov/policy/pim-2020-004)
 
 ## Review and handoff
 

@@ -7,6 +7,10 @@ sidebar:
 
 Report accuracy for each product you deliver. Preserve the existing practice of retaining the pre-control and controlled processing solutions and recording ground-control residuals where those solutions can be produced. Keep those residuals separate from independent validation of the final product.
 
+## Reporting by contract edition
+
+Use the calculation and claim guidance below for ASPRS Edition 2, Version 2 (2024). For contracts citing the 2014 edition, follow its §§7.4 and 7.12 and Annex C.7. Under that edition, report VVA as the 95th percentile of the absolute elevation differences at vegetated checkpoints, rather than VVA RMSE. Use the 2014 sample sizes and reporting statements for those contracts. [2014 ASPRS vertical accuracy reporting](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=20)
+
 ## Test and report the finished product
 
 1. Identify the delivered files, product version, ASPRS edition, target classes, coordinate reference, units and testing method. Compare the finished product to the withheld [checkpoints](/remote-sensing/ground-targets-and-checkpoints/#independent-checkpoints).
