@@ -40,6 +40,13 @@ Curb, gutter and two sidewalk edges.
 6498  GU1 E
 ```
 
+The drawing stops showing the sidewalk figures at points 6495 and 6496 without end commands. These are historical callouts. If those are the final observations in the field, use the field descriptions below to end the corresponding figures.
+
+```text
+6495  EW2 E
+6496  EW1 E
+```
+
 A closed island can start at different observed points. The two examples use separate curb and gutter figures and preserve the starts, curve transitions and ends in observation order.
 
 ![Two curb and gutter island examples with different starting observations.](../../../assets/images/procedures/linework-exhibit-3.webp)
