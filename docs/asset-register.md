@@ -169,3 +169,40 @@ These assets reproduce individual feature illustrations from SCDOT §5.06. PDF p
 | `field-measurement-151-3.webp` | 151 | TW |
 | `field-measurement-152-1.webp` | 152 | WBX |
 | `field-measurement-152-3.webp` | 152 | GND |
+
+## Procedure and form conversion
+
+The authored `stream-five-point-section.svg` accompanies Topographic surveys. It is a schematic of the five observation positions in CEC §9.12 (PDF 59, printed 54). Its labels and observation sequence were checked against the paragraph. It carries no dimensions and does not reproduce the original dimensional drawings on PDF 62–66. The app preview can be used for professional review. The original sketches, reports and diagrams are tracked under REV-048. The 12 Attachment A form and checklist templates were converted into printable tables. The consolidated fieldwork form credits Donald G. Groesser, PLS, March 2020, in the supplied source.
+
+The following extracted assets were visually checked against the rendered pages for retained labels and geometry. Crops omit the original headers, footers and branded title blocks. Peer technical applicability review is open. The agency figure captions listed below show no separate asset credit. See REV-001 for manual reuse authorization.
+
+| Asset | Source | PDF page | Printed page or exhibit | App page |
+| --- | --- | --- | --- | --- |
+| stream-standard-sections.webp | CEC Survey Manual | 62 | 57 | Topographic surveys |
+| round-box-culvert-and-bridge.webp | CEC Survey Manual | 63 | 58 | Drainage structures and inverts |
+| complex-channel-and-culvert.webp | CEC Survey Manual | 64 | 59 | Drainage structures and inverts |
+| wingwall-locations.webp | CEC Survey Manual | 65 | 60 | Drainage structures and inverts |
+| wingwall-headwall.webp | CEC Survey Manual | 66 | 61 | Drainage structures and inverts |
+| stake-hub-cut-sheet.webp | CEC Survey Manual | 74 | 69 | Stake marking |
+| stake-hub-grade.webp | CEC Survey Manual | 75 | 70 | Stake marking |
+| stake-lath-grade.webp | CEC Survey Manual | 76 | 71 | Stake marking |
+| curb-inlet-staking.webp | CEC Survey Manual | 77 | 72 | Stake marking |
+| fire-hydrant-staking.webp | CEC Survey Manual | 78 | 73 | Stake marking |
+| roadway-breaklines-section.webp | SCDOT Preconstruction Survey Manual, Figure 35 | 74 | 74 | Roadway and drainage collection |
+| narrow-outfall-section.webp | SCDOT Preconstruction Survey Manual, Figure 41 | 77 | 77 | Roadway and drainage collection |
+| narrow-outfall-photo.webp | SCDOT Preconstruction Survey Manual, Figure 42 | 77 | 77 | Roadway and drainage collection |
+| wide-outfall-section.webp | SCDOT Preconstruction Survey Manual, Figure 43 | 78 | 78 | Roadway and drainage collection |
+| wide-outfall-photo.webp | SCDOT Preconstruction Survey Manual, Figure 44 | 78 | 78 | Roadway and drainage collection |
+| linework-exhibit-1.webp | CEC field coding memo | 129 | Exhibit 1 | Illustrated linework examples |
+| linework-exhibit-2.webp | CEC field coding memo | 130 | Exhibit 2 | Illustrated linework examples |
+| linework-exhibit-3.webp | CEC field coding memo | 131 | Exhibit 3 | Illustrated linework examples |
+| linework-exhibit-4.webp | CEC field coding memo | 132 | Exhibit 4 | Illustrated linework examples |
+| linework-exhibit-5.webp | CEC field coding memo | 133 | Exhibit 5 | Illustrated linework examples |
+| linework-exhibit-6.webp | CEC field coding memo | 134 | Exhibit 6 | Illustrated linework examples |
+| linework-exhibit-7.webp | CEC field coding memo | 135 | Exhibit 7 | Illustrated linework examples |
+| linework-exhibit-9.webp | CEC field coding memo | 137 | Exhibit 9 | Illustrated linework examples |
+| found-rebar-description.svg | CEC field coding memo | 136 | Exhibit 8 | Illustrated linework examples; redrawn point example with the identification stamp omitted |
+| building-field-sketch.webp | CEC Survey Manual | 61 | 56 | Topographic surveys. Cropped off project title, number and author. Removed the building address from the sketch. |
+| stakeout-tolerance-report.webp | CEC Survey Manual | 72 | 67 | Construction staking. Removed project name and creation date. Retained shown measurements and settings. |
+| staking-field-notes.webp | CEC Survey Manual | 73 | 68 | Construction staking. Rotated the field spread. Masked project file identifiers and identifying header entries. |
+| pipeline-staking-detail.webp | CEC Survey Manual | 83 | 78 | Oil and gas pipeline surveys. Cropped to the drawing and rotated. No separate asset credit or project title is visible. |

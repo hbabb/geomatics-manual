@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+  <rect width="720" height="260" fill="#fff"/>
+  <path d="M20 72 H124 L240 171 L360 218 L480 171 L596 72 H700" fill="none" stroke="#072037" stroke-width="4"/>
+  <path d="M124 42V68 M240 126V166 M360 172V212 M480 126V166 M596 42V68" fill="none" stroke="#a01724" stroke-width="2" stroke-dasharray="5 4"/>
+  <g fill="#fff" stroke="#a01724" stroke-width="4">
+    <circle cx="124" cy="72" r="6"/>
+    <circle cx="240" cy="171" r="6"/>
+    <circle cx="360" cy="218" r="6"/>
+    <circle cx="480" cy="171" r="6"/>
+    <circle cx="596" cy="72" r="6"/>
+  </g>
+  <g fill="#072037" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <text x="124" y="32">1. Top of bank</text>
+    <text x="240" y="116">2. Bottom of bank</text>
+    <text x="360" y="161">3. Centerline / flowline</text>
+    <text x="480" y="116">4. Bottom of bank</text>
+    <text x="596" y="32">5. Top of bank</text>
+    <text x="360" y="246" font-size="14">Schematic section. No scale.</text>
+  </g>
+</svg>
