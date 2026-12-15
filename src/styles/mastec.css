@@ -7,7 +7,6 @@
   --atlas-border: #d1d3d4;
   --atlas-background: #eaeaea;
   --atlas-white: #fff;
-  --atlas-turquoise: #00d6d6;
   --atlas-citron: #d0df00;
   --atlas-orange: #ff5b24;
   --atlas-rust: #b2491b;
@@ -18,33 +17,35 @@
   --sl-text-h1: 2rem;
   --sl-text-h2: 1.5rem;
   --sl-text-h3: 1.125rem;
+  --atlas-page-surface: var(--atlas-gray-dark);
   --sl-color-bg-nav: var(--atlas-navy);
   --sl-color-hairline: var(--atlas-border);
   --sl-color-hairline-shade: var(--atlas-border);
   --sl-color-hairline-light: var(--atlas-gray-mid);
 
   --sl-color-white: var(--atlas-white);
-  --sl-color-black: var(--atlas-navy);
+  --sl-color-black: var(--atlas-gray-dark);
   --sl-color-gray-1: var(--atlas-white);
   --sl-color-gray-2: var(--atlas-background);
   --sl-color-gray-3: var(--atlas-border);
   --sl-color-gray-4: var(--atlas-gray-mid);
   --sl-color-gray-5: var(--atlas-gray-dark);
-  --sl-color-gray-6: var(--atlas-navy);
-  --sl-color-gray-7: var(--atlas-navy);
-  --sl-color-bg: var(--atlas-navy);
-  --sl-color-bg-sidebar: var(--atlas-navy);
+  --sl-color-gray-6: var(--atlas-gray-dark);
+  --sl-color-gray-7: var(--atlas-gray-dark);
+  --sl-color-bg: var(--atlas-page-surface);
+  --sl-color-bg-sidebar: var(--atlas-gray-dark);
   --sl-color-bg-inline-code: var(--atlas-gray-dark);
   --sl-color-text: var(--atlas-background);
-  --sl-color-accent-low: var(--atlas-navy);
-  --sl-color-accent: var(--atlas-blue);
-  --sl-color-accent-high: var(--atlas-turquoise);
-  --sl-color-text-accent: var(--atlas-turquoise);
-  --sl-color-text-invert: var(--atlas-navy);
-  --sl-color-bg-accent: var(--atlas-turquoise);
+  --sl-color-accent-low: var(--atlas-gray-dark);
+  --sl-color-accent: var(--atlas-gray-mid);
+  --sl-color-accent-high: var(--atlas-white);
+  --sl-color-text-accent: var(--atlas-white);
+  --sl-color-text-invert: var(--atlas-gray-dark);
+  --sl-color-bg-accent: var(--atlas-white);
 }
 
 :root[data-theme="light"] {
+  --atlas-page-surface: var(--atlas-white);
   --sl-color-white: var(--atlas-navy);
   --sl-color-black: var(--atlas-white);
   --sl-color-gray-1: var(--atlas-navy);
@@ -54,11 +55,12 @@
   --sl-color-gray-5: var(--atlas-border);
   --sl-color-gray-6: var(--atlas-background);
   --sl-color-gray-7: var(--atlas-white);
-  --sl-color-bg: var(--atlas-background);
+  --sl-color-bg: var(--atlas-page-surface);
   --sl-color-bg-sidebar: var(--atlas-white);
   --sl-color-bg-inline-code: var(--atlas-background);
   --sl-color-text: var(--atlas-navy);
   --sl-color-accent-low: var(--atlas-background);
+  --sl-color-accent: var(--atlas-blue);
   --sl-color-accent-high: var(--atlas-blue);
   --sl-color-text-accent: var(--atlas-blue);
   --sl-color-text-invert: var(--atlas-white);
@@ -91,25 +93,22 @@
   }
 }
 
-:root[data-theme="dark"] {
-  /* Atlas defines a light palette. Use its medium-dark gray for the dark reading surface. */
-  --sl-color-bg: var(--atlas-gray-dark);
-  --sl-color-bg-inline-code: var(--atlas-navy);
-}
-
 @media screen {
-  :root[data-theme="dark"] :is(.main-pane, .right-sidebar) {
-    /* Atlas blue and turquoise are too low-contrast on medium-dark gray. */
-    --sl-color-text-accent: var(--atlas-white);
+  :root .main-pane main {
+    padding-block-start: 1.5rem;
+  }
+
+  :root .content-panel {
+    background-color: var(--atlas-page-surface);
+  }
+
+  :root mobile-starlight-toc {
+    --sl-color-bg-nav: var(--sl-color-bg-sidebar);
   }
 
   :root[data-theme="dark"] .main-frame :focus-visible {
     outline-color: var(--atlas-citron);
   }
-}
-
-:root[data-theme="light"] .content-panel {
-  background-color: var(--atlas-white);
 }
 
 :root .pagination-links {
