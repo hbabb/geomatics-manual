@@ -91,14 +91,44 @@
   }
 }
 
+:root[data-theme="dark"] {
+  /* Atlas defines a light palette. Use its medium-dark gray for the dark reading surface. */
+  --sl-color-bg: var(--atlas-gray-dark);
+  --sl-color-bg-inline-code: var(--atlas-navy);
+}
+
 @media screen {
-  :root[data-theme="dark"] .content-panel {
-    background-color: #4e4e4e;
+  :root[data-theme="dark"] :is(.main-pane, .right-sidebar) {
+    /* Atlas blue and turquoise are too low-contrast on medium-dark gray. */
+    --sl-color-text-accent: var(--atlas-white);
+  }
+
+  :root[data-theme="dark"] .main-frame :focus-visible {
+    outline-color: var(--atlas-citron);
   }
 }
 
 :root[data-theme="light"] .content-panel {
   background-color: var(--atlas-white);
+}
+
+:root .pagination-links {
+  gap: 1.5rem;
+}
+
+:root .pagination-links a {
+  border-color: var(--atlas-border);
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+:root .pagination-links a:hover {
+  border-color: var(--sl-color-text-accent);
+}
+
+:root .pagination-links .link-title {
+  font-size: 1.125rem;
+  line-height: 1.5rem;
 }
 
 :root .sl-markdown-content :is(.starlight-aside, pre) {
