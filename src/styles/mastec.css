@@ -117,8 +117,11 @@
 }
 
 @media print {
-  :root {
+  :root,
+  :root[data-theme] {
     --sl-color-bg: var(--atlas-white);
+    --sl-color-bg-inline-code: var(--atlas-background);
+    --sl-color-text-accent: var(--atlas-blue);
     --sl-color-text: var(--atlas-navy);
     --sl-color-white: var(--atlas-navy);
   }
