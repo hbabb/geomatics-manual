@@ -161,7 +161,7 @@ Download the raw data for all survey work, including topographic surveys (not ju
 
 1. A horizontal and vertical check shot MUST BE RECORDED at each setup to at least two separate traverse points, beginning and ending every setup.
 2. If using GPS for the topographic locations a horizontal and vertical check MUST BE RECORDED to at the beginning and end of each survey session.
-3. If multiple survey instruments or GPS rovers are being used, survey staff need to communicate to each other the accuracy of their check shots to make sure their results are similar. If a check shot is beyond acceptable tolerance (listed as ±0.03–0.05 with no unit stated), call the survey project manager before proceeding.
+3. If multiple survey instruments or GPS rovers are being used, survey staff need to communicate to each other the accuracy of their check shots to make sure their results are similar. Confirm the horizontal and vertical check-shot limits and their units with the survey project manager before collection. The historical range of ±0.03–0.05 has no stated unit or single acceptance limit. If a check exceeds a confirmed limit, contact the survey project manager before proceeding.
 
 ## Stream cross-sections
 

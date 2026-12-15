@@ -15,30 +15,30 @@ sidebar:
 
 ## Sanitary
 
-| Need | Done | Initials | Check                             |
-| ---- | ---- | -------- | --------------------------------- |
-|      |      |          | Plan Set                          |
-| ☐    | ☐    |          | Current & Signed (2 copies)       |
-|      |      |          | Profile Sheet                     |
-| ☐    | ☐    |          | Top Curb Elevation                |
-| ☐    | ☐    |          | Grading Plan                      |
-| ☐    | ☐    |          | Inverts                           |
-| ☐    | ☐    |          | Slopes                            |
-| ☐    | ☐    |          | Stationing                        |
-|      |      |          | Manhole Location                  |
-| ☐    | ☐    |          | Confirm Location on Lot           |
-|      |      |          | Laterals                          |
-| ☐    | ☐    |          | EOS Elevation                     |
-| ☐    | ☐    |          | Depth to Road Profile             |
-| ☐    | ☐    |          | Point on Actual Location          |
-| ☐    | ☐    |          | 10 Offset To Actual               |
-| ☐    | ☐    |          | Lot Corner Finish Grade Elevation |
-|      |      |          | Plan/Profile                      |
-| ☐    | ☐    |          | Calculate 50 Ft. Station Inverts  |
-|      |      |          | Manholes                          |
-| ☐    | ☐    |          | Centerline of Manhole             |
-| ☐    | ☐    |          | Offset to In/Out                  |
-| ☐    | ☐    |          | Offset Distance (Minimum 10 Ft.)  |
+| Need | Done | Initials | Check                                                                                                                                  |
+| ---- | ---- | -------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+|      |      |          | Plan Set                                                                                                                               |
+| ☐    | ☐    |          | Current & Signed (2 copies)                                                                                                            |
+|      |      |          | Profile Sheet                                                                                                                          |
+| ☐    | ☐    |          | Top Curb Elevation                                                                                                                     |
+| ☐    | ☐    |          | Grading Plan                                                                                                                           |
+| ☐    | ☐    |          | Inverts                                                                                                                                |
+| ☐    | ☐    |          | Slopes                                                                                                                                 |
+| ☐    | ☐    |          | Stationing                                                                                                                             |
+|      |      |          | Manhole Location                                                                                                                       |
+| ☐    | ☐    |          | Confirm Location on Lot                                                                                                                |
+|      |      |          | Laterals                                                                                                                               |
+| ☐    | ☐    |          | EOS Elevation                                                                                                                          |
+| ☐    | ☐    |          | Depth to Road Profile                                                                                                                  |
+| ☐    | ☐    |          | Point on Actual Location                                                                                                               |
+| ☐    | ☐    |          | Offset 10 from actual location. The unit is unspecified. Confirm it with the survey project manager before preparing the staking data. |
+| ☐    | ☐    |          | Lot Corner Finish Grade Elevation                                                                                                      |
+|      |      |          | Plan/Profile                                                                                                                           |
+| ☐    | ☐    |          | Calculate 50 Ft. Station Inverts                                                                                                       |
+|      |      |          | Manholes                                                                                                                               |
+| ☐    | ☐    |          | Centerline of Manhole                                                                                                                  |
+| ☐    | ☐    |          | Offset to In/Out                                                                                                                       |
+| ☐    | ☐    |          | Offset Distance (Minimum 10 Ft.)                                                                                                       |
 
 ## Storm
 

@@ -64,26 +64,28 @@ sidebar:
 
 ## Minimum Office Work
 
-| Need | Done | Initials | Check                                                                             |
-| ---- | ---- | -------- | --------------------------------------------------------------------------------- |
-| ☐    | ☐    |          | 35. Close Traverse and adjustment (least squares required in ALTA Standards)      |
-| ☐    | ☐    |          | 36. Convert coordinate values from grid to ground on large traverses / boundaries |
-| ☐    | ☐    |          | 37. Review with P.S.                                                              |
-| ☐    | ☐    |          | 38. Add boundary ties and deed reference information                              |
-| ☐    | ☐    |          | 39. Calculate boundary                                                            |
-| ☐    | ☐    |          | 40. Review boundary decisions with P.S.                                           |
-| ☐    | ☐    |          | 41. Prepare coordinate sheet                                                      |
-| ☐    | ☐    |          | 42. Prepare final survey map                                                      |
-| ☐    | ☐    |          | 43. Review with P.S.                                                              |
-| ☐    | ☐    |          | 44. Run Parcel Closure for new descriptions                                       |
-| ☐    | ☐    |          | 45. Write legal description                                                       |
-| ☐    | ☐    |          | 46. Plot Title Commitment information                                             |
-| ☐    | ☐    |          | 47. Flood zone information                                                        |
-| ☐    | ☐    |          | 48. Make field check                                                              |
-| ☐    | ☐    |          | 49. Send to County Engineer for description approval (if applicable)              |
-| ☐    | ☐    |          | 50. Review utility plans                                                          |
-| ☐    | ☐    |          | 51. Check Table “A” Items against proposal                                        |
-| ☐    | ☐    |          | 52. Proper certification                                                          |
-| ☐    | ☐    |          | 53. Internal review with P.S. (peer review)                                       |
-| ☐    | ☐    |          | 54. Other                                                                         |
-| ☐    | ☐    |          | 55. Deliver to client                                                             |
+Confirm which ALTA/NSPS edition and adjustment method apply to the project. The 2026 standard, §3.E.i, permits estimating relative positional precision from the full covariance matrix as an alternative to a correctly weighted least-squares adjustment. [2026 ALTA/NSPS standard](https://alta.org/policies-and-standards/policy-forms/download?formID=721&type=pdf#page=2)
+
+| Need | Done | Initials | Check                                                                                             |
+| ---- | ---- | -------- | ------------------------------------------------------------------------------------------------- |
+| ☐    | ☐    |          | 35. Close and adjust the traverse. The historical checklist specifies a least-squares adjustment. |
+| ☐    | ☐    |          | 36. Convert coordinate values from grid to ground on large traverses / boundaries                 |
+| ☐    | ☐    |          | 37. Review with P.S.                                                                              |
+| ☐    | ☐    |          | 38. Add boundary ties and deed reference information                                              |
+| ☐    | ☐    |          | 39. Calculate boundary                                                                            |
+| ☐    | ☐    |          | 40. Review boundary decisions with P.S.                                                           |
+| ☐    | ☐    |          | 41. Prepare coordinate sheet                                                                      |
+| ☐    | ☐    |          | 42. Prepare final survey map                                                                      |
+| ☐    | ☐    |          | 43. Review with P.S.                                                                              |
+| ☐    | ☐    |          | 44. Run Parcel Closure for new descriptions                                                       |
+| ☐    | ☐    |          | 45. Write legal description                                                                       |
+| ☐    | ☐    |          | 46. Plot Title Commitment information                                                             |
+| ☐    | ☐    |          | 47. Flood zone information                                                                        |
+| ☐    | ☐    |          | 48. Make field check                                                                              |
+| ☐    | ☐    |          | 49. Send to County Engineer for description approval (if applicable)                              |
+| ☐    | ☐    |          | 50. Review utility plans                                                                          |
+| ☐    | ☐    |          | 51. Check Table “A” Items against proposal                                                        |
+| ☐    | ☐    |          | 52. Proper certification                                                                          |
+| ☐    | ☐    |          | 53. Internal review with P.S. (peer review)                                                       |
+| ☐    | ☐    |          | 54. Other                                                                                         |
+| ☐    | ☐    |          | 55. Deliver to client                                                                             |

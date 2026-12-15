@@ -35,22 +35,22 @@ Notes RE: GENERAL: ____
 
 ## Control
 
-| Need | Done | Initials | Check                                                                                                                           |
-| ---- | ---- | -------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| ☐    | ☐    |          | Horiz. Datum: ☐ NAD27 ☐ NAD83(2011) ☐ NATRF2022 ☐ Local / Other ____                                                            |
-| ☐    | ☐    |          | Projection: ☐ SPCS/Zone: ____ ☐ UTM/Zone:____ ☐ Local / Other: ____                                                             |
-| ☐    | ☐    |          | Units: ☐ U.S. Survey feet ☐ International Standard feet ☐ Meters                                                                |
-| ☐    | ☐    |          | H. Control Method: (GPS) ☐ Static ☐ VRS ☐ RTK/Known ☐ Calibrated (STS) ☐ Known ☐ from GPS ☐ Assumed                             |
-| ☐    | ☐    |          | Vert. Datum: ☐ NGVD29 ☐ NAVD88 ☐ NAPGD2022 ☐ Local / Other ____                                                                 |
-| ☐    | ☐    |          | GEOID: ☐ GEOID12A/12B ☐ GEOID18 ☐ GEOID2022 ☒ N/A                                                                               |
-| ☐    | ☐    |          | V. Control Method: (GPS) ☐ Static ☐ VRS ☐ RTK/Known ☐ Calibrated (STS) ☐ Known ☐ from GPS ☐ Assumed (Level) ☐ Optical ☐ Digital |
-| ☐    | ☐    |          | Datum Confirmed: ☐ 2nd GPS Static ☐ GPS Rapid Static ☐ VRS ☐ RTK or STS/Known                                                   |
-| ☐    | ☐    |          | Control Monuments: Horiz. ____ Frequency: ____ ____ Vert. ____ Frequency: ____                                                  |
-| ☐    | ☐    |          | Set and DESCRIBE a minimum of three (3) benchmarks for topographic survey                                                       |
-| ☐    | ☐    |          | Set perimeter site control for contractor use                                                                                   |
-| ☐    | ☐    |          | Redundant Observations on all secondary control points located with GPS                                                         |
-| ☐    | ☐    |          | Closed traverse for secondary horizontal control set with survey total station (STS)                                            |
-| ☐    | ☐    |          | Closed bench circuit for secondary vertical control set with optical or digital level                                           |
+| Need | Done | Initials | Check                                                                                                                                                        |
+| ---- | ---- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ☐    | ☐    |          | Horiz. Datum: ☐ NAD27 ☐ NAD83(2011) ☐ NATRF2022 ☐ Local / Other ____                                                                                         |
+| ☐    | ☐    |          | Projection: ☐ SPCS/Zone: ____ ☐ UTM/Zone:____ ☐ Local / Other: ____                                                                                          |
+| ☐    | ☐    |          | Units: ☐ U.S. Survey feet ☐ International Standard feet ☐ Meters                                                                                             |
+| ☐    | ☐    |          | H. Control Method: (GPS) ☐ Static ☐ VRS ☐ RTK/Known ☐ Calibrated (STS) ☐ Known ☐ from GPS ☐ Assumed                                                          |
+| ☐    | ☐    |          | Vert. Datum: ☐ NGVD29 ☐ NAVD88 ☐ NAPGD2022 ☐ Local / Other ____                                                                                              |
+| ☐    | ☐    |          | GEOID: ☐ GEOID12A/12B ☐ GEOID18 ☐ GEOID2022 ☐ N/A                                                                                                            |
+| ☐    | ☐    |          | V. Control Method: (GPS) ☐ Static ☐ VRS ☐ RTK/Known ☐ Calibrated (STS) ☐ Known ☐ from GPS ☐ Assumed (Level) ☐ Optical ☐ Digital                              |
+| ☐    | ☐    |          | Datum Confirmed: ☐ 2nd GPS Static ☐ GPS Rapid Static ☐ VRS ☐ RTK or STS/Known                                                                                |
+| ☐    | ☐    |          | Control Monuments: Horiz. ____ Frequency: ____ ____ Vert. ____ Frequency: ____                                                                               |
+| ☐    | ☐    |          | Set and describe at least three permanent benchmarks on or immediately adjacent to the topographic site. Property corners and traverse nails are unsuitable. |
+| ☐    | ☐    |          | Set perimeter site control for contractor use                                                                                                                |
+| ☐    | ☐    |          | Redundant Observations on all secondary control points located with GPS                                                                                      |
+| ☐    | ☐    |          | Closed traverse for secondary horizontal control set with survey total station (STS)                                                                         |
+| ☐    | ☐    |          | Closed bench circuit for secondary vertical control set with optical or digital level                                                                        |
 
 Notes RE: CONTROL: ____
 
