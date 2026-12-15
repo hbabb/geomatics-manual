@@ -1,6 +1,6 @@
-# Proposed source mapping
+# Source mapping
 
-Paths are proposed Starlight documentation groups. The subject-level map records the proposed scope. The draft page map below records the pages currently available in the app.
+Paths are proposed Starlight documentation groups. The subject-level map records the proposed scope. The draft page map below records the pages available in the app after a successful build.
 
 | Source | Sections and physical pages | Proposed destination |
 | --- | --- | --- |
@@ -51,6 +51,37 @@ Use the [numbered subsection locator](subsection-locator.md) for physical and pr
 | CEC §§6.2–6.3 | 40–41 | 35–36 | `equipment/instrument-calibration.md` | Published draft, equipment and organizational review open |
 | CEC §§7.1–7.2 | 42–46 | 37–41 | `equipment/gps-field-observations.md` | Published draft, confidence and equipment review open |
 | CEC §7.1 items 4–6 | 43–45 | 38–40 | `equipment/gps-offsets.md` | Published draft, four source diagrams pending technical approval |
+| CEC §8.1–8.5 | 47–52 | 42–47 | `procedures/boundary-surveys.md` | Text migrated; boundary access language and monument marking require applicability review |
+| CEC §§9.1–9.7, 9.9–9.13 | 53–59 | 48–54 | `procedures/topographic-surveys.md` | Text migrated; coverage, mapping-grade elevation, rod-height and check-unit issues open |
+| CEC §9.8 | 57–58 | 52–53 | `procedures/drainage-structures.md` | Text migrated; entry instructions require safety review |
+| CEC §§9.9–9.12 examples | 60–66 | 55–61 | `procedures/topographic-surveys.md` | Five-point schematic and standard channel, culvert, bridge and wall drawings migrated; building sketch anonymized; identified site sketch pending redaction |
+| CEC §§10.1–10.6 | 67–71 | 62–66 | `procedures/construction-staking.md` | Text migrated; applicable accessibility criteria and control wording require review |
+| CEC §10.6 examples | 72–73 | 67–68 | `procedures/construction-staking.md` | Anonymized report and field-note crops migrated |
+| CEC §10.7 | 74–78 | 69–73 | `procedures/stake-marking.md` | Text and five source drawings migrated; drawing applicability review open |
+| CEC §§11.1–11.4 | 79–84 | 74–79 | `procedures/pipeline-surveys.md` | Text migrated with client identification removed; example sketch migrated; safety and access review open |
+| CEC §12 | 85–86 | 80–81 | `office/survey-data-and-drawings.md` | Text migrated; internal policy references tracked for review |
+| CEC §13.1–13.3 | 87–89 | 82–84 | `quality/subcontractor-surveys.md` | Text migrated; authority and historical aerial reference require review |
+| CEC Attachment A01 | 91–92 | Unnumbered | `checklists/survey-review-form.md` | Two sheets converted to printable tables |
+| CEC Attachment A02 | 93–94 | Unnumbered | `checklists/survey-request-form.md` | Two sheets converted to printable tables |
+| CEC Attachment A03 | 95 | Unnumbered | `checklists/survey-daily-log.md` | Converted to printable tables |
+| CEC Attachment A04 | 96 | Unnumbered | `checklists/utility-structure-notes.md` | Two structure records preserved |
+| CEC Attachment A05 | 97 | Unnumbered | `checklists/courthouse-research-form.md` | Converted to printable tables; writing-row counts adjusted |
+| CEC Attachment A06 slot | 98 | Unnumbered | `checklists/control-monument-data-sheet.md` | Monument data sheet converted; separately listed observation log missing |
+| CEC Attachment A07 | 99–102 | 1–4 | `checklists/construction-layout-checklist.md` | Converted to printable tables |
+| CEC Attachment A08 | 103–104 | Unnumbered; page 2 | `checklists/topographic-quality-checklist.md` | Converted to printable tables |
+| CEC Attachment A09 | 105 | Unnumbered | `checklists/topographic-field-checklist.md` | Converted to printable tables; extent conflict retained |
+| CEC Attachment A10 | 106–107 | Unnumbered; page 2 | `checklists/topographic-office-checklist.md` | Converted to printable tables |
+| CEC Attachment A11 | 108–109 | Unnumbered; page 2 | `checklists/boundary-retracement-checklist.md` | Converted to printable tables |
+| CEC Attachment A12 | 110–112 | Unnumbered; pages 2–3 | `checklists/land-survey-fieldwork-checklist.md` | March 2020 checklist converted to printable tables |
+| CEC Attachment B05 | 117 | Unnumbered | `reference/land-measurement-conversions.md` | Equivalent values migrated; discrepancies flagged |
+| CEC Attachment B06 | 118–125 | 1–8 | `equipment/equipment-and-software.md` | April 2021 policy migrated as historical reference; approvals and elevation conflict open |
+| CEC Attachment B03 | 138–139 | 1–2 | `software/civil-3d-survey-settings.md` | January 2015 instructions and screenshot values migrated; embedded screenshots pending |
+| CEC Attachment B04 | 140 | 1 | `software/civil-3d-survey-database.md` | July 2014 instructions migrated; units and folder conflict open |
+| CEC additional Civil 3D guide | 141 | 1 | `software/civil-3d-external-references.md` | March 2015 instructions migrated; embedded screenshot pending |
+| SCDOT §§2.01–2.11 | 12–27 | 12–27 | `remote-sensing/aerial-mapping.md` | Supplementary agency overview; detailed acquisition and reporting tables retained as source references |
+| SCDOT §§4.08–4.13 | 72–92 | 72–92 | `procedures/roadway-and-drainage-surveys.md` | Supplementary terrain and drainage guidance with five examples |
+| SCDOT §§3.01–3.09 | 28–40 | 28–40 | `remote-sensing/mobile-lidar.md` | Supplementary agency overview; detailed mapping tables retained as source references |
+| CEC B01 exhibits 1–9 | 129–137 | Exhibit numbers 1–9 | `field-collection/linework-examples.md` | Eight source drawing crops and one redrawn, anonymized point example |
 
 The UAS accuracy reporting page clarifies the metadata selection criteria using §7.12, notes 4–5, of the [2014 positional accuracy standard](https://florida.asprs.org/images/documents/ASPRS_Positional_Accuracy_Standards_Edition1_Version100_November2014.pdf#page=9) (PDF page 9, printed page A9). The metadata requirements remain unverified under [REV-025](review-register.md#rev-025), even when the project confirms that the 2014 edition applies.
 

@@ -55,6 +55,7 @@ export default defineConfig({
         ...subjectGroup("Office Procedures", "office"),
         ...subjectGroup("Quality Assurance and Quality Control", "quality"),
         ...subjectGroup("Software Workflows", "software"),
+        ...subjectGroup("Forms and Checklists", "checklists"),
         {
           label: "Technical Reference",
           items: [
@@ -63,6 +64,9 @@ export default defineConfig({
               label: "Linework control commands",
               link: "/reference/linework-commands/",
             },
+            ...(hasPages("reference")
+              ? [{ autogenerate: { directory: "reference" } }]
+              : []),
           ],
         },
       ],

@@ -6,6 +6,13 @@
 
 - Recorded the source editions, section and figure locations, attachment discrepancies and technical review items.
 
+### Manual conversion
+
+- Added boundary, topographic, drainage, staking, pipeline, office and subcontractor procedures.
+- Added equipment and software references, three historical Civil 3D workflows, and supplementary aerial, mobile LiDAR and roadway collection guidance.
+- Converted twelve form and checklist templates to printable reference pages.
+- Added illustrated linework examples, field and staking records, and roadway and structure drawings. Recorded source locations, anonymization and open technical decisions.
+
 ### Field codes
 
 - Populated the searchable field code indexes, individual feature records, and the field-to-finish command reference.

@@ -26,7 +26,7 @@ EG2 E
 
 The distance examples use feet. Confirm the drawing units configured for the project before entering a command distance.
 
-See [linework control commands](/reference/linework-commands/) for rectangles, circles, turns and offsets.
+See the [illustrated linework examples](/field-collection/linework-examples/) and [linework control commands](/reference/linework-commands/) for rectangles, circles, turns and offsets.
 
 ## Multiple codes and notes
 

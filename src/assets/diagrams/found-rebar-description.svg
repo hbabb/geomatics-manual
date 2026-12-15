@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 106">
+  <rect width="400" height="106" fill="#fff"/>
+  <circle cx="32" cy="54" r="6" fill="none" stroke="#072037" stroke-width="2"/>
+  <path d="M25 54h14M32 47v14" stroke="#072037" stroke-width="2"/>
+  <text x="50" y="43" fill="#072037" font-family="Arial, sans-serif" font-size="16">1050 · Found rebar</text>
+  <text x="50" y="69" fill="#072037" font-family="monospace" font-size="16">FRB *5/8" W/CAP</text>
+</svg>
